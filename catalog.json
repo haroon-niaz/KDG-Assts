@@ -1265,10 +1265,10 @@
       "slot": "bangles",
       "file": "bags/chooriyan-bangles.svg",
       "bounds": [
-        66,
-        286,
-        234,
-        324
+        68,
+        290,
+        232,
+        318
       ],
       "colors": [
         "red",
@@ -1493,9 +1493,9 @@
       "file": "bags/bangles-and-kaliray.svg",
       "bounds": [
         64,
-        284,
+        290,
         236,
-        374
+        354
       ],
       "colors": [
         "red",
@@ -2603,10 +2603,10 @@
       "slot": "bangles",
       "file": "bags/rainbow-churiyan.svg",
       "bounds": [
-        66,
-        280,
-        234,
-        320
+        68,
+        288,
+        232,
+        318
       ],
       "colors": [
         "pink"
@@ -2618,10 +2618,10 @@
       "slot": "bangles",
       "file": "bags/gold-kangan.svg",
       "bounds": [
-        66,
-        290,
-        234,
-        320
+        68,
+        292,
+        232,
+        318
       ],
       "colors": [
         "red",
@@ -2636,10 +2636,10 @@
       "slot": "bangles",
       "file": "bags/pearl-bangles.svg",
       "bounds": [
-        66,
-        288,
-        234,
-        320
+        68,
+        292,
+        232,
+        318
       ],
       "colors": [
         "pink",
@@ -2654,9 +2654,9 @@
       "slot": "bangles",
       "file": "bags/velvet-bangles.svg",
       "bounds": [
-        66,
-        286,
-        234,
+        68,
+        292,
+        232,
         318
       ],
       "colors": [
@@ -2673,10 +2673,10 @@
       "slot": "bangles",
       "file": "bags/glass-churiyan-set.svg",
       "bounds": [
-        66,
-        280,
-        234,
-        326
+        68,
+        288,
+        232,
+        318
       ],
       "colors": [
         "red",

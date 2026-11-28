@@ -1,26 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="84" cy="286.0" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="2.2" transform="rotate(-10 84 286.0)"/>
-  <ellipse cx="84" cy="289.2" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 289.2)"/>
-  <ellipse cx="84" cy="292.4" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 292.4)"/>
-  <ellipse cx="84" cy="295.6" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="2.2" transform="rotate(-10 84 295.6)"/>
-  <ellipse cx="84" cy="298.8" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 298.8)"/>
-  <ellipse cx="84" cy="302.0" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 302.0)"/>
-  <ellipse cx="84" cy="305.2" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="2.2" transform="rotate(-10 84 305.2)"/>
-  <ellipse cx="84" cy="308.4" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 308.4)"/>
-  <ellipse cx="84" cy="311.6" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 311.6)"/>
-  <ellipse cx="84" cy="314.8" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="2.2" transform="rotate(-10 84 314.8)"/>
-  <ellipse cx="84" cy="320" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="4" transform="rotate(-10 84 320)"/>
+  <g transform="translate(88.84 294.0) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="#E8B828" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(88.45 295.9) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(88.07 297.8) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(87.69 299.7) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="#E8B828" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(87.30 301.6) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(86.92 303.5) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(86.54 305.4) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="#E8B828" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(86.16 307.3) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(85.77 309.2) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(85.21 312) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="#E8B828" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <ellipse cx="84" cy="286.0" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="2.2" transform="rotate(-10 84 286.0)"/>
-  <ellipse cx="84" cy="289.2" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 289.2)"/>
-  <ellipse cx="84" cy="292.4" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 292.4)"/>
-  <ellipse cx="84" cy="295.6" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="2.2" transform="rotate(-10 84 295.6)"/>
-  <ellipse cx="84" cy="298.8" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 298.8)"/>
-  <ellipse cx="84" cy="302.0" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 302.0)"/>
-  <ellipse cx="84" cy="305.2" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="2.2" transform="rotate(-10 84 305.2)"/>
-  <ellipse cx="84" cy="308.4" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 308.4)"/>
-  <ellipse cx="84" cy="311.6" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="2.2" transform="rotate(-10 84 311.6)"/>
-  <ellipse cx="84" cy="314.8" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="2.2" transform="rotate(-10 84 314.8)"/>
-  <ellipse cx="84" cy="320" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="4" transform="rotate(-10 84 320)"/>
+  <g transform="translate(88.84 294.0) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="#E8B828" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(88.45 295.9) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(88.07 297.8) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(87.69 299.7) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="#E8B828" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(87.30 301.6) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(86.92 303.5) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(86.54 305.4) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="#E8B828" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(86.16 307.3) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(85.77 309.2) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(85.21 312) rotate(11.4)">
+  <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="#E8B828" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
   </g>
 </svg>
