@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M112,164 L188,164 Q236,280 242,404 L58,404 Q64,280 112,164 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M104,230 Q82,320 74,396" fill="none" stroke="{{light}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M196,230 Q218,320 226,396" fill="none" stroke="{{light}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80.0,336.0 L81.0,338.3 L83.5,338.0 L82.0,340.0 L83.5,342.0 L81.0,341.7 L80.0,344.0 L79.0,341.7 L76.5,342.0 L78.0,340.0 L76.5,338.0 L79.0,338.3 Z" fill="{{light}}"/>
+  <path d="M220.0,336.0 L221.0,338.3 L223.5,338.0 L222.0,340.0 L223.5,342.0 L221.0,341.7 L220.0,344.0 L219.0,341.7 L216.5,342.0 L218.0,340.0 L216.5,338.0 L219.0,338.3 Z" fill="{{light}}"/>
+  <path d="M70.0,374.0 L71.0,376.3 L73.5,376.0 L72.0,378.0 L73.5,380.0 L71.0,379.7 L70.0,382.0 L69.0,379.7 L66.5,380.0 L68.0,378.0 L66.5,376.0 L69.0,376.3 Z" fill="{{light}}"/>
+  <path d="M230.0,374.0 L231.0,376.3 L233.5,376.0 L232.0,378.0 L233.5,380.0 L231.0,379.7 L230.0,382.0 L229.0,379.7 L226.5,380.0 L228.0,378.0 L226.5,376.0 L229.0,376.3 Z" fill="{{light}}"/>
+  <circle cx="62" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="75" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="88" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="101" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="114" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="127" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="140" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="153" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="166" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="179" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="192" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="205" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="218" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="231" cy="404" r="9" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="108" cy="164" r="11" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="124" cy="164" r="11" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="176" cy="164" r="11" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="192" cy="164" r="11" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+</svg>

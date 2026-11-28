@@ -534,6 +534,420 @@
         "gold",
         "white"
       ]
+    },
+    {
+      "id": "ice-queen-gown",
+      "name": "ice queen gown",
+      "slot": "dress",
+      "file": "dresses/ice-queen-gown.svg",
+      "bounds": [
+        56,
+        140,
+        244,
+        540
+      ],
+      "colors": [
+        "sky",
+        "white",
+        "lilac",
+        "silver",
+        "mint"
+      ]
+    },
+    {
+      "id": "storybook-ball-gown",
+      "name": "storybook ball gown",
+      "slot": "dress",
+      "file": "dresses/storybook-ball-gown.svg",
+      "bounds": [
+        42,
+        164,
+        258,
+        544
+      ],
+      "colors": [
+        "lilac",
+        "mint",
+        "sky",
+        "rose",
+        "peach"
+      ]
+    },
+    {
+      "id": "forest-cottage-dress",
+      "name": "forest cottage dress",
+      "slot": "dress",
+      "file": "dresses/forest-cottage-dress.svg",
+      "bounds": [
+        86,
+        164,
+        214,
+        430
+      ],
+      "colors": [
+        "mint",
+        "lilac",
+        "peach",
+        "sky",
+        "yellow"
+      ]
+    },
+    {
+      "id": "little-chef-dress",
+      "name": "little chef dress",
+      "slot": "dress",
+      "file": "dresses/little-chef-dress.svg",
+      "bounds": [
+        86,
+        164,
+        214,
+        422
+      ],
+      "colors": [
+        "yellow",
+        "mint",
+        "pink",
+        "sky",
+        "coral"
+      ]
+    },
+    {
+      "id": "princess-school-dress",
+      "name": "princess school dress",
+      "slot": "dress",
+      "file": "dresses/princess-school-dress.svg",
+      "bounds": [
+        88,
+        164,
+        212,
+        402
+      ],
+      "colors": [
+        "purple",
+        "blue",
+        "green",
+        "rose",
+        "red"
+      ]
+    },
+    {
+      "id": "ocean-wave-top",
+      "name": "ocean wave top",
+      "slot": "top",
+      "file": "tops/ocean-wave-top.svg",
+      "bounds": [
+        86,
+        164,
+        214,
+        302
+      ],
+      "colors": [
+        "turquoise",
+        "coral",
+        "sky",
+        "yellow",
+        "pink"
+      ]
+    },
+    {
+      "id": "palace-top",
+      "name": "palace top",
+      "slot": "top",
+      "file": "tops/palace-top.svg",
+      "bounds": [
+        88,
+        164,
+        212,
+        292
+      ],
+      "colors": [
+        "coral",
+        "purple",
+        "rose",
+        "mint",
+        "red"
+      ]
+    },
+    {
+      "id": "wave-skirt",
+      "name": "wave skirt",
+      "slot": "bottom",
+      "file": "bottoms/wave-skirt.svg",
+      "bounds": [
+        86,
+        274,
+        214,
+        434
+      ],
+      "colors": [
+        "blue",
+        "turquoise",
+        "coral",
+        "pink",
+        "green"
+      ]
+    },
+    {
+      "id": "palace-pants",
+      "name": "palace pants",
+      "slot": "bottom",
+      "file": "bottoms/palace-pants.svg",
+      "bounds": [
+        94,
+        270,
+        206,
+        526
+      ],
+      "colors": [
+        "coral",
+        "purple",
+        "rose",
+        "mint",
+        "red"
+      ]
+    },
+    {
+      "id": "snow-boots",
+      "name": "snow boots",
+      "slot": "shoes",
+      "file": "shoes/snow-boots.svg",
+      "bounds": [
+        100,
+        474,
+        200,
+        560
+      ],
+      "colors": [
+        "sky",
+        "pink",
+        "purple",
+        "red",
+        "brown"
+      ]
+    },
+    {
+      "id": "shell-crown",
+      "name": "shell crown",
+      "slot": "hat",
+      "file": "hats/shell-crown.svg",
+      "bounds": [
+        104,
+        18,
+        196,
+        66
+      ],
+      "colors": [
+        "peach",
+        "pink",
+        "lilac",
+        "white",
+        "coral"
+      ]
+    },
+    {
+      "id": "jeweled-headband",
+      "name": "jeweled headband",
+      "slot": "hat",
+      "file": "hats/jeweled-headband.svg",
+      "bounds": [
+        92,
+        28,
+        208,
+        90
+      ],
+      "colors": [
+        "red",
+        "purple",
+        "green",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "lily-crown",
+      "name": "lily crown",
+      "slot": "hat",
+      "file": "hats/lily-crown.svg",
+      "bounds": [
+        96,
+        26,
+        204,
+        80
+      ],
+      "colors": [
+        "white",
+        "pink",
+        "yellow",
+        "lilac",
+        "peach"
+      ]
+    },
+    {
+      "id": "shell-necklace",
+      "name": "shell necklace",
+      "slot": "necklace",
+      "file": "jewels/shell-necklace.svg",
+      "bounds": [
+        122,
+        160,
+        178,
+        210
+      ],
+      "colors": [
+        "peach",
+        "pink",
+        "lilac",
+        "white"
+      ]
+    },
+    {
+      "id": "magic-amulet",
+      "name": "magic amulet",
+      "slot": "necklace",
+      "file": "jewels/magic-amulet.svg",
+      "bounds": [
+        126,
+        160,
+        174,
+        218
+      ],
+      "colors": [
+        "purple",
+        "pink",
+        "blue",
+        "green",
+        "red"
+      ]
+    },
+    {
+      "id": "snowflake-cape",
+      "name": "snowflake cape",
+      "slot": "wings",
+      "file": "wings/snowflake-cape.svg",
+      "bounds": [
+        44,
+        160,
+        256,
+        552
+      ],
+      "colors": [
+        "sky",
+        "lilac",
+        "white",
+        "mint",
+        "rose"
+      ]
+    },
+    {
+      "id": "winter-cloak",
+      "name": "winter cloak",
+      "slot": "wings",
+      "file": "wings/winter-cloak.svg",
+      "bounds": [
+        50,
+        150,
+        250,
+        416
+      ],
+      "colors": [
+        "purple",
+        "green",
+        "blue",
+        "rose",
+        "red"
+      ]
+    },
+    {
+      "id": "pearl-shell-purse",
+      "name": "pearl shell purse",
+      "slot": "bag",
+      "file": "bags/pearl-shell-purse.svg",
+      "bounds": [
+        192,
+        296,
+        246,
+        388
+      ],
+      "colors": [
+        "pink",
+        "peach",
+        "lilac",
+        "turquoise"
+      ]
+    },
+    {
+      "id": "story-book",
+      "name": "story book",
+      "slot": "bag",
+      "file": "bags/story-book.svg",
+      "bounds": [
+        50,
+        296,
+        110,
+        352
+      ],
+      "colors": [
+        "blue",
+        "red",
+        "green",
+        "purple",
+        "pink"
+      ]
+    },
+    {
+      "id": "flower-fairy-wand",
+      "name": "flower fairy wand",
+      "slot": "bag",
+      "file": "bags/flower-fairy-wand.svg",
+      "bounds": [
+        206,
+        208,
+        260,
+        338
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "yellow",
+        "sky",
+        "white"
+      ]
+    },
+    {
+      "id": "wooden-spoon",
+      "name": "wooden spoon",
+      "slot": "bag",
+      "file": "bags/wooden-spoon.svg",
+      "bounds": [
+        212,
+        204,
+        256,
+        338
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "floating-lantern",
+      "name": "floating lantern",
+      "slot": "bag",
+      "file": "bags/floating-lantern.svg",
+      "bounds": [
+        50,
+        220,
+        114,
+        330
+      ],
+      "colors": [
+        "gold",
+        "orange",
+        "pink",
+        "lilac"
+      ]
     }
   ],
   "hairStyles": [
@@ -572,6 +986,18 @@
       "name": "long princess braid",
       "back": "hair/long-princess-braid-back.svg",
       "front": "hair/long-princess-braid-front.svg"
+    },
+    {
+      "id": "super-long-hair",
+      "name": "super long hair",
+      "back": "hair/super-long-hair-back.svg",
+      "front": "hair/super-long-hair-front.svg"
+    },
+    {
+      "id": "two-braids",
+      "name": "long twin braids",
+      "back": "hair/two-braids-back.svg",
+      "front": "hair/two-braids-front.svg"
     }
   ],
   "lipStyles": [
@@ -651,6 +1077,16 @@
       {
         "name": "pink",
         "hex": "#E5609E"
+      }
+    ],
+    "hair": [
+      {
+        "name": "platinum",
+        "hex": "#EFE8D8"
+      },
+      {
+        "name": "golden",
+        "hex": "#F2B632"
       }
     ]
   },
