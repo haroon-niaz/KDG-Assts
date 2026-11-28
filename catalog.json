@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -4143,6 +4143,51 @@
       "colors": [
         "black",
         "brown",
+        "navy"
+      ]
+    },
+    {
+      "id": "oakville-school-bag",
+      "name": "Oakville school bag",
+      "slot": "bag",
+      "file": "bags/oakville-school-bag.svg",
+      "bounds": [
+        194,
+        294,
+        252,
+        396
+      ],
+      "colors": [
+        "navy"
+      ]
+    },
+    {
+      "id": "oakville-nails",
+      "name": "Oakville nails",
+      "slot": "nails",
+      "file": "bags/oakville-nails.svg",
+      "bounds": [
+        70,
+        326,
+        234,
+        345
+      ],
+      "colors": [
+        "navy"
+      ]
+    },
+    {
+      "id": "oakville-star-nails",
+      "name": "Oakville star nails",
+      "slot": "nails",
+      "file": "bags/oakville-star-nails.svg",
+      "bounds": [
+        70,
+        326,
+        234,
+        345
+      ],
+      "colors": [
         "navy"
       ]
     }

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M72.85,337.50 Q74.50,337.00 76.15,337.50 L76.00,338.10 Q74.50,337.60 73.00,338.10 Z" fill="#F2C230"/>
+  <circle cx="74.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M77.85,340.50 Q79.50,340.00 81.15,340.50 L81.00,341.10 Q79.50,340.60 78.00,341.10 Z" fill="#F2C230"/>
+  <circle cx="79.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M82.85,340.50 Q84.50,340.00 86.15,340.50 L86.00,341.10 Q84.50,340.60 83.00,341.10 Z" fill="#F2C230"/>
+  <circle cx="84.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M87.85,337.50 Q89.50,337.00 91.15,337.50 L91.00,338.10 Q89.50,337.60 88.00,338.10 Z" fill="#F2C230"/>
+  <circle cx="89.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M72.85,337.50 Q74.50,337.00 76.15,337.50 L76.00,338.10 Q74.50,337.60 73.00,338.10 Z" fill="#F2C230"/>
+  <circle cx="74.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M77.85,340.50 Q79.50,340.00 81.15,340.50 L81.00,341.10 Q79.50,340.60 78.00,341.10 Z" fill="#F2C230"/>
+  <circle cx="79.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M82.85,340.50 Q84.50,340.00 86.15,340.50 L86.00,341.10 Q84.50,340.60 83.00,341.10 Z" fill="#F2C230"/>
+  <circle cx="84.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M87.85,337.50 Q89.50,337.00 91.15,337.50 L91.00,338.10 Q89.50,337.60 88.00,338.10 Z" fill="#F2C230"/>
+  <circle cx="89.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
+  </g>
+</svg>
