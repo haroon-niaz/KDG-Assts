@@ -1,8 +1,8 @@
 # Dress Up Fun: items
 
-This repository holds the clothes, accessories and face styles for the **Dress Up Fun** game. Each time the game opens with internet, it checks this repository. If there's something new, it downloads it **once** and saves it on the phone. After that, everything works with no internet.
+This repository holds the clothes, accessories, face styles and **learning challenges** for the **Dress Up Fun** game. Each time the game opens with internet, it checks this repository. If there's something new, it downloads it **once** and saves it on the phone. After that, everything works with no internet.
 
-You only need a new APK when the game itself gets a new feature, such as a new tab or a new kind of item. New dresses, tops, earrings, hairstyles and the like only need to be added here.
+You only need a new APK when the game itself gets a new feature, such as a new tab or a new kind of item. New dresses, tops, earrings, hairstyles, reward items and "Dress for the day" challenges only need to be added here.
 
 ## Folders
 
@@ -22,6 +22,7 @@ You only need a new APK when the game itself gets a new feature, such as a new t
 | `lips/` | Lip styles | listed under `lipStyles` |
 | `eyeshadow/` | Eye shadow styles | listed under `eyeShadowStyles` |
 | `lashes/` | Eyelash styles | listed under `lashStyles` |
+| `rewards/` | Special items earned with stars (any kind of item) | listed under `rewards` |
 | `_template/` | The doll outline to draw on, plus an example | not used by the game |
 
 Each folder has a short README with the doll's positions for that kind of item, such as where the ears or feet are.
@@ -98,6 +99,69 @@ Add 1 to `"version"` at the top of `catalog.json`. **The phone only downloads wh
 When you commit, GitHub automatically checks the catalog (under the **Actions** tab, "Check catalog") and lists any mistakes. You can also run the check yourself with `python tools/check_catalog.py`.
 
 The next time the game opens with internet, it says "New clothes arrived!" and the new things show up in their tabs. GitHub can take up to about 5 minutes to make a new commit available.
+
+## Learning games
+
+The game has three learning activities under the green games button:
+
+- **Dress for the day**: the voice sets a challenge, like "Oh no, it's raining!", and she dresses the doll for it. These challenges come from this repository, so you can add new ones any time.
+- **Listen and find**: the voice says "Find the blue sneakers!" and she taps the right one. This one is made up by the game from the items it has, so there's nothing to add here.
+- **Sticker book**: every star she earns counts. Reward items unlock at set numbers of stars and become stickers in her book.
+
+Nobody can fail. A wrong pick only gets a gentle hint, and every finished challenge earns at least one star.
+
+### Adding a "Dress for the day" challenge
+
+Add an entry to the `"challenges"` list in `catalog.json`:
+
+```json
+{
+  "id": "rainy-day",
+  "icon": "rain",
+  "weather": "rain",
+  "say": "Oh no, it's raining! Help her stay dry.",
+  "goals": [
+    { "items": ["raincoat", "umbrella"], "hint": "Something to keep the rain off, like a raincoat or an umbrella!" },
+    { "items": ["rain-boots", "boots"], "hint": "Boots for splashing in puddles!" }
+  ],
+  "cheer": "Hooray! Nice and dry!"
+}
+```
+
+- **id**: a unique name with no spaces.
+- **icon**: the picture on the challenge card. One of `rain`, `sun`, `snow`, `beach`, `school`, `birthday`, `party`, `wedding`, `moon`, `ballet`, `magic`, `hero`, `garden`, `color`, `star`, `heart`, `night`.
+- **weather**: what moves behind the doll during the challenge. One of `rain`, `snow`, `sun`, `confetti`, `hearts`, `sparkle`, `night` or `none`.
+- **say**: what the voice says to start the challenge. Tapping the card on screen says it again.
+- **goals**: the things the outfit needs, one entry each. A goal is met when she wears any item that fits it. Each goal can use one or more of:
+  - `items`: item ids, any one of which will do. These can be the game's own items (see the list below), items from `"items"` or reward items.
+  - `slots`: any item of that kind, using the slot names from the table at the top (such as `"top"`, `"earrings"` or `"glasses"`).
+  - `colors`: palette color names. On its own, any worn item in that color counts. With `slots` or `items`, the item must also be in that color, as in "red shoes": `{ "slots": ["shoes"], "colors": ["red"] }`.
+- **hint**: said out loud if she taps the tick before that goal is met. The game also puts sparkles on the items that fit, so she can find them.
+- **cheer**: said when she finishes.
+
+Stars: 3 when every goal is met. If some are missing, the first tap on the tick gives the hints instead, and the second tap finishes anyway with 2 stars (some goals met) or 1 star (none). So she always earns something.
+
+Raise `"version"` and commit, just like for a new item. The new challenge card appears the next time the game opens with internet.
+
+**The game's own item ids**: `party`, `sundress`, `gown`, `tshirt`, `blouse`, `hoodie`, `skirt`, `jeans`, `shorts`, `sneakers`, `boots`, `partyshoes`, `crown`, `sunhat`, `beanie`, `bow`, `handbag`, `umbrella`, `wand`, `necklace`, `scarf`, `sunglasses`, `heartglasses`, `tutu`, `kameez`, `mermaid`, `rainbow`, `raincoat`, `frock`, `tiara`, `flowercrown`, `catears`, `balloon`, `teddy`, `icecream`, `bouquet`, `dupatta`, `starpendant`, `starglasses`, `roundglasses`, `fairywings`, `butterflywings`, `cape`.
+
+### Adding a reward item
+
+A reward is an item she unlocks with stars. Draw it exactly like any other item, save it in `rewards/`, and add it to the `"rewards"` list (not `"items"`) with one extra field, `"stars"`:
+
+```json
+{
+  "stars": 10,
+  "id": "star-medal",
+  "name": "star medal",
+  "slot": "necklace",
+  "file": "rewards/star-medal.svg",
+  "bounds": [130, 146, 170, 246],
+  "colors": ["red", "blue", "pink", "purple"]
+}
+```
+
+Until she has that many stars, the item shows in its tab with a lock and a star badge, and as a gray sticker in her Sticker book. When she reaches it, the game cheers "New sticker!" and the item is hers. Stars come from challenges (1 to 3 each) and Listen and find (1 per item found, 5 per game), so space the rewards a few stars apart.
 
 ## Tips
 
