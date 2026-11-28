@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -24,7 +24,9 @@
     "maroon": "#A8324A",
     "emerald": "#2FAE7A",
     "teal": "#2A9D9C",
-    "henna": "#B4552D"
+    "henna": "#B4552D",
+    "navy": "#26335F",
+    "khaki": "#CDB98E"
   },
   "items": [
     {
@@ -3952,6 +3954,112 @@
         "pink",
         "blue",
         "purple"
+      ]
+    },
+    {
+      "id": "oakville-polo",
+      "name": "Oakville polo shirt",
+      "slot": "top",
+      "file": "tops/oakville-polo.svg",
+      "bounds": [
+        86,
+        162,
+        214,
+        304
+      ],
+      "colors": [
+        "navy"
+      ]
+    },
+    {
+      "id": "oakville-long-polo",
+      "name": "Oakville long sleeve polo",
+      "slot": "top",
+      "file": "tops/oakville-long-polo.svg",
+      "bounds": [
+        68,
+        162,
+        232,
+        316
+      ],
+      "colors": [
+        "navy"
+      ]
+    },
+    {
+      "id": "oakville-skirt",
+      "name": "Oakville skirt",
+      "slot": "bottom",
+      "file": "bottoms/oakville-skirt.svg",
+      "bounds": [
+        78,
+        276,
+        222,
+        502
+      ],
+      "colors": [
+        "khaki"
+      ]
+    },
+    {
+      "id": "oakville-trousers",
+      "name": "Oakville trousers",
+      "slot": "bottom",
+      "file": "bottoms/oakville-trousers.svg",
+      "bounds": [
+        112,
+        276,
+        188,
+        544
+      ],
+      "colors": [
+        "khaki",
+        "navy"
+      ]
+    },
+    {
+      "id": "oakville-cap",
+      "name": "Oakville cap",
+      "slot": "hat",
+      "file": "hats/oakville-cap.svg",
+      "bounds": [
+        94,
+        26,
+        234,
+        90
+      ],
+      "colors": [
+        "navy"
+      ]
+    },
+    {
+      "id": "oakville-hoodie",
+      "name": "Oakville hoodie",
+      "slot": "top",
+      "file": "tops/oakville-hoodie.svg",
+      "bounds": [
+        68,
+        124,
+        232,
+        316
+      ],
+      "colors": [
+        "black"
+      ]
+    },
+    {
+      "id": "oakville-shoes",
+      "name": "Oakville school shoes",
+      "slot": "shoes",
+      "file": "shoes/oakville-shoes.svg",
+      "bounds": [
+        100,
+        518,
+        200,
+        558
+      ],
+      "colors": [
+        "black"
       ]
     }
   ],

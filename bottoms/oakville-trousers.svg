@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M116,284 L150,284 L150,300 L148,540 L120,540 Q114,420 116,284 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M134,300 L134,536" fill="none" stroke="{{dark}}" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120,530 L148,530 L148,540 L120,540 Z" fill="{{dark}}" fill-opacity="0.3"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M116,284 L150,284 L150,300 L148,540 L120,540 Q114,420 116,284 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M134,300 L134,536" fill="none" stroke="{{dark}}" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120,530 L148,530 L148,540 L120,540 Z" fill="{{dark}}" fill-opacity="0.3"/>
+  </g>
+  <path d="M116,278 L184,278 L184,292 L116,292 Z" fill="{{dark}}"/>
+  <path d="M150,292 L150,330" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M122,296 Q124,312 118,320" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M178,296 Q176,312 182,320" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
