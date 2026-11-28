@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -5442,6 +5442,16 @@
       "id": "dholki-courtyard",
       "name": "Dholki courtyard",
       "file": "backgrounds/dholki-courtyard.svg"
+    },
+    {
+      "id": "oakville-classroom",
+      "name": "School classroom",
+      "file": "backgrounds/oakville-classroom.svg"
+    },
+    {
+      "id": "school-building",
+      "name": "School building",
+      "file": "backgrounds/school-building.svg"
     }
   ],
   "faceStickers": [
