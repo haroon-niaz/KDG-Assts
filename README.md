@@ -23,6 +23,10 @@ You only need a new APK when the game itself gets a new feature, such as a new t
 | `eyeshadow/` | Eye shadow styles | listed under `eyeShadowStyles` |
 | `lashes/` | Eyelash styles | listed under `lashStyles` |
 | `rewards/` | Special items earned with stars (any kind of item) | listed under `rewards` |
+| `backgrounds/` | Places around the doll (600 × 1000 page) | listed under `backgrounds` |
+| `decorations/` | Things she can place, drag and resize (200 × 200 page) | listed under `decorations` |
+| `facestickers/` | Face stickers for the Makeup tab (100 × 100 page) | listed under `faceStickers` |
+| `rewards/` | Star rewards, drawn like any other item | listed under `rewards` |
 | `_template/` | The doll outline to draw on, plus an example | not used by the game |
 
 Each folder has a short README with the doll's positions for that kind of item, such as where the ears or feet are.
@@ -82,6 +86,12 @@ The **back** file is drawn behind the head and body, so use it for long hair. Th
 
 ```json
 { "id": "glitter-lips", "name": "Glitter lips", "file": "lips/glitter-lips.svg" }
+```
+
+**Backgrounds, things to place and face stickers** take one file each, under `"backgrounds"`, `"decorations"` or `"faceStickers"`. They use their own page sizes: backgrounds are 600 × 1000 (keep the floor around y = 780 and leave the middle open for the doll), things to place are 200 × 200, and face stickers are 100 × 100, centred on the page. Face stickers can use the stand-in colors, so she can pick the color.
+
+```json
+{ "id": "wedding-stage", "name": "Wedding stage", "file": "backgrounds/wedding-stage.svg" }
 ```
 
 **Extra colors** for hair, eyes, eyebrows, lashes, eye shadow and lipstick go under `"colors"`, using the keys `hair`, `eye`, `brow`, `lash`, `shadow` and `lip`:

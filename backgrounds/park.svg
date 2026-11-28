@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <rect x="0" y="0.0" width="600" height="79.0" rx="0" fill="#9CD8FF"/>
+  <rect x="0" y="78.0" width="600" height="79.0" rx="0" fill="#A3DBFF"/>
+  <rect x="0" y="156.0" width="600" height="79.0" rx="0" fill="#ABDEFF"/>
+  <rect x="0" y="234.0" width="600" height="79.0" rx="0" fill="#B2E1FF"/>
+  <rect x="0" y="312.0" width="600" height="79.0" rx="0" fill="#BAE4FF"/>
+  <rect x="0" y="390.0" width="600" height="79.0" rx="0" fill="#C1E7FF"/>
+  <rect x="0" y="468.0" width="600" height="79.0" rx="0" fill="#C9EAFF"/>
+  <rect x="0" y="546.0" width="600" height="79.0" rx="0" fill="#D0EDFF"/>
+  <rect x="0" y="624.0" width="600" height="79.0" rx="0" fill="#D8F0FF"/>
+  <rect x="0" y="702.0" width="600" height="79.0" rx="0" fill="#DFF3FF"/>
+  <rect x="0" y="780" width="600" height="220" rx="0" fill="#8FD47A"/>
+  <path d="M0,700 Q150,640 300,700 Q450,760 600,690 L600,780 L0,780 Z" fill="#A8E090"/>
+  <circle cx="90" cy="110" r="40" fill="#FFE27A"/>
+  <ellipse cx="280" cy="120" rx="50" ry="20" fill="#FFFFFF"/>
+  <ellipse cx="310" cy="108" rx="30" ry="18" fill="#FFFFFF"/>
+  <ellipse cx="480" cy="80" rx="50" ry="20" fill="#FFFFFF"/>
+  <ellipse cx="510" cy="68" rx="30" ry="18" fill="#FFFFFF"/>
+  <rect x="40" y="520" width="24" height="260" rx="0" fill="#8A5A2B"/>
+  <circle cx="52" cy="480" r="90" fill="#5DB64E" stroke="#3F8F3A" stroke-width="3"/>
+  <circle cx="20" cy="460" r="6" fill="#E5484D"/>
+  <circle cx="80" cy="440" r="6" fill="#E5484D"/>
+  <circle cx="60" cy="510" r="6" fill="#E5484D"/>
+  <circle cx="110" cy="480" r="6" fill="#E5484D"/>
+  <path d="M440.0,560.0 L440.0,780.0" fill="none" stroke="#E5484D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M560.0,560.0 L560.0,780.0" fill="none" stroke="#E5484D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M430.0,560.0 L570.0,560.0" fill="none" stroke="#E5484D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M480.0,560.0 L476.0,700.0" fill="none" stroke="#7A5A3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M520.0,560.0 L524.0,700.0" fill="none" stroke="#7A5A3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="466" y="696" width="70" height="12" rx="4" fill="#4FA3F7"/>
+  <path d="M200,780 L230,600 L290,600 L300,620 L250,620 L230,780 Z" fill="#FFD84D" stroke="#C9A020" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M330.0,600.0 L330.0,780.0" fill="none" stroke="#A674E8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M290.0,600.0 L330.0,600.0" fill="none" stroke="#A674E8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="67.0" cy="840.0" r="4.8999999999999995" fill="#FF8FC7"/>
+  <circle cx="62.2" cy="846.7" r="4.8999999999999995" fill="#FF8FC7"/>
+  <circle cx="54.3" cy="844.1" r="4.8999999999999995" fill="#FF8FC7"/>
+  <circle cx="54.3" cy="835.9" r="4.8999999999999995" fill="#FF8FC7"/>
+  <circle cx="62.2" cy="833.3" r="4.8999999999999995" fill="#FF8FC7"/>
+  <circle cx="60" cy="840" r="3.15" fill="#E8B828"/>
+  <circle cx="177.0" cy="900.0" r="4.8999999999999995" fill="#FFD84D"/>
+  <circle cx="172.2" cy="906.7" r="4.8999999999999995" fill="#FFD84D"/>
+  <circle cx="164.3" cy="904.1" r="4.8999999999999995" fill="#FFD84D"/>
+  <circle cx="164.3" cy="895.9" r="4.8999999999999995" fill="#FFD84D"/>
+  <circle cx="172.2" cy="893.3" r="4.8999999999999995" fill="#FFD84D"/>
+  <circle cx="170" cy="900" r="3.15" fill="#E8B828"/>
+  <circle cx="337.0" cy="860.0" r="4.8999999999999995" fill="#FFFFFF"/>
+  <circle cx="332.2" cy="866.7" r="4.8999999999999995" fill="#FFFFFF"/>
+  <circle cx="324.3" cy="864.1" r="4.8999999999999995" fill="#FFFFFF"/>
+  <circle cx="324.3" cy="855.9" r="4.8999999999999995" fill="#FFFFFF"/>
+  <circle cx="332.2" cy="853.3" r="4.8999999999999995" fill="#FFFFFF"/>
+  <circle cx="330" cy="860" r="3.15" fill="#E8B828"/>
+  <circle cx="467.0" cy="920.0" r="4.8999999999999995" fill="#FF8FC7"/>
+  <circle cx="462.2" cy="926.7" r="4.8999999999999995" fill="#FF8FC7"/>
+  <circle cx="454.3" cy="924.1" r="4.8999999999999995" fill="#FF8FC7"/>
+  <circle cx="454.3" cy="915.9" r="4.8999999999999995" fill="#FF8FC7"/>
+  <circle cx="462.2" cy="913.3" r="4.8999999999999995" fill="#FF8FC7"/>
+  <circle cx="460" cy="920" r="3.15" fill="#E8B828"/>
+  <circle cx="567.0" cy="850.0" r="4.8999999999999995" fill="#C8A8F0"/>
+  <circle cx="562.2" cy="856.7" r="4.8999999999999995" fill="#C8A8F0"/>
+  <circle cx="554.3" cy="854.1" r="4.8999999999999995" fill="#C8A8F0"/>
+  <circle cx="554.3" cy="845.9" r="4.8999999999999995" fill="#C8A8F0"/>
+  <circle cx="562.2" cy="843.3" r="4.8999999999999995" fill="#C8A8F0"/>
+  <circle cx="560" cy="850" r="3.15" fill="#E8B828"/>
+  <circle cx="267.0" cy="960.0" r="4.8999999999999995" fill="#FFD84D"/>
+  <circle cx="262.2" cy="966.7" r="4.8999999999999995" fill="#FFD84D"/>
+  <circle cx="254.3" cy="964.1" r="4.8999999999999995" fill="#FFD84D"/>
+  <circle cx="254.3" cy="955.9" r="4.8999999999999995" fill="#FFD84D"/>
+  <circle cx="262.2" cy="953.3" r="4.8999999999999995" fill="#FFD84D"/>
+  <circle cx="260" cy="960" r="3.15" fill="#E8B828"/>
+</svg>

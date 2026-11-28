@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <ellipse cx="100" cy="146" rx="46" ry="38" fill="#C9C2D0" stroke="#7A7088" stroke-width="3"/>
+  <circle cx="100" cy="86" r="38" fill="#C9C2D0" stroke="#7A7088" stroke-width="3"/>
+  <path d="M68,70 L64,36 L90,56 Z" fill="#C9C2D0" stroke="#7A7088" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M132,70 L136,36 L110,56 Z" fill="#C9C2D0" stroke="#7A7088" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M70,62 L68,46 L82,56 Z" fill="#FFC6DD"/>
+  <path d="M130,62 L132,46 L118,56 Z" fill="#FFC6DD"/>
+  <ellipse cx="86" cy="84" rx="6" ry="8" fill="#6CCB5F" stroke="#3A2A30" stroke-width="2"/>
+  <ellipse cx="114" cy="84" rx="6" ry="8" fill="#6CCB5F" stroke="#3A2A30" stroke-width="2"/>
+  <ellipse cx="86" cy="84" rx="2" ry="6" fill="#3A2A30"/>
+  <ellipse cx="114" cy="84" rx="2" ry="6" fill="#3A2A30"/>
+  <path d="M96,98 L104,98 L100,103 Z" fill="#FF8FA3"/>
+  <path d="M92,108 Q100,114 108,108" fill="none" stroke="#3A2A30" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84,100 L58,96" fill="none" stroke="#3A2A30" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84,104 L60,108" fill="none" stroke="#3A2A30" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116,100 L142,96" fill="none" stroke="#3A2A30" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116,104 L140,108" fill="none" stroke="#3A2A30" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M144,160 Q178,150 172,118" fill="none" stroke="#7A7088" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M144,160 Q178,150 172,118" fill="none" stroke="#C9C2D0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="76" y="118" width="48" height="7" rx="3" fill="#4FA3F7"/>
+  <circle cx="100" cy="126" r="5" fill="#FFD84D" stroke="#C9A020" stroke-width="1.5"/>
+</svg>

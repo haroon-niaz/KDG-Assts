@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -2900,6 +2900,123 @@
         "pink",
         "purple"
       ]
+    },
+    {
+      "stars": 40,
+      "id": "rainbow-sky-wings",
+      "name": "rainbow sky wings",
+      "slot": "wings",
+      "file": "rewards/rainbow-sky-wings.svg",
+      "bounds": [
+        10,
+        150,
+        290,
+        300
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "sky",
+        "coral"
+      ]
+    },
+    {
+      "stars": 50,
+      "id": "diamond-tiara",
+      "name": "diamond tiara",
+      "slot": "hat",
+      "file": "rewards/diamond-tiara.svg",
+      "bounds": [
+        100,
+        0,
+        200,
+        72
+      ],
+      "colors": [
+        "pink",
+        "sky",
+        "purple",
+        "red"
+      ]
+    },
+    {
+      "stars": 60,
+      "id": "golden-ball-gown",
+      "name": "golden ball gown",
+      "slot": "dress",
+      "file": "rewards/golden-ball-gown.svg",
+      "bounds": [
+        40,
+        164,
+        260,
+        546
+      ],
+      "colors": [
+        "red",
+        "purple",
+        "pink",
+        "blue",
+        "emerald"
+      ]
+    },
+    {
+      "stars": 75,
+      "id": "unicorn-plush",
+      "name": "unicorn plush",
+      "slot": "bag",
+      "file": "rewards/unicorn-plush.svg",
+      "bounds": [
+        190,
+        264,
+        262,
+        364
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "sky",
+        "mint"
+      ]
+    },
+    {
+      "stars": 90,
+      "id": "sparkle-heels",
+      "name": "sparkle heels",
+      "slot": "shoes",
+      "file": "rewards/sparkle-heels.svg",
+      "bounds": [
+        100,
+        524,
+        200,
+        564
+      ],
+      "colors": [
+        "pink",
+        "gold",
+        "silver",
+        "red",
+        "lilac"
+      ]
+    },
+    {
+      "stars": 100,
+      "id": "royal-cape",
+      "name": "royal cape",
+      "slot": "wings",
+      "file": "rewards/royal-cape.svg",
+      "bounds": [
+        36,
+        154,
+        264,
+        560
+      ],
+      "colors": [
+        "red",
+        "purple",
+        "blue",
+        "emerald",
+        "pink"
+      ]
     }
   ],
   "challenges": [
@@ -3564,5 +3681,186 @@
     "Z": {
       "word": "zebra"
     }
-  }
+  },
+  "backgrounds": [
+    {
+      "id": "wedding-stage",
+      "name": "Wedding stage",
+      "file": "backgrounds/wedding-stage.svg"
+    },
+    {
+      "id": "bedroom",
+      "name": "My bedroom",
+      "file": "backgrounds/bedroom.svg"
+    },
+    {
+      "id": "classroom",
+      "name": "Classroom",
+      "file": "backgrounds/classroom.svg"
+    },
+    {
+      "id": "park",
+      "name": "Park",
+      "file": "backgrounds/park.svg"
+    },
+    {
+      "id": "castle-ballroom",
+      "name": "Castle ballroom",
+      "file": "backgrounds/castle-ballroom.svg"
+    },
+    {
+      "id": "fairy-forest",
+      "name": "Fairy forest",
+      "file": "backgrounds/fairy-forest.svg"
+    },
+    {
+      "id": "eid-night",
+      "name": "Eid night",
+      "file": "backgrounds/eid-night.svg"
+    },
+    {
+      "id": "snowy-land",
+      "name": "Snowy land",
+      "file": "backgrounds/snowy-land.svg"
+    }
+  ],
+  "faceStickers": [
+    {
+      "id": "heart",
+      "name": "Heart",
+      "file": "facestickers/heart.svg"
+    },
+    {
+      "id": "butterfly",
+      "name": "Butterfly",
+      "file": "facestickers/butterfly.svg"
+    },
+    {
+      "id": "rainbow",
+      "name": "Rainbow",
+      "file": "facestickers/rainbow.svg"
+    },
+    {
+      "id": "moon-and-star",
+      "name": "Moon and star",
+      "file": "facestickers/moon-and-star.svg"
+    },
+    {
+      "id": "flower",
+      "name": "Flower",
+      "file": "facestickers/flower.svg"
+    },
+    {
+      "id": "cat-whiskers",
+      "name": "Cat whiskers",
+      "file": "facestickers/cat-whiskers.svg"
+    },
+    {
+      "id": "crown",
+      "name": "Crown",
+      "file": "facestickers/crown.svg"
+    },
+    {
+      "id": "ladybug",
+      "name": "Ladybug",
+      "file": "facestickers/ladybug.svg"
+    },
+    {
+      "id": "sun",
+      "name": "Sunshine",
+      "file": "facestickers/sun.svg"
+    },
+    {
+      "id": "mehndi-swirl",
+      "name": "Mehndi swirl",
+      "file": "facestickers/mehndi-swirl.svg"
+    }
+  ],
+  "decorations": [
+    {
+      "id": "tree",
+      "name": "tree",
+      "file": "decorations/tree.svg"
+    },
+    {
+      "id": "flower-pot",
+      "name": "flower pot",
+      "file": "decorations/flower-pot.svg"
+    },
+    {
+      "id": "balloons",
+      "name": "balloons",
+      "file": "decorations/balloons.svg"
+    },
+    {
+      "id": "birthday-cake",
+      "name": "birthday cake",
+      "file": "decorations/birthday-cake.svg"
+    },
+    {
+      "id": "puppy",
+      "name": "puppy",
+      "file": "decorations/puppy.svg"
+    },
+    {
+      "id": "kitten",
+      "name": "kitten",
+      "file": "decorations/kitten.svg"
+    },
+    {
+      "id": "bunny",
+      "name": "bunny",
+      "file": "decorations/bunny.svg"
+    },
+    {
+      "id": "teddy-bear",
+      "name": "teddy bear",
+      "file": "decorations/teddy-bear.svg"
+    },
+    {
+      "id": "sofa",
+      "name": "sofa",
+      "file": "decorations/sofa.svg"
+    },
+    {
+      "id": "gift-box",
+      "name": "present",
+      "file": "decorations/gift-box.svg"
+    },
+    {
+      "id": "tea-table",
+      "name": "tea party table",
+      "file": "decorations/tea-table.svg"
+    },
+    {
+      "id": "rainbow",
+      "name": "rainbow",
+      "file": "decorations/rainbow.svg"
+    },
+    {
+      "id": "butterfly",
+      "name": "butterfly",
+      "file": "decorations/butterfly.svg"
+    },
+    {
+      "id": "lamp",
+      "name": "lamp",
+      "file": "decorations/lamp.svg"
+    },
+    {
+      "id": "bench",
+      "name": "park bench",
+      "file": "decorations/bench.svg"
+    },
+    {
+      "id": "fairy-lights",
+      "name": "fairy lights",
+      "file": "decorations/fairy-lights.svg"
+    },
+    {
+      "id": "swing",
+      "name": "swing",
+      "file": "decorations/swing.svg"
+    }
+  ]
 }

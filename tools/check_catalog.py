@@ -29,7 +29,7 @@ HABIT_ICONS = {'clean_hands', 'water_drop', 'soap', 'bubbles', 'shower', 'towel'
 errors = []
 
 
-def check_svg(path):
+def check_svg(path, w=300, h=600):
     full = os.path.join(ROOT, path)
     if not os.path.isfile(full):
         errors.append(f'missing file: {path}')
@@ -39,10 +39,10 @@ def check_svg(path):
     except ET.ParseError as e:
         errors.append(f'{path}: not valid SVG ({e})')
         return
-    if root.get('width') != '300' or root.get('height') != '600':
-        errors.append(f'{path}: must have width="300" height="600"')
-    if root.get('viewBox', '').split() != ['0', '0', '300', '600']:
-        errors.append(f'{path}: must have viewBox="0 0 300 600"')
+    if root.get('width') != str(w) or root.get('height') != str(h):
+        errors.append(f'{path}: must have width="{w}" height="{h}"')
+    if root.get('viewBox', '').split() != ['0', '0', str(w), str(h)]:
+        errors.append(f'{path}: must have viewBox="0 0 {w} {h}"')
     if any(tag in open(full, encoding='utf-8').read() for tag in ('<image', '<filter', '<mask', '<text')):
         errors.append(f'{path}: images, filters, masks and text are not supported; use plain shapes')
 
@@ -138,6 +138,17 @@ for h in cat.get('hairStyles', []):
 for key in ('lipStyles', 'eyeShadowStyles', 'lashStyles'):
     for s in cat.get(key, []):
         check_svg(s.get('file', ''))
+# Backgrounds are 600 x 1000, face stickers 100 x 100, placeable things 200 x 200.
+for key, (w, h) in (('backgrounds', (600, 1000)), ('faceStickers', (100, 100)), ('decorations', (200, 200))):
+    seen = set()
+    for s in cat.get(key, []):
+        for k in ('id', 'name', 'file'):
+            if k not in s:
+                errors.append(f'{key}: an entry is missing "{k}"')
+        if s.get('id') in seen:
+            errors.append(f'{key}: duplicate id {s.get("id")}')
+        seen.add(s.get('id'))
+        check_svg(s.get('file', ''), w, h)
 
 if errors:
     print('Problems found:')
@@ -146,4 +157,5 @@ if errors:
     sys.exit(1)
 print(f'All good: version {cat["version"]}, {len(cat.get("items", []))} items, '
       f'{len(cat.get("rewards", []))} rewards, {len(cat.get("challenges", []))} challenges, '
-      f'{len(cat.get("habits", []))} habits.')
+      f'{len(cat.get("habits", []))} habits, {len(cat.get("backgrounds", []))} backgrounds, '
+      f'{len(cat.get("faceStickers", []))} face stickers, {len(cat.get("decorations", []))} things to place.')

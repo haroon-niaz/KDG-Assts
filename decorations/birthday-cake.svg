@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect x="36" y="120" width="128" height="60" rx="10" fill="#FFC6DD" stroke="#C9567F" stroke-width="3"/>
+  <rect x="52" y="80" width="96" height="44" rx="10" fill="#FFF0F7" stroke="#C9567F" stroke-width="3"/>
+  <path d="M36,140 Q52,152 68,140 T100,140 T132,140 T164,140" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52,96 Q64,106 76,96 T100,96 T124,96 T148,96" fill="none" stroke="#FF8FC7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="186" rx="84" ry="8" fill="#E9E2EE" stroke="#C9C2D0" stroke-width="2"/>
+  <rect x="74" y="56" width="8" height="26" rx="3" fill="#4FA3F7"/>
+  <path d="M78,40 Q86,50 78,56 Q70,50 78,40 Z" fill="#FF9F1C"/>
+  <rect x="96" y="56" width="8" height="26" rx="3" fill="#6CCB5F"/>
+  <path d="M100,40 Q108,50 100,56 Q92,50 100,40 Z" fill="#FF9F1C"/>
+  <rect x="118" y="56" width="8" height="26" rx="3" fill="#A674E8"/>
+  <path d="M122,40 Q130,50 122,56 Q114,50 122,40 Z" fill="#FF9F1C"/>
+  <circle cx="60" cy="160" r="3.5" fill="#E5484D"/>
+  <circle cx="90" cy="166" r="3.5" fill="#FFD84D"/>
+  <circle cx="120" cy="160" r="3.5" fill="#4FA3F7"/>
+  <circle cx="146" cy="166" r="3.5" fill="#6CCB5F"/>
+</svg>

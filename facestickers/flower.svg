@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <circle cx="74.0" cy="50.0" r="16.799999999999997" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5"/>
+  <circle cx="57.4" cy="72.8" r="16.799999999999997" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5"/>
+  <circle cx="30.6" cy="64.1" r="16.799999999999997" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5"/>
+  <circle cx="30.6" cy="35.9" r="16.799999999999997" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5"/>
+  <circle cx="57.4" cy="27.2" r="16.799999999999997" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5"/>
+  <circle cx="50" cy="50" r="10.8" fill="#FFD24D"/>
+  <circle cx="50" cy="50" r="11" fill="#FFD24D" stroke="#E0A010" stroke-width="2"/>
+</svg>
