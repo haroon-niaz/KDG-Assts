@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -18,7 +18,9 @@
     "lilac": "#C8A8F0",
     "mint": "#9BE3C3",
     "peach": "#FFB48A",
-    "coral": "#FF7F57"
+    "coral": "#FF7F57",
+    "sky": "#9CCBF5",
+    "rose": "#E8577E"
   },
   "items": [
     {
@@ -365,6 +367,173 @@
         "blue",
         "silver"
       ]
+    },
+    {
+      "id": "glass-slipper-ball-gown",
+      "name": "glass slipper ball gown",
+      "slot": "dress",
+      "file": "dresses/glass-slipper-ball-gown.svg",
+      "bounds": [
+        34,
+        180,
+        266,
+        544
+      ],
+      "colors": [
+        "lilac",
+        "silver",
+        "pink",
+        "mint",
+        "gold"
+      ]
+    },
+    {
+      "id": "apple-princess-dress",
+      "name": "apple princess dress",
+      "slot": "dress",
+      "file": "dresses/apple-princess-dress.svg",
+      "bounds": [
+        82,
+        160,
+        224,
+        436
+      ],
+      "colors": [
+        "green",
+        "yellow",
+        "white",
+        "lilac",
+        "sky"
+      ]
+    },
+    {
+      "id": "rose-gown",
+      "name": "rose ball gown",
+      "slot": "dress",
+      "file": "dresses/rose-gown.svg",
+      "bounds": [
+        52,
+        170,
+        248,
+        538
+      ],
+      "colors": [
+        "rose",
+        "peach",
+        "lilac",
+        "sky",
+        "white"
+      ]
+    },
+    {
+      "id": "glass-slippers",
+      "name": "glass slippers",
+      "slot": "shoes",
+      "file": "shoes/glass-slippers.svg",
+      "bounds": [
+        100,
+        530,
+        200,
+        564
+      ],
+      "colors": [
+        "sky",
+        "silver",
+        "pink",
+        "lilac"
+      ]
+    },
+    {
+      "id": "riding-hood-cape",
+      "name": "riding hood cape",
+      "slot": "wings",
+      "file": "wings/riding-hood-cape.svg",
+      "bounds": [
+        60,
+        24,
+        240,
+        540
+      ],
+      "colors": [
+        "red",
+        "rose",
+        "purple",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "frog-prince-crown",
+      "name": "frog prince crown",
+      "slot": "hat",
+      "file": "hats/frog-prince-crown.svg",
+      "bounds": [
+        118,
+        0,
+        182,
+        64
+      ],
+      "colors": [
+        "gold",
+        "silver",
+        "green",
+        "pink"
+      ]
+    },
+    {
+      "id": "basket-of-goodies",
+      "name": "basket of goodies",
+      "slot": "bag",
+      "file": "bags/basket-of-goodies.svg",
+      "bounds": [
+        50,
+        282,
+        114,
+        376
+      ],
+      "colors": [
+        "brown",
+        "red",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "pumpkin-purse",
+      "name": "pumpkin purse",
+      "slot": "bag",
+      "file": "bags/pumpkin-purse.svg",
+      "bounds": [
+        188,
+        308,
+        250,
+        392
+      ],
+      "colors": [
+        "orange",
+        "gold",
+        "pink",
+        "lilac"
+      ]
+    },
+    {
+      "id": "magic-rose",
+      "name": "magic rose",
+      "slot": "bag",
+      "file": "bags/magic-rose.svg",
+      "bounds": [
+        56,
+        212,
+        104,
+        334
+      ],
+      "colors": [
+        "red",
+        "rose",
+        "pink",
+        "gold",
+        "white"
+      ]
     }
   ],
   "hairStyles": [
@@ -397,6 +566,12 @@
       "name": "long wavy hair",
       "back": "hair/long-wavy-back.svg",
       "front": "hair/long-wavy-front.svg"
+    },
+    {
+      "id": "long-princess-braid",
+      "name": "long princess braid",
+      "back": "hair/long-princess-braid-back.svg",
+      "front": "hair/long-princess-braid-front.svg"
     }
   ],
   "lipStyles": [
