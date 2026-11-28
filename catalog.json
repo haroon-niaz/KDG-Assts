@@ -2693,10 +2693,10 @@
       "slot": "nails",
       "file": "bags/heart-nails.svg",
       "bounds": [
-        66,
-        320,
+        70,
+        326,
         234,
-        342
+        345
       ],
       "colors": [
         "pink",
@@ -2711,10 +2711,10 @@
       "slot": "nails",
       "file": "bags/polka-dot-nails.svg",
       "bounds": [
-        66,
-        320,
+        70,
+        326,
         234,
-        342
+        345
       ],
       "colors": [
         "coral",
@@ -2729,10 +2729,10 @@
       "slot": "nails",
       "file": "bags/french-tip-nails.svg",
       "bounds": [
-        66,
-        320,
+        70,
+        326,
         234,
-        342
+        345
       ],
       "colors": [
         "pink"
@@ -2744,10 +2744,10 @@
       "slot": "nails",
       "file": "bags/rainbow-nails.svg",
       "bounds": [
-        66,
-        320,
+        70,
+        326,
         234,
-        342
+        345
       ],
       "colors": [
         "pink"
@@ -2759,10 +2759,10 @@
       "slot": "nails",
       "file": "bags/sparkle-star-nails.svg",
       "bounds": [
-        66,
-        320,
+        70,
+        326,
         234,
-        342
+        345
       ],
       "colors": [
         "purple",
@@ -2777,10 +2777,10 @@
       "slot": "nails",
       "file": "bags/flower-nails.svg",
       "bounds": [
-        66,
-        320,
+        70,
+        326,
         234,
-        342
+        345
       ],
       "colors": [
         "turquoise",
@@ -2795,10 +2795,10 @@
       "slot": "nails",
       "file": "bags/candy-stripe-nails.svg",
       "bounds": [
-        66,
-        320,
+        70,
+        326,
         234,
-        342
+        345
       ],
       "colors": [
         "red",
@@ -2812,10 +2812,10 @@
       "slot": "nails",
       "file": "bags/bridal-gold-nails.svg",
       "bounds": [
-        66,
-        320,
+        70,
+        326,
         234,
-        342
+        345
       ],
       "colors": [
         "red"

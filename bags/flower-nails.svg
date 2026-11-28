@@ -1,60 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="74.5" cy="330.875" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="76.0" cy="331.3" r="1.0" fill="#FFFFFF"/>
-  <circle cx="75.0" cy="332.7" r="1.0" fill="#FFFFFF"/>
-  <circle cx="73.3" cy="332.2" r="1.0" fill="#FFFFFF"/>
-  <circle cx="73.3" cy="330.4" r="1.0" fill="#FFFFFF"/>
-  <circle cx="75.0" cy="329.8" r="1.0" fill="#FFFFFF"/>
-  <circle cx="74.5" cy="331.3" r="0.8" fill="#F2C230"/>
-  <ellipse cx="79.5" cy="332.625" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="81.0" cy="333.0" r="1.0" fill="#FFFFFF"/>
-  <circle cx="80.0" cy="334.5" r="1.0" fill="#FFFFFF"/>
-  <circle cx="78.3" cy="333.9" r="1.0" fill="#FFFFFF"/>
-  <circle cx="78.3" cy="332.1" r="1.0" fill="#FFFFFF"/>
-  <circle cx="80.0" cy="331.6" r="1.0" fill="#FFFFFF"/>
-  <circle cx="79.5" cy="333.0" r="0.8" fill="#F2C230"/>
-  <ellipse cx="84.5" cy="332.625" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="86.0" cy="333.0" r="1.0" fill="#FFFFFF"/>
-  <circle cx="85.0" cy="334.5" r="1.0" fill="#FFFFFF"/>
-  <circle cx="83.3" cy="333.9" r="1.0" fill="#FFFFFF"/>
-  <circle cx="83.3" cy="332.1" r="1.0" fill="#FFFFFF"/>
-  <circle cx="85.0" cy="331.6" r="1.0" fill="#FFFFFF"/>
-  <circle cx="84.5" cy="333.0" r="0.8" fill="#F2C230"/>
-  <ellipse cx="89.5" cy="330.875" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="91.0" cy="331.3" r="1.0" fill="#FFFFFF"/>
-  <circle cx="90.0" cy="332.7" r="1.0" fill="#FFFFFF"/>
-  <circle cx="88.3" cy="332.2" r="1.0" fill="#FFFFFF"/>
-  <circle cx="88.3" cy="330.4" r="1.0" fill="#FFFFFF"/>
-  <circle cx="90.0" cy="329.8" r="1.0" fill="#FFFFFF"/>
-  <circle cx="89.5" cy="331.3" r="0.8" fill="#F2C230"/>
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <circle cx="75.2" cy="337.1" r="0.45" fill="#FFFFFF"/>
+  <circle cx="74.72" cy="337.77" r="0.45" fill="#FFFFFF"/>
+  <circle cx="73.93" cy="337.51" r="0.45" fill="#FFFFFF"/>
+  <circle cx="73.93" cy="336.69" r="0.45" fill="#FFFFFF"/>
+  <circle cx="74.72" cy="336.43" r="0.45" fill="#FFFFFF"/>
+  <circle cx="74.5" cy="337.1" r="0.35" fill="#F2C230"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <circle cx="80.2" cy="340.1" r="0.45" fill="#FFFFFF"/>
+  <circle cx="79.72" cy="340.77" r="0.45" fill="#FFFFFF"/>
+  <circle cx="78.93" cy="340.51" r="0.45" fill="#FFFFFF"/>
+  <circle cx="78.93" cy="339.69" r="0.45" fill="#FFFFFF"/>
+  <circle cx="79.72" cy="339.43" r="0.45" fill="#FFFFFF"/>
+  <circle cx="79.5" cy="340.1" r="0.35" fill="#F2C230"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <circle cx="85.2" cy="340.1" r="0.45" fill="#FFFFFF"/>
+  <circle cx="84.72" cy="340.77" r="0.45" fill="#FFFFFF"/>
+  <circle cx="83.93" cy="340.51" r="0.45" fill="#FFFFFF"/>
+  <circle cx="83.93" cy="339.69" r="0.45" fill="#FFFFFF"/>
+  <circle cx="84.72" cy="339.43" r="0.45" fill="#FFFFFF"/>
+  <circle cx="84.5" cy="340.1" r="0.35" fill="#F2C230"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <circle cx="90.2" cy="337.1" r="0.45" fill="#FFFFFF"/>
+  <circle cx="89.72" cy="337.77" r="0.45" fill="#FFFFFF"/>
+  <circle cx="88.93" cy="337.51" r="0.45" fill="#FFFFFF"/>
+  <circle cx="88.93" cy="336.69" r="0.45" fill="#FFFFFF"/>
+  <circle cx="89.72" cy="336.43" r="0.45" fill="#FFFFFF"/>
+  <circle cx="89.5" cy="337.1" r="0.35" fill="#F2C230"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <ellipse cx="74.5" cy="330.875" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="76.0" cy="331.3" r="1.0" fill="#FFFFFF"/>
-  <circle cx="75.0" cy="332.7" r="1.0" fill="#FFFFFF"/>
-  <circle cx="73.3" cy="332.2" r="1.0" fill="#FFFFFF"/>
-  <circle cx="73.3" cy="330.4" r="1.0" fill="#FFFFFF"/>
-  <circle cx="75.0" cy="329.8" r="1.0" fill="#FFFFFF"/>
-  <circle cx="74.5" cy="331.3" r="0.8" fill="#F2C230"/>
-  <ellipse cx="79.5" cy="332.625" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="81.0" cy="333.0" r="1.0" fill="#FFFFFF"/>
-  <circle cx="80.0" cy="334.5" r="1.0" fill="#FFFFFF"/>
-  <circle cx="78.3" cy="333.9" r="1.0" fill="#FFFFFF"/>
-  <circle cx="78.3" cy="332.1" r="1.0" fill="#FFFFFF"/>
-  <circle cx="80.0" cy="331.6" r="1.0" fill="#FFFFFF"/>
-  <circle cx="79.5" cy="333.0" r="0.8" fill="#F2C230"/>
-  <ellipse cx="84.5" cy="332.625" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="86.0" cy="333.0" r="1.0" fill="#FFFFFF"/>
-  <circle cx="85.0" cy="334.5" r="1.0" fill="#FFFFFF"/>
-  <circle cx="83.3" cy="333.9" r="1.0" fill="#FFFFFF"/>
-  <circle cx="83.3" cy="332.1" r="1.0" fill="#FFFFFF"/>
-  <circle cx="85.0" cy="331.6" r="1.0" fill="#FFFFFF"/>
-  <circle cx="84.5" cy="333.0" r="0.8" fill="#F2C230"/>
-  <ellipse cx="89.5" cy="330.875" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="91.0" cy="331.3" r="1.0" fill="#FFFFFF"/>
-  <circle cx="90.0" cy="332.7" r="1.0" fill="#FFFFFF"/>
-  <circle cx="88.3" cy="332.2" r="1.0" fill="#FFFFFF"/>
-  <circle cx="88.3" cy="330.4" r="1.0" fill="#FFFFFF"/>
-  <circle cx="90.0" cy="329.8" r="1.0" fill="#FFFFFF"/>
-  <circle cx="89.5" cy="331.3" r="0.8" fill="#F2C230"/>
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <circle cx="75.2" cy="337.1" r="0.45" fill="#FFFFFF"/>
+  <circle cx="74.72" cy="337.77" r="0.45" fill="#FFFFFF"/>
+  <circle cx="73.93" cy="337.51" r="0.45" fill="#FFFFFF"/>
+  <circle cx="73.93" cy="336.69" r="0.45" fill="#FFFFFF"/>
+  <circle cx="74.72" cy="336.43" r="0.45" fill="#FFFFFF"/>
+  <circle cx="74.5" cy="337.1" r="0.35" fill="#F2C230"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <circle cx="80.2" cy="340.1" r="0.45" fill="#FFFFFF"/>
+  <circle cx="79.72" cy="340.77" r="0.45" fill="#FFFFFF"/>
+  <circle cx="78.93" cy="340.51" r="0.45" fill="#FFFFFF"/>
+  <circle cx="78.93" cy="339.69" r="0.45" fill="#FFFFFF"/>
+  <circle cx="79.72" cy="339.43" r="0.45" fill="#FFFFFF"/>
+  <circle cx="79.5" cy="340.1" r="0.35" fill="#F2C230"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <circle cx="85.2" cy="340.1" r="0.45" fill="#FFFFFF"/>
+  <circle cx="84.72" cy="340.77" r="0.45" fill="#FFFFFF"/>
+  <circle cx="83.93" cy="340.51" r="0.45" fill="#FFFFFF"/>
+  <circle cx="83.93" cy="339.69" r="0.45" fill="#FFFFFF"/>
+  <circle cx="84.72" cy="339.43" r="0.45" fill="#FFFFFF"/>
+  <circle cx="84.5" cy="340.1" r="0.35" fill="#F2C230"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <circle cx="90.2" cy="337.1" r="0.45" fill="#FFFFFF"/>
+  <circle cx="89.72" cy="337.77" r="0.45" fill="#FFFFFF"/>
+  <circle cx="88.93" cy="337.51" r="0.45" fill="#FFFFFF"/>
+  <circle cx="88.93" cy="336.69" r="0.45" fill="#FFFFFF"/>
+  <circle cx="89.72" cy="336.43" r="0.45" fill="#FFFFFF"/>
+  <circle cx="89.5" cy="337.1" r="0.35" fill="#F2C230"/>
   </g>
 </svg>

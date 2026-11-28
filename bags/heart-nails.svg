@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="74.5" cy="330.875" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <path d="M74.5,333.1 C71.9,331.4 72.9,329.0 74.5,330.6 C76.1,329.0 77.1,331.4 74.5,333.1 Z" fill="#FFFFFF"/>
-  <ellipse cx="79.5" cy="332.625" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <path d="M79.5,334.8 C76.9,333.1 77.9,330.7 79.5,332.3 C81.1,330.7 82.1,333.1 79.5,334.8 Z" fill="#FFFFFF"/>
-  <ellipse cx="84.5" cy="332.625" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <path d="M84.5,334.8 C81.9,333.1 82.9,330.7 84.5,332.3 C86.1,330.7 87.1,333.1 84.5,334.8 Z" fill="#FFFFFF"/>
-  <ellipse cx="89.5" cy="330.875" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <path d="M89.5,333.1 C86.9,331.4 87.9,329.0 89.5,330.6 C91.1,329.0 92.1,331.4 89.5,333.1 Z" fill="#FFFFFF"/>
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M74.5,338.0 C73.3,337.2 73.7,336.0 74.5,336.8 C75.3,336.0 75.7,337.2 74.5,338.0 Z" fill="#FFFFFF"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M79.5,341.0 C78.3,340.2 78.7,339.0 79.5,339.8 C80.3,339.0 80.7,340.2 79.5,341.0 Z" fill="#FFFFFF"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M84.5,341.0 C83.3,340.2 83.7,339.0 84.5,339.8 C85.3,339.0 85.7,340.2 84.5,341.0 Z" fill="#FFFFFF"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M89.5,338.0 C88.3,337.2 88.7,336.0 89.5,336.8 C90.3,336.0 90.7,337.2 89.5,338.0 Z" fill="#FFFFFF"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <ellipse cx="74.5" cy="330.875" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <path d="M74.5,333.1 C71.9,331.4 72.9,329.0 74.5,330.6 C76.1,329.0 77.1,331.4 74.5,333.1 Z" fill="#FFFFFF"/>
-  <ellipse cx="79.5" cy="332.625" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <path d="M79.5,334.8 C76.9,333.1 77.9,330.7 79.5,332.3 C81.1,330.7 82.1,333.1 79.5,334.8 Z" fill="#FFFFFF"/>
-  <ellipse cx="84.5" cy="332.625" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <path d="M84.5,334.8 C81.9,333.1 82.9,330.7 84.5,332.3 C86.1,330.7 87.1,333.1 84.5,334.8 Z" fill="#FFFFFF"/>
-  <ellipse cx="89.5" cy="330.875" rx="4.2" ry="5.4" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <path d="M89.5,333.1 C86.9,331.4 87.9,329.0 89.5,330.6 C91.1,329.0 92.1,331.4 89.5,333.1 Z" fill="#FFFFFF"/>
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M74.5,338.0 C73.3,337.2 73.7,336.0 74.5,336.8 C75.3,336.0 75.7,337.2 74.5,338.0 Z" fill="#FFFFFF"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M79.5,341.0 C78.3,340.2 78.7,339.0 79.5,339.8 C80.3,339.0 80.7,340.2 79.5,341.0 Z" fill="#FFFFFF"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M84.5,341.0 C83.3,340.2 83.7,339.0 84.5,339.8 C85.3,339.0 85.7,340.2 84.5,341.0 Z" fill="#FFFFFF"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M89.5,338.0 C88.3,337.2 88.7,336.0 89.5,336.8 C90.3,336.0 90.7,337.2 89.5,338.0 Z" fill="#FFFFFF"/>
   </g>
 </svg>
