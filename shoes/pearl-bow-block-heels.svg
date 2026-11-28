@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M139,549 L147,549 L147,560 L139.5,560 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M106,546 Q106,535 118,533 L138,535 Q147,539 147,546 L145,551 L108,551 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M104,551 L132,551 L132,555 L104,555 Z" fill="{{dark}}"/>
+  <path d="M118,538 L110,532 L110,544 Z" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M118,538 L126,532 L126,544 Z" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="118" cy="538" r="2.6" fill="{{light}}" stroke="#FFFFFF" stroke-width="0.6"/>
+  <circle cx="128.0" cy="545" r="1.3" fill="#FFFDF6"/>
+  <circle cx="132.0" cy="545" r="1.3" fill="#FFFDF6"/>
+  <circle cx="136.0" cy="545" r="1.3" fill="#FFFDF6"/>
+  <circle cx="140.0" cy="545" r="1.3" fill="#FFFDF6"/>
+  <circle cx="144.0" cy="545" r="1.3" fill="#FFFDF6"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M139,549 L147,549 L147,560 L139.5,560 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M106,546 Q106,535 118,533 L138,535 Q147,539 147,546 L145,551 L108,551 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M104,551 L132,551 L132,555 L104,555 Z" fill="{{dark}}"/>
+  <path d="M118,538 L110,532 L110,544 Z" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M118,538 L126,532 L126,544 Z" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="118" cy="538" r="2.6" fill="{{light}}" stroke="#FFFFFF" stroke-width="0.6"/>
+  <circle cx="128.0" cy="545" r="1.3" fill="#FFFDF6"/>
+  <circle cx="132.0" cy="545" r="1.3" fill="#FFFDF6"/>
+  <circle cx="136.0" cy="545" r="1.3" fill="#FFFDF6"/>
+  <circle cx="140.0" cy="545" r="1.3" fill="#FFFDF6"/>
+  <circle cx="144.0" cy="545" r="1.3" fill="#FFFDF6"/>
+  </g>
+</svg>

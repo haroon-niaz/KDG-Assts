@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <circle cx="234.0" cy="330.0" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="233.5" cy="325.3" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="231.9" cy="321.0" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="229.3" cy="317.3" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="226.0" cy="314.4" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="222.1" cy="312.6" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="218.0" cy="312.0" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="213.9" cy="312.6" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="210.0" cy="314.4" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="206.7" cy="317.3" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="204.1" cy="321.0" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="202.5" cy="325.3" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <circle cx="202.0" cy="330.0" r="1.8" fill="#FFFDF6" stroke="#C8BFB0" stroke-width="0.4"/>
+  <path d="M198,332 Q218,326 238,332 L242,366 Q218,378 194,366 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M198,332 Q218,326 238,332 L238,338 Q218,332 198,338 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="214" cy="331" r="2.2" fill="#E8B828" stroke="#A87A10" stroke-width="0.6"/>
+  <circle cx="222" cy="331" r="2.2" fill="#E8B828" stroke="#A87A10" stroke-width="0.6"/>
+  <circle cx="206" cy="346" r="1.4" fill="#FFFDF6"/>
+  <circle cx="218" cy="344" r="1.4" fill="#FFFDF6"/>
+  <circle cx="230" cy="346" r="1.4" fill="#FFFDF6"/>
+  <circle cx="212" cy="356" r="1.4" fill="#FFFDF6"/>
+  <circle cx="224" cy="356" r="1.4" fill="#FFFDF6"/>
+  <circle cx="218" cy="366" r="1.4" fill="#FFFDF6"/>
+  <circle cx="221.4" cy="354.0" r="2.38" fill="{{light}}"/>
+  <circle cx="219.1" cy="357.2" r="2.38" fill="{{light}}"/>
+  <circle cx="215.2" cy="356.0" r="2.38" fill="{{light}}"/>
+  <circle cx="215.2" cy="352.0" r="2.38" fill="{{light}}"/>
+  <circle cx="219.1" cy="350.8" r="2.38" fill="{{light}}"/>
+  <circle cx="218" cy="354" r="1.53" fill="#E8B828"/>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -2820,6 +2820,486 @@
       "colors": [
         "red"
       ]
+    },
+    {
+      "id": "royal-zari-lehenga",
+      "name": "royal zari lehenga",
+      "slot": "dress",
+      "file": "dresses/royal-zari-lehenga.svg",
+      "bounds": [
+        34,
+        160,
+        266,
+        546
+      ],
+      "colors": [
+        "red",
+        "maroon",
+        "pink",
+        "emerald"
+      ]
+    },
+    {
+      "id": "mirror-work-lehenga",
+      "name": "mirror work lehenga",
+      "slot": "dress",
+      "file": "dresses/mirror-work-lehenga.svg",
+      "bounds": [
+        34,
+        160,
+        266,
+        546
+      ],
+      "colors": [
+        "pink",
+        "maroon",
+        "purple",
+        "teal"
+      ]
+    },
+    {
+      "id": "anarkali-bridal-gown",
+      "name": "anarkali bridal gown",
+      "slot": "dress",
+      "file": "dresses/anarkali-bridal-gown.svg",
+      "bounds": [
+        34,
+        160,
+        266,
+        546
+      ],
+      "colors": [
+        "maroon",
+        "red",
+        "emerald",
+        "purple"
+      ]
+    },
+    {
+      "id": "gota-gharara",
+      "name": "gota gharara",
+      "slot": "dress",
+      "file": "dresses/gota-gharara.svg",
+      "bounds": [
+        34,
+        160,
+        266,
+        546
+      ],
+      "colors": [
+        "emerald",
+        "pink",
+        "red",
+        "yellow"
+      ]
+    },
+    {
+      "id": "silver-tissue-lehenga",
+      "name": "silver tissue lehenga",
+      "slot": "dress",
+      "file": "dresses/silver-tissue-lehenga.svg",
+      "bounds": [
+        34,
+        160,
+        266,
+        546
+      ],
+      "colors": [
+        "lilac",
+        "peach",
+        "mint",
+        "sky"
+      ]
+    },
+    {
+      "id": "walima-gown",
+      "name": "walima gown",
+      "slot": "dress",
+      "file": "dresses/walima-gown.svg",
+      "bounds": [
+        34,
+        160,
+        266,
+        546
+      ],
+      "colors": [
+        "sky",
+        "lilac",
+        "peach",
+        "white"
+      ]
+    },
+    {
+      "id": "peplum-lehenga",
+      "name": "peplum lehenga",
+      "slot": "dress",
+      "file": "dresses/peplum-lehenga.svg",
+      "bounds": [
+        34,
+        160,
+        266,
+        546
+      ],
+      "colors": [
+        "coral",
+        "pink",
+        "teal",
+        "red"
+      ]
+    },
+    {
+      "id": "tiered-ruffle-lehenga",
+      "name": "tiered ruffle lehenga",
+      "slot": "dress",
+      "file": "dresses/tiered-ruffle-lehenga.svg",
+      "bounds": [
+        34,
+        160,
+        266,
+        546
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "orange",
+        "purple"
+      ]
+    },
+    {
+      "id": "velvet-bridal-maxi",
+      "name": "velvet bridal maxi",
+      "slot": "dress",
+      "file": "dresses/velvet-bridal-maxi.svg",
+      "bounds": [
+        34,
+        160,
+        266,
+        546
+      ],
+      "colors": [
+        "maroon",
+        "emerald",
+        "blue",
+        "purple"
+      ]
+    },
+    {
+      "id": "jaal-lehenga",
+      "name": "jaal lehenga",
+      "slot": "dress",
+      "file": "dresses/jaal-lehenga.svg",
+      "bounds": [
+        34,
+        160,
+        266,
+        546
+      ],
+      "colors": [
+        "red",
+        "maroon",
+        "pink",
+        "teal"
+      ]
+    },
+    {
+      "id": "zari-stiletto-heels",
+      "name": "zari high heels",
+      "slot": "shoes",
+      "file": "shoes/zari-stiletto-heels.svg",
+      "bounds": [
+        100,
+        526,
+        200,
+        572
+      ],
+      "colors": [
+        "gold",
+        "silver",
+        "red"
+      ]
+    },
+    {
+      "id": "crystal-strap-heels",
+      "name": "crystal strap high heels",
+      "slot": "shoes",
+      "file": "shoes/crystal-strap-heels.svg",
+      "bounds": [
+        100,
+        526,
+        200,
+        572
+      ],
+      "colors": [
+        "silver",
+        "gold",
+        "red"
+      ]
+    },
+    {
+      "id": "jewel-drop-sandals",
+      "name": "jewel drop high heels",
+      "slot": "shoes",
+      "file": "shoes/jewel-drop-sandals.svg",
+      "bounds": [
+        100,
+        526,
+        200,
+        572
+      ],
+      "colors": [
+        "red",
+        "gold",
+        "silver"
+      ]
+    },
+    {
+      "id": "embroidered-block-heels",
+      "name": "embroidered block heels",
+      "slot": "shoes",
+      "file": "shoes/embroidered-block-heels.svg",
+      "bounds": [
+        100,
+        526,
+        200,
+        572
+      ],
+      "colors": [
+        "gold",
+        "red",
+        "silver"
+      ]
+    },
+    {
+      "id": "pearl-bow-block-heels",
+      "name": "pearl bow block heels",
+      "slot": "shoes",
+      "file": "shoes/pearl-bow-block-heels.svg",
+      "bounds": [
+        100,
+        526,
+        200,
+        572
+      ],
+      "colors": [
+        "silver",
+        "gold",
+        "red"
+      ]
+    },
+    {
+      "id": "velvet-kitten-heels",
+      "name": "velvet kitten heels",
+      "slot": "shoes",
+      "file": "shoes/velvet-kitten-heels.svg",
+      "bounds": [
+        100,
+        526,
+        200,
+        572
+      ],
+      "colors": [
+        "red",
+        "gold",
+        "silver"
+      ]
+    },
+    {
+      "id": "rani-haar",
+      "name": "rani haar",
+      "slot": "necklace",
+      "file": "jewels/rani-haar.svg",
+      "bounds": [
+        118,
+        164,
+        182,
+        276
+      ],
+      "colors": [
+        "red",
+        "emerald",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "pearl-satlada",
+      "name": "pearl satlada",
+      "slot": "necklace",
+      "file": "jewels/pearl-satlada.svg",
+      "bounds": [
+        118,
+        164,
+        182,
+        248
+      ],
+      "colors": [
+        "red",
+        "emerald",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "chandbali-earrings",
+      "name": "chandbali earrings",
+      "slot": "earrings",
+      "file": "earrings/chandbali-earrings.svg",
+      "bounds": [
+        82,
+        112,
+        218,
+        150
+      ],
+      "colors": [
+        "red",
+        "emerald",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "tikka-jhoomar-set",
+      "name": "tikka and jhoomar",
+      "slot": "tikka",
+      "file": "hats/tikka-jhoomar-set.svg",
+      "bounds": [
+        94,
+        34,
+        160,
+        110
+      ],
+      "colors": [
+        "red",
+        "emerald",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "bridal-nath",
+      "name": "bridal nath",
+      "slot": "nose",
+      "file": "glasses/bridal-nath.svg",
+      "bounds": [
+        148,
+        90,
+        210,
+        156
+      ],
+      "colors": [
+        "red",
+        "emerald",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "bridal-tiara",
+      "name": "bridal tiara",
+      "slot": "hat",
+      "file": "hats/bridal-tiara.svg",
+      "bounds": [
+        96,
+        34,
+        204,
+        72
+      ],
+      "colors": [
+        "red",
+        "emerald",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "bridal-potli",
+      "name": "bridal potli",
+      "slot": "bag",
+      "file": "bags/bridal-potli.svg",
+      "bounds": [
+        184,
+        326,
+        252,
+        420
+      ],
+      "colors": [
+        "red",
+        "maroon",
+        "pink",
+        "emerald"
+      ]
+    },
+    {
+      "id": "zardozi-box-clutch",
+      "name": "zardozi box clutch",
+      "slot": "bag",
+      "file": "bags/zardozi-box-clutch.svg",
+      "bounds": [
+        186,
+        308,
+        254,
+        352
+      ],
+      "colors": [
+        "maroon",
+        "red",
+        "emerald",
+        "blue"
+      ]
+    },
+    {
+      "id": "pearl-frame-purse",
+      "name": "pearl frame purse",
+      "slot": "bag",
+      "file": "bags/pearl-frame-purse.svg",
+      "bounds": [
+        192,
+        310,
+        244,
+        372
+      ],
+      "colors": [
+        "pink",
+        "red",
+        "white",
+        "lilac"
+      ]
+    },
+    {
+      "id": "mirror-envelope-clutch",
+      "name": "mirror work clutch",
+      "slot": "bag",
+      "file": "bags/mirror-envelope-clutch.svg",
+      "bounds": [
+        188,
+        320,
+        250,
+        354
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "teal",
+        "purple"
+      ]
+    },
+    {
+      "id": "heart-minaudiere",
+      "name": "jewelled heart clutch",
+      "slot": "bag",
+      "file": "bags/heart-minaudiere.svg",
+      "bounds": [
+        198,
+        330,
+        244,
+        388
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "gold",
+        "maroon"
+      ]
     }
   ],
   "hairStyles": [
@@ -2870,6 +3350,36 @@
       "name": "long twin braids",
       "back": "hair/two-braids-back.svg",
       "front": "hair/two-braids-front.svg"
+    },
+    {
+      "id": "bridal-side-bun",
+      "name": "bridal side bun",
+      "back": "hair/bridal-side-bun-back.svg",
+      "front": "hair/bridal-side-bun-front.svg"
+    },
+    {
+      "id": "paranda-braid",
+      "name": "paranda braid",
+      "back": "hair/paranda-braid-back.svg",
+      "front": "hair/paranda-braid-front.svg"
+    },
+    {
+      "id": "flower-waves",
+      "name": "waves with flowers",
+      "back": "hair/flower-waves-back.svg",
+      "front": "hair/flower-waves-front.svg"
+    },
+    {
+      "id": "crown-braid",
+      "name": "crown braid",
+      "back": "hair/crown-braid-back.svg",
+      "front": "hair/crown-braid-front.svg"
+    },
+    {
+      "id": "half-up-curls",
+      "name": "half-up curls",
+      "back": "hair/half-up-curls-back.svg",
+      "front": "hair/half-up-curls-front.svg"
     }
   ],
   "lipStyles": [
@@ -4017,6 +4527,31 @@
       "id": "snowy-land",
       "name": "Snowy land",
       "file": "backgrounds/snowy-land.svg"
+    },
+    {
+      "id": "mehndi-night",
+      "name": "Mehndi night",
+      "file": "backgrounds/mehndi-night.svg"
+    },
+    {
+      "id": "baraat-night",
+      "name": "Baraat night",
+      "file": "backgrounds/baraat-night.svg"
+    },
+    {
+      "id": "nikah-stage",
+      "name": "Nikah stage",
+      "file": "backgrounds/nikah-stage.svg"
+    },
+    {
+      "id": "walima-hall",
+      "name": "Walima hall",
+      "file": "backgrounds/walima-hall.svg"
+    },
+    {
+      "id": "dholki-courtyard",
+      "name": "Dholki courtyard",
+      "file": "backgrounds/dholki-courtyard.svg"
     }
   ],
   "faceStickers": [
