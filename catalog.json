@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -4060,22 +4060,6 @@
       ],
       "colors": [
         "black"
-      ]
-    },
-    {
-      "id": "oakville-sports-shorts",
-      "name": "Oakville sports shorts",
-      "slot": "bottom",
-      "file": "bottoms/oakville-sports-shorts.svg",
-      "bounds": [
-        108,
-        276,
-        192,
-        390
-      ],
-      "colors": [
-        "navy",
-        "blue"
       ]
     },
     {
