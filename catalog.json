@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -3300,6 +3300,200 @@
         "gold",
         "maroon"
       ]
+    },
+    {
+      "id": "mehndi-gharara",
+      "name": "mehndi gharara",
+      "slot": "dress",
+      "file": "dresses/mehndi-gharara.svg",
+      "bounds": [
+        60,
+        160,
+        240,
+        546
+      ],
+      "colors": [
+        "yellow",
+        "green",
+        "orange",
+        "emerald"
+      ]
+    },
+    {
+      "id": "green-gota-lehenga",
+      "name": "green gota lehenga",
+      "slot": "dress",
+      "file": "dresses/green-gota-lehenga.svg",
+      "bounds": [
+        60,
+        160,
+        240,
+        546
+      ],
+      "colors": [
+        "green",
+        "emerald",
+        "orange",
+        "pink"
+      ]
+    },
+    {
+      "id": "mehndi-angrakha",
+      "name": "mehndi angrakha",
+      "slot": "dress",
+      "file": "dresses/mehndi-angrakha.svg",
+      "bounds": [
+        60,
+        160,
+        240,
+        546
+      ],
+      "colors": [
+        "orange",
+        "yellow",
+        "pink",
+        "emerald"
+      ]
+    },
+    {
+      "id": "phulkari-frock",
+      "name": "phulkari frock",
+      "slot": "dress",
+      "file": "dresses/phulkari-frock.svg",
+      "bounds": [
+        60,
+        160,
+        240,
+        546
+      ],
+      "colors": [
+        "yellow",
+        "green",
+        "orange",
+        "emerald"
+      ]
+    },
+    {
+      "id": "sister-sharara-suit",
+      "name": "sister sharara suit",
+      "slot": "dress",
+      "file": "dresses/sister-sharara-suit.svg",
+      "bounds": [
+        40,
+        160,
+        260,
+        546
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "mint",
+        "peach"
+      ]
+    },
+    {
+      "id": "friend-anarkali",
+      "name": "friend anarkali",
+      "slot": "dress",
+      "file": "dresses/friend-anarkali.svg",
+      "bounds": [
+        40,
+        160,
+        260,
+        546
+      ],
+      "colors": [
+        "sky",
+        "pink",
+        "lilac",
+        "coral"
+      ]
+    },
+    {
+      "id": "guest-lehenga-choli",
+      "name": "guest lehenga choli",
+      "slot": "dress",
+      "file": "dresses/guest-lehenga-choli.svg",
+      "bounds": [
+        40,
+        160,
+        260,
+        546
+      ],
+      "colors": [
+        "teal",
+        "pink",
+        "purple",
+        "coral"
+      ]
+    },
+    {
+      "id": "sequin-guest-gown",
+      "name": "sequin party gown",
+      "slot": "dress",
+      "file": "dresses/sequin-guest-gown.svg",
+      "bounds": [
+        40,
+        160,
+        260,
+        546
+      ],
+      "colors": [
+        "lilac",
+        "peach",
+        "sky",
+        "mint"
+      ]
+    },
+    {
+      "id": "cape-kurta-set",
+      "name": "cape kurta set",
+      "slot": "dress",
+      "file": "dresses/cape-kurta-set.svg",
+      "bounds": [
+        40,
+        160,
+        260,
+        546
+      ],
+      "colors": [
+        "mint",
+        "peach",
+        "sky",
+        "rose"
+      ]
+    },
+    {
+      "id": "jasmine-gajra",
+      "name": "jasmine gajra",
+      "slot": "bangles",
+      "file": "bags/jasmine-gajra.svg",
+      "bounds": [
+        68,
+        292,
+        232,
+        318
+      ],
+      "colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "rose-gajra",
+      "name": "rose gajra",
+      "slot": "bangles",
+      "file": "bags/rose-gajra.svg",
+      "bounds": [
+        68,
+        292,
+        232,
+        318
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "orange"
+      ]
     }
   ],
   "hairStyles": [
@@ -4691,6 +4885,41 @@
       "id": "swing",
       "name": "swing",
       "file": "decorations/swing.svg"
+    },
+    {
+      "id": "phoolon-ki-chadar",
+      "name": "Phoolon ki chadar",
+      "file": "decorations/phoolon-ki-chadar.svg"
+    },
+    {
+      "id": "dholki",
+      "name": "Dholki",
+      "file": "decorations/dholki.svg"
+    },
+    {
+      "id": "thaal-with-diyas",
+      "name": "Thaal with diyas",
+      "file": "decorations/thaal-with-diyas.svg"
+    },
+    {
+      "id": "rose-petals",
+      "name": "Rose petals",
+      "file": "decorations/rose-petals.svg"
+    },
+    {
+      "id": "doli",
+      "name": "Doli",
+      "file": "decorations/doli.svg"
+    },
+    {
+      "id": "wedding-cake",
+      "name": "Wedding cake",
+      "file": "decorations/wedding-cake.svg"
+    },
+    {
+      "id": "mithai-box",
+      "name": "Mithai box",
+      "file": "decorations/mithai-box.svg"
     }
   ]
 }
