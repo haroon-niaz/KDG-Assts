@@ -23,6 +23,9 @@ BUILT_IN_ITEMS = {
 ICONS = {'rain', 'sun', 'snow', 'beach', 'school', 'birthday', 'party', 'wedding', 'moon',
          'ballet', 'magic', 'hero', 'garden', 'color', 'star', 'heart', 'night'}
 WEATHER = {'none', 'rain', 'snow', 'sun', 'confetti', 'hearts', 'sparkle', 'night'}
+HABIT_ICONS = {'clean_hands', 'water_drop', 'soap', 'bubbles', 'shower', 'towel', 'timer', 'drink', 'smile',
+               'sun', 'wash_face', 'clothes', 'breakfast', 'school_bag', 'bath', 'pajamas', 'book', 'bed',
+               'moon', 'food', 'toys', 'wave', 'star', 'heart', 'toothbrush'}
 errors = []
 
 
@@ -103,6 +106,32 @@ for ch in cat.get('challenges', []):
             if c not in palette:
                 errors.append(f'{where}: color "{c}" is not in "palette"')
 
+habit_ids = set()
+for h in cat.get('habits', []):
+    hid = h.get('id', '?')
+    if hid in habit_ids:
+        errors.append(f'habit {hid}: id used twice')
+    habit_ids.add(hid)
+    for key in ('id', 'icon', 'say', 'steps', 'cheer'):
+        if key not in h:
+            errors.append(f'habit {hid}: missing "{key}"')
+    if len(h.get('steps', [])) < 2:
+        errors.append(f'habit {hid}: needs at least 2 steps')
+    for n, st in enumerate([h] + h.get('steps', [])):
+        if st.get('icon') not in HABIT_ICONS:
+            where = f'habit {hid}' + (f', step {n}' if n else '')
+            errors.append(f'{where}: unknown icon "{st.get("icon")}" (use one of {", ".join(sorted(HABIT_ICONS))})')
+        if n and not st.get('say'):
+            errors.append(f'habit {hid}, step {n}: missing "say"')
+
+for letter, w in cat.get('tracingWords', {}).items():
+    if len(letter) != 1 or not letter.isalpha():
+        errors.append(f'tracingWords: "{letter}" should be a single letter')
+    if not w.get('word'):
+        errors.append(f'tracingWords {letter}: missing "word"')
+    if w.get('item') and w['item'] not in known_items:
+        errors.append(f'tracingWords {letter}: unknown item "{w["item"]}"')
+
 for h in cat.get('hairStyles', []):
     check_svg(h.get('back', ''))
     check_svg(h.get('front', ''))
@@ -116,4 +145,5 @@ if errors:
         print(' -', e)
     sys.exit(1)
 print(f'All good: version {cat["version"]}, {len(cat.get("items", []))} items, '
-      f'{len(cat.get("rewards", []))} rewards, {len(cat.get("challenges", []))} challenges.')
+      f'{len(cat.get("rewards", []))} rewards, {len(cat.get("challenges", []))} challenges, '
+      f'{len(cat.get("habits", []))} habits.')
