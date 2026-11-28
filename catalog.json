@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -4092,6 +4092,74 @@
       "colors": [
         "navy",
         "blue"
+      ]
+    },
+    {
+      "id": "oakville-mary-janes",
+      "name": "Oakville Mary Jane shoes",
+      "slot": "shoes",
+      "file": "shoes/oakville-mary-janes.svg",
+      "bounds": [
+        100,
+        496,
+        200,
+        558
+      ],
+      "colors": [
+        "black",
+        "brown",
+        "navy"
+      ]
+    },
+    {
+      "id": "oakville-lace-ups",
+      "name": "Oakville lace-up shoes",
+      "slot": "shoes",
+      "file": "shoes/oakville-lace-ups.svg",
+      "bounds": [
+        100,
+        512,
+        200,
+        558
+      ],
+      "colors": [
+        "black",
+        "brown",
+        "navy"
+      ]
+    },
+    {
+      "id": "black-ankle-boots",
+      "name": "black ankle boots",
+      "slot": "shoes",
+      "file": "shoes/black-ankle-boots.svg",
+      "bounds": [
+        100,
+        496,
+        200,
+        558
+      ],
+      "colors": [
+        "black",
+        "brown",
+        "navy"
+      ]
+    },
+    {
+      "id": "black-tall-boots",
+      "name": "black tall boots",
+      "slot": "shoes",
+      "file": "shoes/black-tall-boots.svg",
+      "bounds": [
+        100,
+        434,
+        200,
+        564
+      ],
+      "colors": [
+        "black",
+        "brown",
+        "navy"
       ]
     }
   ],
