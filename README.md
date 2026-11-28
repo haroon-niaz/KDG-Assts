@@ -102,10 +102,12 @@ The next time the game opens with internet, it says "New clothes arrived!" and t
 
 ## Learning games
 
-The game has three learning activities under the green games button:
+The game has these learning activities under the green games button:
 
-- **Dress for the day**: the voice sets a challenge, like "Oh no, it's raining!", and she dresses the doll for it. These challenges come from this repository, so you can add new ones any time.
-- **Listen and find**: the voice says "Find the blue sneakers!" and she taps the right one. This one is made up by the game from the items it has, so there's nothing to add here.
+- **Dress for the day**: the voice sets a challenge, like "Oh no, it's raining!", and she dresses the doll for it. The challenges come from this repository (`challenges`).
+- **Good habits**: she puts the steps of a routine in order, like washing hands or getting ready for bed. The routines come from this repository (`habits`). Tidying the wardrobe is built into the game.
+- **Tracing**: she traces capital letters and numbers with a glitter finger. Each letter says a word, like "A is for apple". The words come from this repository (`tracingWords`).
+- **Listen and find**, **Memory match**, **Number shop** and **Spot the difference** are made up by the game from the items it has, so new items show up in them on their own.
 - **Sticker book**: every star she earns counts. Reward items unlock at set numbers of stars and become stickers in her book.
 
 Nobody can fail. A wrong pick only gets a gentle hint, and every finished challenge earns at least one star.
@@ -144,6 +146,40 @@ Stars: 3 when every goal is met. If some are missing, the first tap on the tick 
 Raise `"version"` and commit, just like for a new item. The new challenge card appears the next time the game opens with internet.
 
 **The game's own item ids**: `party`, `sundress`, `gown`, `tshirt`, `blouse`, `hoodie`, `skirt`, `jeans`, `shorts`, `sneakers`, `boots`, `partyshoes`, `crown`, `sunhat`, `beanie`, `bow`, `handbag`, `umbrella`, `wand`, `necklace`, `scarf`, `sunglasses`, `heartglasses`, `tutu`, `kameez`, `mermaid`, `rainbow`, `raincoat`, `frock`, `tiara`, `flowercrown`, `catears`, `balloon`, `teddy`, `icecream`, `bouquet`, `dupatta`, `starpendant`, `starglasses`, `roundglasses`, `fairywings`, `butterflywings`, `cape`.
+
+### Adding a good habit
+
+Add an entry to the `"habits"` list in `catalog.json`. She sees the steps as shuffled picture cards and taps them in order. A card tapped too early wiggles and the right one glows, and at the end the voice goes through all the steps with her. She earns 3 stars, or 2 if she needed help.
+
+```json
+{
+  "id": "wash-hands",
+  "icon": "clean_hands",
+  "say": "Let's wash our hands!",
+  "steps": [
+    { "icon": "water_drop", "say": "Wet your hands with water." },
+    { "icon": "soap", "say": "Put on some soap." },
+    { "icon": "towel", "say": "Dry your hands with a towel." }
+  ],
+  "cheer": "Squeaky clean hands!"
+}
+```
+
+- **icon** (for the habit and for each step) is one of: `clean_hands`, `water_drop`, `soap`, `bubbles`, `shower`, `towel`, `timer`, `drink`, `smile`, `sun`, `wash_face`, `clothes`, `breakfast`, `school_bag`, `bath`, `pajamas`, `book`, `bed`, `moon`, `food`, `toys`, `wave`, `star`, `heart`, `toothbrush`.
+- **steps**: 2 to 6 steps work best on a phone, in the right order. Use a different picture for each step, so she can tell them apart.
+
+### Changing the tracing words
+
+`"tracingWords"` gives each letter its word, and optionally an item to show when she finishes tracing it:
+
+```json
+"tracingWords": {
+  "D": { "word": "dress", "item": "party" },
+  "K": { "word": "kite" }
+}
+```
+
+Letters left out use the game's own words.
 
 ### Adding a reward item
 
