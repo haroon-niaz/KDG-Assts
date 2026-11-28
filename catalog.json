@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -5626,6 +5626,66 @@
       "id": "mithai-box",
       "name": "Mithai box",
       "file": "decorations/mithai-box.svg"
+    },
+    {
+      "id": "school-desk",
+      "name": "School desk",
+      "file": "decorations/school-desk.svg"
+    },
+    {
+      "id": "school-chair",
+      "name": "School chair",
+      "file": "decorations/school-chair.svg"
+    },
+    {
+      "id": "teacher-desk",
+      "name": "Teacher desk",
+      "file": "decorations/teacher-desk.svg"
+    },
+    {
+      "id": "globe",
+      "name": "Globe",
+      "file": "decorations/globe.svg"
+    },
+    {
+      "id": "pencil-cup",
+      "name": "Pencil cup",
+      "file": "decorations/pencil-cup.svg"
+    },
+    {
+      "id": "book-stack",
+      "name": "Books",
+      "file": "decorations/book-stack.svg"
+    },
+    {
+      "id": "apple-for-teacher",
+      "name": "Apple for teacher",
+      "file": "decorations/apple-for-teacher.svg"
+    },
+    {
+      "id": "easel-board",
+      "name": "Chalkboard",
+      "file": "decorations/easel-board.svg"
+    },
+    {
+      "id": "school-backpack",
+      "name": "School backpack",
+      "file": "decorations/school-backpack.svg"
+    },
+    {
+      "id": "alphabet-blocks",
+      "name": "Alphabet blocks",
+      "file": "decorations/alphabet-blocks.svg"
+    },
+    {
+      "id": "crayon-box",
+      "name": "Crayons",
+      "file": "decorations/crayon-box.svg"
+    },
+    {
+      "id": "wall-clock",
+      "name": "Clock",
+      "file": "decorations/wall-clock.svg"
     }
   ]
 }
