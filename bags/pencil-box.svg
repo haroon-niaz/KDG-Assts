@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M52,314 L112,314 L112,342 L52,342 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M52,314 L112,314 L112,322 L52,322 Z" fill="{{dark}}"/>
+  <path d="M60,300 L66,300 L66,316 L60,316 Z" fill="#FF6B6B"/>
+  <path d="M60,300 L63,292 L66,300 Z" fill="#F2D6A2"/>
+  <path d="M70,300 L76,300 L76,316 L70,316 Z" fill="#FFD84D"/>
+  <path d="M70,300 L73,292 L76,300 Z" fill="#F2D6A2"/>
+  <path d="M80,300 L86,300 L86,316 L80,316 Z" fill="#6CCB5F"/>
+  <path d="M80,300 L83,292 L86,300 Z" fill="#F2D6A2"/>
+  <path d="M90,300 L96,300 L96,316 L90,316 Z" fill="#5DB4F5"/>
+  <path d="M90,300 L93,292 L96,300 Z" fill="#F2D6A2"/>
+  <path d="M100.0,327.0 L101.3,330.2 L104.8,330.5 L102.1,332.7 L102.9,336.0 L100.0,334.2 L97.1,336.0 L97.9,332.7 L95.2,330.5 L98.7,330.2 Z" fill="#E8B828"/>
+  <circle cx="66" cy="332" r="3" fill="{{light}}"/>
+  <circle cx="78" cy="332" r="3" fill="{{light}}"/>
+</svg>

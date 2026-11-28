@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M196,314 Q221,304 246,314 L246,346 L196,346 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M196,314 Q221,304 246,314 L246,322 L196,322 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="228.0" cy="334.0" r="4.8999999999999995" fill="{{color}}"/>
+  <circle cx="223.2" cy="340.7" r="4.8999999999999995" fill="{{color}}"/>
+  <circle cx="215.3" cy="338.1" r="4.8999999999999995" fill="{{color}}"/>
+  <circle cx="215.3" cy="329.9" r="4.8999999999999995" fill="{{color}}"/>
+  <circle cx="223.2" cy="327.3" r="4.8999999999999995" fill="{{color}}"/>
+  <circle cx="221" cy="334" r="3.15" fill="#FFFFFF"/>
+  <circle cx="204" cy="338" r="2" fill="#FFFFFF"/>
+  <circle cx="238" cy="338" r="2" fill="#FFFFFF"/>
+  <circle cx="204" cy="328" r="2" fill="#FFFFFF"/>
+  <circle cx="238" cy="328" r="2" fill="#FFFFFF"/>
+  <path d="M250.0,302.0 L250.8,305.2 L254.0,306.0 L250.8,306.8 L250.0,310.0 L249.2,306.8 L246.0,306.0 L249.2,305.2 Z" fill="#FFFFFF"/>
+  <path d="M194.0,301.0 L194.6,303.4 L197.0,304.0 L194.6,304.6 L194.0,307.0 L193.4,304.6 L191.0,304.0 L193.4,303.4 Z" fill="#FFFFFF"/>
+</svg>

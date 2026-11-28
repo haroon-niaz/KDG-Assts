@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <ellipse cx="84" cy="296" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="3.2" transform="rotate(-10 84 296)"/>
+  <ellipse cx="84" cy="301" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="3.2" transform="rotate(-10 84 301)"/>
+  <ellipse cx="84" cy="306" rx="13" ry="4.5" fill="none" stroke="{{light}}" stroke-width="3.2" transform="rotate(-10 84 306)"/>
+  <ellipse cx="84" cy="311" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="3.2" transform="rotate(-10 84 311)"/>
+  <ellipse cx="84" cy="316" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="3.2" transform="rotate(-10 84 316)"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <ellipse cx="84" cy="296" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="3.2" transform="rotate(-10 84 296)"/>
+  <ellipse cx="84" cy="301" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="3.2" transform="rotate(-10 84 301)"/>
+  <ellipse cx="84" cy="306" rx="13" ry="4.5" fill="none" stroke="{{light}}" stroke-width="3.2" transform="rotate(-10 84 306)"/>
+  <ellipse cx="84" cy="311" rx="13" ry="4.5" fill="none" stroke="{{color}}" stroke-width="3.2" transform="rotate(-10 84 311)"/>
+  <ellipse cx="84" cy="316" rx="13" ry="4.5" fill="none" stroke="#E8B828" stroke-width="3.2" transform="rotate(-10 84 316)"/>
+  </g>
+</svg>

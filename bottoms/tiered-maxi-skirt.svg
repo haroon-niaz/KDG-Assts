@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M90,440 L210,440 L228,540 Q220.2,548 212.4,540 Q204.6,548 196.8,540 Q189.0,548 181.2,540 Q173.4,548 165.6,540 Q157.8,548 150.0,540 Q142.2,548 134.4,540 Q126.6,548 118.8,540 Q111.0,548 103.2,540 Q95.4,548 87.6,540 Q79.8,548 72.0,540 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M102,360 L198,360 L212,446 Q204.2,454 196.5,446 Q188.8,454 181.0,446 Q173.2,454 165.5,446 Q157.8,454 150.0,446 Q142.2,454 134.5,446 Q126.8,454 119.0,446 Q111.2,454 103.5,446 Q95.8,454 88.0,446 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M114,278 L186,278 L200,366 Q191.7,374 183.3,366 Q175.0,374 166.7,366 Q158.3,374 150.0,366 Q141.7,374 133.3,366 Q125.0,374 116.7,366 Q108.3,374 100.0,366 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M112,274 L188,274 L188,288 L112,288 Z" fill="{{dark}}"/>
+  <circle cx="96.0" cy="442" r="2" fill="#E8B828"/>
+  <circle cx="108.0" cy="442" r="2" fill="#E8B828"/>
+  <circle cx="120.0" cy="442" r="2" fill="#E8B828"/>
+  <circle cx="132.0" cy="442" r="2" fill="#E8B828"/>
+  <circle cx="144.0" cy="442" r="2" fill="#E8B828"/>
+  <circle cx="156.0" cy="442" r="2" fill="#E8B828"/>
+  <circle cx="168.0" cy="442" r="2" fill="#E8B828"/>
+  <circle cx="180.0" cy="442" r="2" fill="#E8B828"/>
+  <circle cx="192.0" cy="442" r="2" fill="#E8B828"/>
+  <circle cx="204.0" cy="442" r="2" fill="#E8B828"/>
+  <circle cx="108.0" cy="362" r="2" fill="#E8B828"/>
+  <circle cx="120.0" cy="362" r="2" fill="#E8B828"/>
+  <circle cx="132.0" cy="362" r="2" fill="#E8B828"/>
+  <circle cx="144.0" cy="362" r="2" fill="#E8B828"/>
+  <circle cx="156.0" cy="362" r="2" fill="#E8B828"/>
+  <circle cx="168.0" cy="362" r="2" fill="#E8B828"/>
+  <circle cx="180.0" cy="362" r="2" fill="#E8B828"/>
+  <circle cx="192.0" cy="362" r="2" fill="#E8B828"/>
+</svg>

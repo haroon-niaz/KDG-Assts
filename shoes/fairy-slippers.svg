@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M104,548 Q100,536 112,536 L138,536 Q148,540 146,550 L104,552 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M104,550 Q92,544 94,532 Q100,542 108,542 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="94" cy="531" r="3" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="126" cy="534" rx="7" ry="4" fill="#8ED36E" stroke="#4E9A3A" stroke-width="1"/>
+  <path d="M126.0,540.0 L126.8,543.2 L130.0,544.0 L126.8,544.8 L126.0,548.0 L125.2,544.8 L122.0,544.0 L125.2,543.2 Z" fill="#FFFFFF"/>
+  <path d="M102,552 L146,552 L146,556 L102,556 Z" fill="{{dark}}"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M104,548 Q100,536 112,536 L138,536 Q148,540 146,550 L104,552 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M104,550 Q92,544 94,532 Q100,542 108,542 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="94" cy="531" r="3" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="126" cy="534" rx="7" ry="4" fill="#8ED36E" stroke="#4E9A3A" stroke-width="1"/>
+  <path d="M126.0,540.0 L126.8,543.2 L130.0,544.0 L126.8,544.8 L126.0,548.0 L125.2,544.8 L122.0,544.0 L125.2,543.2 Z" fill="#FFFFFF"/>
+  <path d="M102,552 L146,552 L146,556 L102,556 Z" fill="{{dark}}"/>
+  </g>
+</svg>

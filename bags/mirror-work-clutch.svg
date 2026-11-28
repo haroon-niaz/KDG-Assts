@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M196,316 L246,316 L246,346 L196,346 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M196,316 L246,316 L221,334 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="204" cy="340" r="3" fill="#DDEBF5" stroke="#A87A10" stroke-width="1"/>
+  <circle cx="214" cy="340" r="3" fill="#DDEBF5" stroke="#A87A10" stroke-width="1"/>
+  <circle cx="228" cy="340" r="3" fill="#DDEBF5" stroke="#A87A10" stroke-width="1"/>
+  <circle cx="238" cy="340" r="3" fill="#DDEBF5" stroke="#A87A10" stroke-width="1"/>
+  <circle cx="221" cy="334" r="4" fill="#E8B828" stroke="#A87A10" stroke-width="1"/>
+  <circle cx="198.0" cy="320" r="1.4" fill="#E8B828"/>
+  <circle cx="207.2" cy="320" r="1.4" fill="#E8B828"/>
+  <circle cx="216.4" cy="320" r="1.4" fill="#E8B828"/>
+  <circle cx="225.6" cy="320" r="1.4" fill="#E8B828"/>
+  <circle cx="234.8" cy="320" r="1.4" fill="#E8B828"/>
+  <circle cx="244.0" cy="320" r="1.4" fill="#E8B828"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M108.0,59.0 L110.9,66.0 L118.5,66.6 L112.7,71.5 L114.5,78.9 L108.0,75.0 L101.5,78.9 L103.3,71.5 L97.5,66.6 L105.1,66.0 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="108" cy="70" r="2.75" fill="{{light}}"/>
+  <path d="M122.0,43.0 L124.4,48.7 L130.6,49.2 L125.9,53.3 L127.3,59.3 L122.0,56.0 L116.7,59.3 L118.1,53.3 L113.4,49.2 L119.6,48.7 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="122" cy="52" r="2.25" fill="{{light}}"/>
+  <path d="M192.0,59.0 L194.9,66.0 L202.5,66.6 L196.7,71.5 L198.5,78.9 L192.0,75.0 L185.5,78.9 L187.3,71.5 L181.5,66.6 L189.1,66.0 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="192" cy="70" r="2.75" fill="{{light}}"/>
+  <path d="M178.0,43.0 L180.4,48.7 L186.6,49.2 L181.9,53.3 L183.3,59.3 L178.0,56.0 L172.7,59.3 L174.1,53.3 L169.4,49.2 L175.6,48.7 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="178" cy="52" r="2.25" fill="{{light}}"/>
+</svg>

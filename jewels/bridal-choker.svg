@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M126,162 Q150,176 174,162 L176,170 Q150,186 124,170 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="132" cy="170" r="2.4" fill="{{color}}"/>
+  <circle cx="141" cy="174" r="2.4" fill="{{color}}"/>
+  <circle cx="150" cy="176" r="2.4" fill="{{color}}"/>
+  <circle cx="159" cy="174" r="2.4" fill="{{color}}"/>
+  <circle cx="168" cy="170" r="2.4" fill="{{color}}"/>
+  <path d="M136.0,174.0 L136.0,182.0" fill="none" stroke="#E8B828" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="136" cy="184" r="2" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="0.6"/>
+  <path d="M143.0,174.0 L143.0,182.0" fill="none" stroke="#E8B828" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="143" cy="184" r="2" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="0.6"/>
+  <path d="M150.0,176.0 L150.0,188.0" fill="none" stroke="#E8B828" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="150" cy="190" r="2" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="0.6"/>
+  <path d="M157.0,174.0 L157.0,182.0" fill="none" stroke="#E8B828" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="157" cy="184" r="2" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="0.6"/>
+  <path d="M164.0,174.0 L164.0,182.0" fill="none" stroke="#E8B828" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="164" cy="184" r="2" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="0.6"/>
+  <circle cx="150" cy="196" r="6" fill="#E8B828" stroke="#A87A10" stroke-width="1"/>
+  <circle cx="150" cy="196" r="3.5" fill="{{color}}"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M82.0,334.0 L70.0,258.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M82.0,334.0 L70.0,258.0" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M68,255.4 C49.4,243.4 56.6,226.0 68,237.4 C79.4,226.0 86.6,243.4 68,255.4 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M68,250.1 C58.1,243.7 61.9,234.4 68,240.5 C74.1,234.4 77.9,243.7 68,250.1 Z" fill="{{light}}"/>
+  <path d="M72,262 Q86,272 80,284" fill="none" stroke="{{light}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44.0,220.0 L44.8,223.2 L48.0,224.0 L44.8,224.8 L44.0,228.0 L43.2,224.8 L40.0,224.0 L43.2,223.2 Z" fill="#FFFFFF"/>
+  <path d="M94.0,222.0 L94.8,225.2 L98.0,226.0 L94.8,226.8 L94.0,230.0 L93.2,226.8 L90.0,226.0 L93.2,225.2 Z" fill="#FFFFFF"/>
+  <path d="M92.0,253.0 L92.6,255.4 L95.0,256.0 L92.6,256.6 L92.0,259.0 L91.4,256.6 L89.0,256.0 L91.4,255.4 Z" fill="#FFFFFF"/>
+</svg>

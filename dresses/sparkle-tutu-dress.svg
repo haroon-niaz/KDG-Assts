@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <ellipse fill-opacity="0.85" cx="96" cy="312" rx="20" ry="30" fill="{{light}}" stroke="{{color}}" stroke-width="1.5" transform="rotate(-27.0 96 312)"/>
+  <ellipse fill-opacity="0.85" cx="118" cy="312" rx="20" ry="30" fill="{{light}}" stroke="{{color}}" stroke-width="1.5" transform="rotate(-16.0 118 312)"/>
+  <ellipse fill-opacity="0.85" cx="182" cy="312" rx="20" ry="30" fill="{{light}}" stroke="{{color}}" stroke-width="1.5" transform="rotate(16.0 182 312)"/>
+  <ellipse fill-opacity="0.85" cx="204" cy="312" rx="20" ry="30" fill="{{light}}" stroke="{{color}}" stroke-width="1.5" transform="rotate(27.0 204 312)"/>
+  <ellipse fill-opacity="0.85" cx="140" cy="312" rx="20" ry="30" fill="{{light}}" stroke="{{color}}" stroke-width="1.5" transform="rotate(-5.0 140 312)"/>
+  <ellipse fill-opacity="0.85" cx="160" cy="312" rx="20" ry="30" fill="{{light}}" stroke="{{color}}" stroke-width="1.5" transform="rotate(5.0 160 312)"/>
+  <path d="M86,292 Q150,316 214,292 Q232,330 212,346 Q150,356 88,346 Q68,330 86,292 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.8"/>
+  <path d="M118,176 L182,176 L186,294 L114,294 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124.0,176.0 L126.0,166.0" fill="none" stroke="{{color}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176.0,176.0 L174.0,166.0" fill="none" stroke="{{color}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150.0,204.0 L154.8,215.4 L167.1,216.4 L157.7,224.5 L160.6,236.6 L150.0,230.1 L139.4,236.6 L142.3,224.5 L132.9,216.4 L145.2,215.4 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M114,286 L186,286 L186,298 L114,298 Z" fill="{{dark}}"/>
+  <path d="M96.0,312.0 L96.8,315.2 L100.0,316.0 L96.8,316.8 L96.0,320.0 L95.2,316.8 L92.0,316.0 L95.2,315.2 Z" fill="#FFFFFF"/>
+  <path d="M204.0,312.0 L204.8,315.2 L208.0,316.0 L204.8,316.8 L204.0,320.0 L203.2,316.8 L200.0,316.0 L203.2,315.2 Z" fill="#FFFFFF"/>
+  <path d="M130.0,332.0 L130.8,335.2 L134.0,336.0 L130.8,336.8 L130.0,340.0 L129.2,336.8 L126.0,336.0 L129.2,335.2 Z" fill="#FFFFFF"/>
+  <path d="M170.0,332.0 L170.8,335.2 L174.0,336.0 L170.8,336.8 L170.0,340.0 L169.2,336.8 L166.0,336.0 L169.2,335.2 Z" fill="#FFFFFF"/>
+  <path d="M150.0,312.0 L150.8,315.2 L154.0,316.0 L150.8,316.8 L150.0,320.0 L149.2,316.8 L146.0,316.0 L149.2,315.2 Z" fill="#FFFFFF"/>
+  <path d="M110.0,297.0 L110.6,299.4 L113.0,300.0 L110.6,300.6 L110.0,303.0 L109.4,300.6 L107.0,300.0 L109.4,299.4 Z" fill="#FFFFFF"/>
+  <path d="M190.0,297.0 L190.6,299.4 L193.0,300.0 L190.6,300.6 L190.0,303.0 L189.4,300.6 L187.0,300.0 L189.4,299.4 Z" fill="#FFFFFF"/>
+  <path d="M150.0,177.0 L150.6,179.4 L153.0,180.0 L150.6,180.6 L150.0,183.0 L149.4,180.6 L147.0,180.0 L149.4,179.4 Z" fill="#FFFFFF"/>
+</svg>

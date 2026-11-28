@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M116,380 L150,380 L150,540 L120,540 Q112,460 116,380 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M118,528 L150,528 L150,540 L120,540 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M116,380 L150,380 L150,540 L120,540 Q112,460 116,380 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M118,528 L150,528 L150,540 L120,540 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path d="M116,169 L98,175 L70,306 L96,312 L111,216 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M70,300 L96,306 L95,314 L69,308 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M116,169 L98,175 L70,306 L96,312 L111,216 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M70,300 L96,306 L95,314 L69,308 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L194,222 L200,396 L100,396 L106,222 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150,176 L128,166 Q122,186 140,190 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150,176 L172,166 Q178,186 160,190 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M106,262 L194,262 L195,276 L105,276 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M164,206 L180,206 L180,222 Q172,228 164,222 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M172.0,210.5 L173.2,213.4 L176.3,213.6 L173.9,215.6 L174.6,218.6 L172.0,217.0 L169.4,218.6 L170.1,215.6 L167.7,213.6 L170.8,213.4 Z" fill="#E8B828"/>
+  <path d="M100,386 L200,386 L200,396 L100,396 Z" fill="{{color}}"/>
+  <circle cx="150" cy="206" r="2" fill="#C9C2D0"/>
+  <circle cx="150" cy="226" r="2" fill="#C9C2D0"/>
+  <circle cx="150" cy="246" r="2" fill="#C9C2D0"/>
+  <path d="M186,170 Q130,250 104,330 L92,350 Q122,250 176,168 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.85"/>
+</svg>

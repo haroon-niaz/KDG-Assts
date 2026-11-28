@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -20,7 +20,10 @@
     "peach": "#FFB48A",
     "coral": "#FF7F57",
     "sky": "#9CCBF5",
-    "rose": "#E8577E"
+    "rose": "#E8577E",
+    "maroon": "#A8324A",
+    "emerald": "#2FAE7A",
+    "teal": "#2A9D9C"
   },
   "items": [
     {
@@ -947,6 +950,1214 @@
         "orange",
         "pink",
         "lilac"
+      ]
+    },
+    {
+      "id": "eid-abaya",
+      "name": "Eid abaya",
+      "slot": "dress",
+      "file": "dresses/eid-abaya.svg",
+      "bounds": [
+        66,
+        160,
+        234,
+        548
+      ],
+      "colors": [
+        "emerald",
+        "maroon",
+        "purple",
+        "blue",
+        "pink"
+      ]
+    },
+    {
+      "id": "floral-maxi-dress",
+      "name": "flower maxi dress",
+      "slot": "dress",
+      "file": "dresses/floral-maxi-dress.svg",
+      "bounds": [
+        66,
+        160,
+        234,
+        546
+      ],
+      "colors": [
+        "pink",
+        "sky",
+        "mint",
+        "lilac",
+        "yellow"
+      ]
+    },
+    {
+      "id": "gharara-suit",
+      "name": "gharara suit",
+      "slot": "dress",
+      "file": "dresses/gharara-suit.svg",
+      "bounds": [
+        66,
+        160,
+        234,
+        542
+      ],
+      "colors": [
+        "pink",
+        "emerald",
+        "yellow",
+        "teal",
+        "lilac"
+      ]
+    },
+    {
+      "id": "lehenga",
+      "name": "lehenga choli",
+      "slot": "dress",
+      "file": "dresses/lehenga.svg",
+      "bounds": [
+        54,
+        160,
+        246,
+        544
+      ],
+      "colors": [
+        "pink",
+        "teal",
+        "purple",
+        "orange",
+        "emerald"
+      ]
+    },
+    {
+      "id": "frock-churidar",
+      "name": "frock and churidar",
+      "slot": "dress",
+      "file": "dresses/frock-churidar.svg",
+      "bounds": [
+        66,
+        160,
+        234,
+        542
+      ],
+      "colors": [
+        "coral",
+        "purple",
+        "mint",
+        "sky",
+        "yellow"
+      ]
+    },
+    {
+      "id": "prayer-dress",
+      "name": "namaz dress",
+      "slot": "dress",
+      "file": "dresses/prayer-dress.svg",
+      "bounds": [
+        60,
+        160,
+        240,
+        550
+      ],
+      "colors": [
+        "lilac",
+        "mint",
+        "sky",
+        "pink",
+        "white"
+      ]
+    },
+    {
+      "id": "long-kurti",
+      "name": "long kurti",
+      "slot": "top",
+      "file": "tops/long-kurti.svg",
+      "bounds": [
+        66,
+        160,
+        234,
+        394
+      ],
+      "colors": [
+        "yellow",
+        "pink",
+        "teal",
+        "emerald",
+        "orange"
+      ]
+    },
+    {
+      "id": "palazzo-pants",
+      "name": "palazzo pants",
+      "slot": "bottom",
+      "file": "bottoms/palazzo-pants.svg",
+      "bounds": [
+        96,
+        270,
+        204,
+        542
+      ],
+      "colors": [
+        "white",
+        "pink",
+        "teal",
+        "purple",
+        "yellow"
+      ]
+    },
+    {
+      "id": "churidar",
+      "name": "churidar",
+      "slot": "bottom",
+      "file": "bottoms/churidar.svg",
+      "bounds": [
+        110,
+        270,
+        190,
+        542
+      ],
+      "colors": [
+        "white",
+        "pink",
+        "teal",
+        "maroon",
+        "yellow"
+      ]
+    },
+    {
+      "id": "tiered-maxi-skirt",
+      "name": "long frilly skirt",
+      "slot": "bottom",
+      "file": "bottoms/tiered-maxi-skirt.svg",
+      "bounds": [
+        72,
+        272,
+        228,
+        550
+      ],
+      "colors": [
+        "pink",
+        "mint",
+        "sky",
+        "lilac",
+        "orange"
+      ]
+    },
+    {
+      "id": "khimar-hijab",
+      "name": "long hijab",
+      "slot": "hat",
+      "file": "hats/khimar-hijab.svg",
+      "bounds": [
+        48,
+        28,
+        252,
+        308
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "mint",
+        "sky",
+        "white",
+        "maroon"
+      ]
+    },
+    {
+      "id": "wrap-hijab",
+      "name": "wrap hijab",
+      "slot": "hat",
+      "file": "hats/wrap-hijab.svg",
+      "bounds": [
+        66,
+        30,
+        234,
+        236
+      ],
+      "colors": [
+        "sky",
+        "pink",
+        "emerald",
+        "lilac",
+        "peach",
+        "white"
+      ]
+    },
+    {
+      "id": "prayer-hijab",
+      "name": "namaz hijab",
+      "slot": "hat",
+      "file": "hats/prayer-hijab.svg",
+      "bounds": [
+        44,
+        26,
+        256,
+        342
+      ],
+      "colors": [
+        "white",
+        "lilac",
+        "mint",
+        "pink",
+        "sky"
+      ]
+    },
+    {
+      "id": "maang-tikka",
+      "name": "maang tikka",
+      "slot": "hat",
+      "file": "hats/maang-tikka.svg",
+      "bounds": [
+        116,
+        36,
+        184,
+        92
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "emerald",
+        "purple",
+        "blue"
+      ]
+    },
+    {
+      "id": "potli-purse",
+      "name": "potli purse",
+      "slot": "bag",
+      "file": "bags/potli-purse.svg",
+      "bounds": [
+        56,
+        290,
+        112,
+        370
+      ],
+      "colors": [
+        "maroon",
+        "pink",
+        "emerald",
+        "purple",
+        "teal"
+      ]
+    },
+    {
+      "id": "mirror-work-clutch",
+      "name": "mirror work clutch",
+      "slot": "bag",
+      "file": "bags/mirror-work-clutch.svg",
+      "bounds": [
+        194,
+        312,
+        248,
+        348
+      ],
+      "colors": [
+        "pink",
+        "orange",
+        "teal",
+        "purple",
+        "red"
+      ]
+    },
+    {
+      "id": "chooriyan-bangles",
+      "name": "chooriyan bangles",
+      "slot": "bag",
+      "file": "bags/chooriyan-bangles.svg",
+      "bounds": [
+        66,
+        286,
+        234,
+        324
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "emerald",
+        "purple",
+        "blue"
+      ]
+    },
+    {
+      "id": "jhumka-earrings",
+      "name": "jhumka earrings",
+      "slot": "earrings",
+      "file": "earrings/jhumka-earrings.svg",
+      "bounds": [
+        84,
+        112,
+        216,
+        146
+      ],
+      "colors": [
+        "red",
+        "emerald",
+        "pink",
+        "blue",
+        "purple"
+      ]
+    },
+    {
+      "id": "cat-eye-glasses",
+      "name": "cat eye glasses",
+      "slot": "glasses",
+      "file": "glasses/cat-eye-glasses.svg",
+      "bounds": [
+        94,
+        84,
+        206,
+        120
+      ],
+      "colors": [
+        "pink",
+        "purple",
+        "red",
+        "teal",
+        "gold"
+      ]
+    },
+    {
+      "id": "flower-glasses",
+      "name": "flower glasses",
+      "slot": "glasses",
+      "file": "glasses/flower-glasses.svg",
+      "bounds": [
+        106,
+        82,
+        194,
+        126
+      ],
+      "colors": [
+        "pink",
+        "yellow",
+        "lilac",
+        "mint",
+        "orange"
+      ]
+    },
+    {
+      "id": "khussa-shoes",
+      "name": "khussa shoes",
+      "slot": "shoes",
+      "file": "shoes/khussa-shoes.svg",
+      "bounds": [
+        94,
+        534,
+        206,
+        560
+      ],
+      "colors": [
+        "gold",
+        "red",
+        "pink",
+        "emerald",
+        "maroon"
+      ]
+    },
+    {
+      "id": "bridal-lehenga",
+      "name": "dulhan lehenga",
+      "slot": "dress",
+      "file": "dresses/bridal-lehenga.svg",
+      "bounds": [
+        46,
+        160,
+        254,
+        544
+      ],
+      "colors": [
+        "red",
+        "maroon",
+        "pink",
+        "emerald",
+        "gold"
+      ]
+    },
+    {
+      "id": "bridal-sharara",
+      "name": "bridal sharara",
+      "slot": "dress",
+      "file": "dresses/bridal-sharara.svg",
+      "bounds": [
+        66,
+        160,
+        234,
+        548
+      ],
+      "colors": [
+        "red",
+        "maroon",
+        "pink",
+        "emerald",
+        "peach"
+      ]
+    },
+    {
+      "id": "bridal-dupatta",
+      "name": "dulhan dupatta",
+      "slot": "wings",
+      "file": "wings/bridal-dupatta.svg",
+      "bounds": [
+        32,
+        18,
+        268,
+        550
+      ],
+      "colors": [
+        "red",
+        "maroon",
+        "pink",
+        "gold",
+        "emerald"
+      ]
+    },
+    {
+      "id": "matha-patti",
+      "name": "matha patti",
+      "slot": "hat",
+      "file": "hats/matha-patti.svg",
+      "bounds": [
+        100,
+        38,
+        200,
+        92
+      ],
+      "colors": [
+        "red",
+        "emerald",
+        "pink",
+        "blue",
+        "white"
+      ]
+    },
+    {
+      "id": "nath-nose-ring",
+      "name": "nath",
+      "slot": "glasses",
+      "file": "glasses/nath-nose-ring.svg",
+      "bounds": [
+        150,
+        108,
+        204,
+        142
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "emerald",
+        "white"
+      ]
+    },
+    {
+      "id": "bridal-jhumkas",
+      "name": "bridal jhumkas",
+      "slot": "earrings",
+      "file": "earrings/bridal-jhumkas.svg",
+      "bounds": [
+        82,
+        112,
+        218,
+        160
+      ],
+      "colors": [
+        "red",
+        "emerald",
+        "pink",
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "bridal-choker",
+      "name": "bridal choker",
+      "slot": "necklace",
+      "file": "jewels/bridal-choker.svg",
+      "bounds": [
+        122,
+        160,
+        178,
+        204
+      ],
+      "colors": [
+        "red",
+        "emerald",
+        "pink",
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "bangles-and-kaliray",
+      "name": "bangles and kaliray",
+      "slot": "bag",
+      "file": "bags/bangles-and-kaliray.svg",
+      "bounds": [
+        64,
+        284,
+        236,
+        374
+      ],
+      "colors": [
+        "red",
+        "maroon",
+        "pink",
+        "emerald"
+      ]
+    },
+    {
+      "id": "mehndi-hands",
+      "name": "mehndi hands",
+      "slot": "bag",
+      "file": "bags/mehndi-hands.svg",
+      "bounds": [
+        66,
+        290,
+        234,
+        340
+      ],
+      "colors": [
+        "brown"
+      ]
+    },
+    {
+      "id": "bridal-clutch",
+      "name": "bridal clutch",
+      "slot": "bag",
+      "file": "bags/bridal-clutch.svg",
+      "bounds": [
+        190,
+        300,
+        254,
+        348
+      ],
+      "colors": [
+        "red",
+        "maroon",
+        "pink",
+        "emerald"
+      ]
+    },
+    {
+      "id": "school-shirt",
+      "name": "school shirt and tie",
+      "slot": "top",
+      "file": "tops/school-shirt.svg",
+      "bounds": [
+        86,
+        164,
+        214,
+        302
+      ],
+      "colors": [
+        "blue",
+        "red",
+        "green",
+        "maroon",
+        "purple"
+      ]
+    },
+    {
+      "id": "pleated-school-skirt",
+      "name": "pleated school skirt",
+      "slot": "bottom",
+      "file": "bottoms/pleated-school-skirt.svg",
+      "bounds": [
+        90,
+        276,
+        210,
+        402
+      ],
+      "colors": [
+        "blue",
+        "maroon",
+        "green",
+        "red",
+        "purple"
+      ]
+    },
+    {
+      "id": "school-tunic",
+      "name": "school tunic",
+      "slot": "dress",
+      "file": "dresses/school-tunic.svg",
+      "bounds": [
+        86,
+        164,
+        214,
+        406
+      ],
+      "colors": [
+        "blue",
+        "maroon",
+        "green",
+        "purple",
+        "red"
+      ]
+    },
+    {
+      "id": "school-shalwar-kameez",
+      "name": "school shalwar kameez",
+      "slot": "dress",
+      "file": "dresses/school-shalwar-kameez.svg",
+      "bounds": [
+        66,
+        164,
+        234,
+        542
+      ],
+      "colors": [
+        "blue",
+        "green",
+        "maroon",
+        "red",
+        "purple"
+      ]
+    },
+    {
+      "id": "school-tie",
+      "name": "school tie",
+      "slot": "necklace",
+      "file": "jewels/school-tie.svg",
+      "bounds": [
+        138,
+        168,
+        162,
+        250
+      ],
+      "colors": [
+        "blue",
+        "red",
+        "green",
+        "maroon",
+        "purple"
+      ]
+    },
+    {
+      "id": "school-shoes",
+      "name": "school shoes and socks",
+      "slot": "shoes",
+      "file": "shoes/school-shoes.svg",
+      "bounds": [
+        100,
+        468,
+        200,
+        556
+      ],
+      "colors": [
+        "blue",
+        "red",
+        "green",
+        "maroon",
+        "purple"
+      ]
+    },
+    {
+      "id": "school-bag",
+      "name": "school bag",
+      "slot": "bag",
+      "file": "bags/school-bag.svg",
+      "bounds": [
+        194,
+        294,
+        252,
+        396
+      ],
+      "colors": [
+        "blue",
+        "pink",
+        "purple",
+        "red",
+        "turquoise"
+      ]
+    },
+    {
+      "id": "lunch-box",
+      "name": "lunch box",
+      "slot": "bag",
+      "file": "bags/lunch-box.svg",
+      "bounds": [
+        52,
+        294,
+        112,
+        360
+      ],
+      "colors": [
+        "pink",
+        "blue",
+        "mint",
+        "orange",
+        "purple"
+      ]
+    },
+    {
+      "id": "water-bottle",
+      "name": "water bottle",
+      "slot": "bag",
+      "file": "bags/water-bottle.svg",
+      "bounds": [
+        198,
+        270,
+        238,
+        374
+      ],
+      "colors": [
+        "pink",
+        "blue",
+        "mint",
+        "purple",
+        "orange"
+      ]
+    },
+    {
+      "id": "pencil-box",
+      "name": "pencil box",
+      "slot": "bag",
+      "file": "bags/pencil-box.svg",
+      "bounds": [
+        50,
+        290,
+        114,
+        344
+      ],
+      "colors": [
+        "purple",
+        "pink",
+        "blue",
+        "green",
+        "red"
+      ]
+    },
+    {
+      "id": "graduation-cap",
+      "name": "graduation cap",
+      "slot": "hat",
+      "file": "hats/graduation-cap.svg",
+      "bounds": [
+        84,
+        20,
+        216,
+        94
+      ],
+      "colors": [
+        "gold",
+        "red",
+        "blue",
+        "pink",
+        "green"
+      ]
+    },
+    {
+      "id": "graduation-gown",
+      "name": "graduation gown",
+      "slot": "dress",
+      "file": "dresses/graduation-gown.svg",
+      "bounds": [
+        64,
+        164,
+        236,
+        546
+      ],
+      "colors": [
+        "gold",
+        "red",
+        "blue",
+        "pink",
+        "green"
+      ]
+    },
+    {
+      "id": "sun-hat",
+      "name": "sun hat",
+      "slot": "hat",
+      "file": "hats/sun-hat.svg",
+      "bounds": [
+        64,
+        20,
+        236,
+        84
+      ],
+      "colors": [
+        "yellow",
+        "pink",
+        "peach",
+        "mint",
+        "white"
+      ]
+    },
+    {
+      "id": "sporty-cap",
+      "name": "sporty cap",
+      "slot": "hat",
+      "file": "hats/sporty-cap.svg",
+      "bounds": [
+        94,
+        26,
+        206,
+        86
+      ],
+      "colors": [
+        "red",
+        "blue",
+        "pink",
+        "purple",
+        "green"
+      ]
+    },
+    {
+      "id": "trophy",
+      "name": "trophy",
+      "slot": "bag",
+      "file": "bags/trophy.svg",
+      "bounds": [
+        190,
+        248,
+        256,
+        336
+      ],
+      "colors": [
+        "blue",
+        "red",
+        "purple",
+        "green",
+        "pink"
+      ]
+    },
+    {
+      "id": "gold-medal",
+      "name": "gold medal",
+      "slot": "necklace",
+      "file": "jewels/gold-medal.svg",
+      "bounds": [
+        126,
+        164,
+        174,
+        240
+      ],
+      "colors": [
+        "red",
+        "blue",
+        "pink",
+        "purple",
+        "green"
+      ]
+    },
+    {
+      "id": "shining-star",
+      "name": "shining star",
+      "slot": "bag",
+      "file": "bags/shining-star.svg",
+      "bounds": [
+        46,
+        226,
+        108,
+        332
+      ],
+      "colors": [
+        "yellow",
+        "pink",
+        "gold",
+        "lilac",
+        "orange"
+      ]
+    },
+    {
+      "id": "star-clips",
+      "name": "star hair clips",
+      "slot": "hat",
+      "file": "hats/star-clips.svg",
+      "bounds": [
+        96,
+        42,
+        204,
+        82
+      ],
+      "colors": [
+        "yellow",
+        "pink",
+        "lilac",
+        "sky",
+        "gold"
+      ]
+    },
+    {
+      "id": "layered-ball-gown",
+      "name": "layered ball gown",
+      "slot": "dress",
+      "file": "dresses/layered-ball-gown.svg",
+      "bounds": [
+        48,
+        164,
+        252,
+        546
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "sky",
+        "mint",
+        "peach"
+      ]
+    },
+    {
+      "id": "petal-fairy-dress",
+      "name": "petal fairy dress",
+      "slot": "dress",
+      "file": "dresses/petal-fairy-dress.svg",
+      "bounds": [
+        80,
+        164,
+        220,
+        410
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "yellow",
+        "sky",
+        "coral"
+      ]
+    },
+    {
+      "id": "sparkle-tutu-dress",
+      "name": "sparkle tutu dress",
+      "slot": "dress",
+      "file": "dresses/sparkle-tutu-dress.svg",
+      "bounds": [
+        70,
+        160,
+        230,
+        360
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "mint",
+        "sky",
+        "gold"
+      ]
+    },
+    {
+      "id": "starlight-gown",
+      "name": "starlight gown",
+      "slot": "dress",
+      "file": "dresses/starlight-gown.svg",
+      "bounds": [
+        56,
+        164,
+        244,
+        546
+      ],
+      "colors": [
+        "purple",
+        "blue",
+        "teal",
+        "maroon",
+        "lilac"
+      ]
+    },
+    {
+      "id": "crystal-fairy-wings",
+      "name": "crystal fairy wings",
+      "slot": "wings",
+      "file": "wings/crystal-fairy-wings.svg",
+      "bounds": [
+        16,
+        94,
+        284,
+        332
+      ],
+      "colors": [
+        "sky",
+        "pink",
+        "lilac",
+        "mint",
+        "gold"
+      ]
+    },
+    {
+      "id": "petal-wings",
+      "name": "petal wings",
+      "slot": "wings",
+      "file": "wings/petal-wings.svg",
+      "bounds": [
+        24,
+        124,
+        276,
+        320
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "yellow",
+        "peach",
+        "mint"
+      ]
+    },
+    {
+      "id": "star-tiara",
+      "name": "star tiara",
+      "slot": "hat",
+      "file": "hats/star-tiara.svg",
+      "bounds": [
+        104,
+        16,
+        196,
+        70
+      ],
+      "colors": [
+        "gold",
+        "silver",
+        "pink",
+        "lilac",
+        "sky"
+      ]
+    },
+    {
+      "id": "glowing-crown",
+      "name": "glowing crown",
+      "slot": "hat",
+      "file": "hats/glowing-crown.svg",
+      "bounds": [
+        104,
+        2,
+        196,
+        68
+      ],
+      "colors": [
+        "gold",
+        "pink",
+        "lilac",
+        "sky",
+        "silver"
+      ]
+    },
+    {
+      "id": "butterfly-tiara",
+      "name": "butterfly tiara",
+      "slot": "hat",
+      "file": "hats/butterfly-tiara.svg",
+      "bounds": [
+        104,
+        26,
+        196,
+        74
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "sky",
+        "yellow",
+        "mint"
+      ]
+    },
+    {
+      "id": "moon-wand",
+      "name": "moon wand",
+      "slot": "bag",
+      "file": "bags/moon-wand.svg",
+      "bounds": [
+        204,
+        206,
+        262,
+        338
+      ],
+      "colors": [
+        "lilac",
+        "pink",
+        "sky",
+        "mint"
+      ]
+    },
+    {
+      "id": "heart-wand",
+      "name": "heart wand",
+      "slot": "bag",
+      "file": "bags/heart-wand.svg",
+      "bounds": [
+        38,
+        216,
+        100,
+        338
+      ],
+      "colors": [
+        "pink",
+        "red",
+        "lilac",
+        "gold"
+      ]
+    },
+    {
+      "id": "magic-mirror",
+      "name": "magic mirror",
+      "slot": "bag",
+      "file": "bags/magic-mirror.svg",
+      "bounds": [
+        38,
+        222,
+        106,
+        334
+      ],
+      "colors": [
+        "pink",
+        "purple",
+        "red",
+        "sky"
+      ]
+    },
+    {
+      "id": "fairy-dust-jar",
+      "name": "fairy dust jar",
+      "slot": "bag",
+      "file": "bags/fairy-dust-jar.svg",
+      "bounds": [
+        196,
+        262,
+        252,
+        370
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "gold",
+        "sky",
+        "mint"
+      ]
+    },
+    {
+      "id": "fairy-slippers",
+      "name": "fairy slippers",
+      "slot": "shoes",
+      "file": "shoes/fairy-slippers.svg",
+      "bounds": [
+        88,
+        526,
+        212,
+        558
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "mint",
+        "sky",
+        "gold"
+      ]
+    },
+    {
+      "id": "sparkle-tutu-skirt",
+      "name": "sparkle tutu skirt",
+      "slot": "bottom",
+      "file": "bottoms/sparkle-tutu-skirt.svg",
+      "bounds": [
+        70,
+        278,
+        230,
+        360
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "mint",
+        "sky",
+        "gold"
       ]
     }
   ],

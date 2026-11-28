@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <ellipse cx="84" cy="170" rx="18" ry="42" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(-55 84 170)" fill-opacity="0.85"/>
+  <ellipse cx="72" cy="220" rx="18" ry="42" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(-90 72 220)" fill-opacity="0.85"/>
+  <ellipse cx="88" cy="272" rx="18" ry="42" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(-125 88 272)" fill-opacity="0.85"/>
+  <ellipse cx="84" cy="170" rx="8" ry="26" fill="{{light}}" transform="rotate(-55 84 170)"/>
+  <ellipse cx="72" cy="220" rx="8" ry="26" fill="{{light}}" transform="rotate(-90 72 220)"/>
+  <ellipse cx="88" cy="272" rx="8" ry="26" fill="{{light}}" transform="rotate(-125 88 272)"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <ellipse cx="84" cy="170" rx="18" ry="42" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(-55 84 170)" fill-opacity="0.85"/>
+  <ellipse cx="72" cy="220" rx="18" ry="42" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(-90 72 220)" fill-opacity="0.85"/>
+  <ellipse cx="88" cy="272" rx="18" ry="42" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(-125 88 272)" fill-opacity="0.85"/>
+  <ellipse cx="84" cy="170" rx="8" ry="26" fill="{{light}}" transform="rotate(-55 84 170)"/>
+  <ellipse cx="72" cy="220" rx="8" ry="26" fill="{{light}}" transform="rotate(-90 72 220)"/>
+  <ellipse cx="88" cy="272" rx="8" ry="26" fill="{{light}}" transform="rotate(-125 88 272)"/>
+  </g>
+  <circle cx="150" cy="220" r="0.1" fill="none"/>
+</svg>

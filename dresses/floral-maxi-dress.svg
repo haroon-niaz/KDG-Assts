@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M116,169 L98,175 L70,306 L96,312 L111,216 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M70,300 L96,306 L95,314 L69,308 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M116,169 L98,175 L70,306 L96,312 L111,216 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M70,300 L96,306 L95,314 L69,308 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path d="M116,268 L184,268 Q214,400 228,534 Q218.2,544 208.5,534 Q198.8,544 189.0,534 Q179.2,544 169.5,534 Q159.8,544 150.0,534 Q140.2,544 130.5,534 Q120.8,544 111.0,534 Q101.2,544 91.5,534 Q81.8,544 72.0,534 Q86,400 116,268 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="118.0" cy="330.0" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="113.9" cy="335.7" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="107.1" cy="333.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="107.1" cy="326.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="113.9" cy="324.3" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="112" cy="330" r="2.7" fill="{{dark}}"/>
+  <circle cx="182.0" cy="320.0" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="177.9" cy="325.7" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="171.1" cy="323.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="171.1" cy="316.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="177.9" cy="314.3" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="176" cy="320" r="2.7" fill="{{dark}}"/>
+  <circle cx="152.0" cy="380.0" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="147.9" cy="385.7" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="141.1" cy="383.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="141.1" cy="376.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="147.9" cy="374.3" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="146" cy="380" r="2.7" fill="{{dark}}"/>
+  <circle cx="104.0" cy="430.0" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="99.9" cy="435.7" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="93.1" cy="433.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="93.1" cy="426.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="99.9" cy="424.3" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="98" cy="430" r="2.7" fill="{{dark}}"/>
+  <circle cx="202.0" cy="420.0" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="197.9" cy="425.7" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="191.1" cy="423.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="191.1" cy="416.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="197.9" cy="414.3" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="196" cy="420" r="2.7" fill="{{dark}}"/>
+  <circle cx="136.0" cy="480.0" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="131.9" cy="485.7" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="125.1" cy="483.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="125.1" cy="476.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="131.9" cy="474.3" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="130" cy="480" r="2.7" fill="{{dark}}"/>
+  <circle cx="182.0" cy="500.0" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="177.9" cy="505.7" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="171.1" cy="503.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="171.1" cy="496.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="177.9" cy="494.3" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="176" cy="500" r="2.7" fill="{{dark}}"/>
+  <circle cx="220.0" cy="520.0" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="215.9" cy="525.7" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="209.1" cy="523.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="209.1" cy="516.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="215.9" cy="514.3" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="214" cy="520" r="2.7" fill="{{dark}}"/>
+  <circle cx="94.0" cy="516.0" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="89.9" cy="521.7" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="83.1" cy="519.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="83.1" cy="512.5" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="89.9" cy="510.3" r="4.199999999999999" fill="#FFFFFF"/>
+  <circle cx="88" cy="516" r="2.7" fill="{{dark}}"/>
+  <circle cx="144.0" cy="300.0" r="2.8" fill="{{light}}"/>
+  <circle cx="141.2" cy="303.8" r="2.8" fill="{{light}}"/>
+  <circle cx="136.8" cy="302.4" r="2.8" fill="{{light}}"/>
+  <circle cx="136.8" cy="297.6" r="2.8" fill="{{light}}"/>
+  <circle cx="141.2" cy="296.2" r="2.8" fill="{{light}}"/>
+  <circle cx="140" cy="300" r="1.8" fill="#E8B828"/>
+  <circle cx="126.0" cy="400.0" r="2.8" fill="{{light}}"/>
+  <circle cx="123.2" cy="403.8" r="2.8" fill="{{light}}"/>
+  <circle cx="118.8" cy="402.4" r="2.8" fill="{{light}}"/>
+  <circle cx="118.8" cy="397.6" r="2.8" fill="{{light}}"/>
+  <circle cx="123.2" cy="396.2" r="2.8" fill="{{light}}"/>
+  <circle cx="122" cy="400" r="1.8" fill="#E8B828"/>
+  <circle cx="204.0" cy="360.0" r="2.8" fill="{{light}}"/>
+  <circle cx="201.2" cy="363.8" r="2.8" fill="{{light}}"/>
+  <circle cx="196.8" cy="362.4" r="2.8" fill="{{light}}"/>
+  <circle cx="196.8" cy="357.6" r="2.8" fill="{{light}}"/>
+  <circle cx="201.2" cy="356.2" r="2.8" fill="{{light}}"/>
+  <circle cx="200" cy="360" r="1.8" fill="#E8B828"/>
+  <circle cx="164.0" cy="450.0" r="2.8" fill="{{light}}"/>
+  <circle cx="161.2" cy="453.8" r="2.8" fill="{{light}}"/>
+  <circle cx="156.8" cy="452.4" r="2.8" fill="{{light}}"/>
+  <circle cx="156.8" cy="447.6" r="2.8" fill="{{light}}"/>
+  <circle cx="161.2" cy="446.2" r="2.8" fill="{{light}}"/>
+  <circle cx="160" cy="450" r="1.8" fill="#E8B828"/>
+  <circle cx="108.0" cy="500.0" r="2.8" fill="{{light}}"/>
+  <circle cx="105.2" cy="503.8" r="2.8" fill="{{light}}"/>
+  <circle cx="100.8" cy="502.4" r="2.8" fill="{{light}}"/>
+  <circle cx="100.8" cy="497.6" r="2.8" fill="{{light}}"/>
+  <circle cx="105.2" cy="496.2" r="2.8" fill="{{light}}"/>
+  <circle cx="104" cy="500" r="1.8" fill="#E8B828"/>
+  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L193,202 L186,276 L114,276 L107,202 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="157.0" cy="220.0" r="4.8999999999999995" fill="#FFFFFF"/>
+  <circle cx="152.2" cy="226.7" r="4.8999999999999995" fill="#FFFFFF"/>
+  <circle cx="144.3" cy="224.1" r="4.8999999999999995" fill="#FFFFFF"/>
+  <circle cx="144.3" cy="215.9" r="4.8999999999999995" fill="#FFFFFF"/>
+  <circle cx="152.2" cy="213.3" r="4.8999999999999995" fill="#FFFFFF"/>
+  <circle cx="150" cy="220" r="3.15" fill="{{dark}}"/>
+  <path d="M114,266 L186,266 L186,276 L114,276 Z" fill="{{dark}}"/>
+</svg>

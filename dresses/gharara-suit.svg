@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M114,380 L150,380 L150,432 Q160,490 160,540 L96,540 Q100,490 112,432 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M110,428 L152,428 L152,440 L109,440 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M112,470 L108,536" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M140,470 L146,536" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96,532 L160,532 L160,540 L96,540 Z" fill="{{light}}"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M114,380 L150,380 L150,432 Q160,490 160,540 L96,540 Q100,490 112,432 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M110,428 L152,428 L152,440 L109,440 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M112,470 L108,536" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M140,470 L146,536" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96,532 L160,532 L160,540 L96,540 Z" fill="{{light}}"/>
+  </g>
+  <path d="M116,169 L98,175 L70,306 L96,312 L111,216 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M70,300 L96,306 L95,314 L69,308 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M116,169 L98,175 L70,306 L96,312 L111,216 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M70,300 L96,306 L95,314 L69,308 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L194,222 L200,396 L100,396 L106,222 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M128,170 Q150,200 172,170 L176,232 Q150,244 124,232 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="132" cy="214" r="2" fill="#E8B828"/>
+  <circle cx="150" cy="226" r="2" fill="#E8B828"/>
+  <circle cx="168" cy="214" r="2" fill="#E8B828"/>
+  <circle cx="140" cy="202" r="2" fill="#E8B828"/>
+  <circle cx="160" cy="202" r="2" fill="#E8B828"/>
+  <path d="M100.0,388.0 L200.0,388.0" fill="none" stroke="#E8B828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M136,168 Q150,188 164,168" fill="none" stroke="#E8B828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="140" cy="176" r="2" fill="#E8B828"/>
+  <circle cx="150" cy="182" r="2" fill="#E8B828"/>
+  <circle cx="160" cy="176" r="2" fill="#E8B828"/>
+  <circle cx="123.0" cy="330.0" r="3.5" fill="{{light}}"/>
+  <circle cx="119.5" cy="334.8" r="3.5" fill="{{light}}"/>
+  <circle cx="114.0" cy="332.9" r="3.5" fill="{{light}}"/>
+  <circle cx="114.0" cy="327.1" r="3.5" fill="{{light}}"/>
+  <circle cx="119.5" cy="325.2" r="3.5" fill="{{light}}"/>
+  <circle cx="118" cy="330" r="2.25" fill="#E8B828"/>
+  <circle cx="155.0" cy="330.0" r="3.5" fill="{{light}}"/>
+  <circle cx="151.5" cy="334.8" r="3.5" fill="{{light}}"/>
+  <circle cx="146.0" cy="332.9" r="3.5" fill="{{light}}"/>
+  <circle cx="146.0" cy="327.1" r="3.5" fill="{{light}}"/>
+  <circle cx="151.5" cy="325.2" r="3.5" fill="{{light}}"/>
+  <circle cx="150" cy="330" r="2.25" fill="#E8B828"/>
+  <circle cx="187.0" cy="330.0" r="3.5" fill="{{light}}"/>
+  <circle cx="183.5" cy="334.8" r="3.5" fill="{{light}}"/>
+  <circle cx="178.0" cy="332.9" r="3.5" fill="{{light}}"/>
+  <circle cx="178.0" cy="327.1" r="3.5" fill="{{light}}"/>
+  <circle cx="183.5" cy="325.2" r="3.5" fill="{{light}}"/>
+  <circle cx="182" cy="330" r="2.25" fill="#E8B828"/>
+  <path d="M114,170 Q150,260 196,330 L204,350 Q146,290 106,190 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.7"/>
+</svg>

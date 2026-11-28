@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M110,98 Q128,88 148,96 Q148,116 128,118 Q112,116 110,98 Z" fill="{{light}}" stroke="{{color}}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.35"/>
+  <path d="M108,98 L102,88 L114,93 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="110" cy="96" r="2" fill="#FFFFFF"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M110,98 Q128,88 148,96 Q148,116 128,118 Q112,116 110,98 Z" fill="{{light}}" stroke="{{color}}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.35"/>
+  <path d="M108,98 L102,88 L114,93 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="110" cy="96" r="2" fill="#FFFFFF"/>
+  </g>
+  <path d="M148,100 Q150,96 152,100" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110.0,100.0 L96.0,104.0" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190.0,100.0 L204.0,104.0" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
