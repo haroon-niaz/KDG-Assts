@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -23,7 +23,8 @@
     "rose": "#E8577E",
     "maroon": "#A8324A",
     "emerald": "#2FAE7A",
-    "teal": "#2A9D9C"
+    "teal": "#2A9D9C",
+    "henna": "#B4552D"
   },
   "items": [
     {
@@ -1145,7 +1146,7 @@
     {
       "id": "khimar-hijab",
       "name": "long hijab",
-      "slot": "hat",
+      "slot": "hijab",
       "file": "hats/khimar-hijab.svg",
       "bounds": [
         48,
@@ -1165,7 +1166,7 @@
     {
       "id": "wrap-hijab",
       "name": "wrap hijab",
-      "slot": "hat",
+      "slot": "hijab",
       "file": "hats/wrap-hijab.svg",
       "bounds": [
         66,
@@ -1185,7 +1186,7 @@
     {
       "id": "prayer-hijab",
       "name": "namaz hijab",
-      "slot": "hat",
+      "slot": "hijab",
       "file": "hats/prayer-hijab.svg",
       "bounds": [
         44,
@@ -1204,7 +1205,7 @@
     {
       "id": "maang-tikka",
       "name": "maang tikka",
-      "slot": "hat",
+      "slot": "forehead",
       "file": "hats/maang-tikka.svg",
       "bounds": [
         116,
@@ -1261,7 +1262,7 @@
     {
       "id": "chooriyan-bangles",
       "name": "chooriyan bangles",
-      "slot": "bag",
+      "slot": "bangles",
       "file": "bags/chooriyan-bangles.svg",
       "bounds": [
         66,
@@ -1413,7 +1414,7 @@
     {
       "id": "matha-patti",
       "name": "matha patti",
-      "slot": "hat",
+      "slot": "forehead",
       "file": "hats/matha-patti.svg",
       "bounds": [
         100,
@@ -1432,7 +1433,7 @@
     {
       "id": "nath-nose-ring",
       "name": "nath",
-      "slot": "glasses",
+      "slot": "nose",
       "file": "glasses/nath-nose-ring.svg",
       "bounds": [
         150,
@@ -1488,7 +1489,7 @@
     {
       "id": "bangles-and-kaliray",
       "name": "bangles and kaliray",
-      "slot": "bag",
+      "slot": "bangles",
       "file": "bags/bangles-and-kaliray.svg",
       "bounds": [
         64,
@@ -1506,7 +1507,7 @@
     {
       "id": "mehndi-hands",
       "name": "mehndi hands",
-      "slot": "bag",
+      "slot": "mehndi",
       "file": "bags/mehndi-hands.svg",
       "bounds": [
         66,
@@ -1515,7 +1516,9 @@
         340
       ],
       "colors": [
-        "brown"
+        "henna",
+        "brown",
+        "maroon"
       ]
     },
     {
@@ -2523,6 +2526,298 @@
         "pink",
         "gold",
         "lilac",
+        "red"
+      ]
+    },
+    {
+      "id": "flower-vine-mehndi",
+      "name": "flower vine mehndi",
+      "slot": "mehndi",
+      "file": "bags/flower-vine-mehndi.svg",
+      "bounds": [
+        66,
+        256,
+        234,
+        340
+      ],
+      "colors": [
+        "henna",
+        "brown",
+        "maroon"
+      ]
+    },
+    {
+      "id": "dotty-mehndi",
+      "name": "dotty mehndi",
+      "slot": "mehndi",
+      "file": "bags/dotty-mehndi.svg",
+      "bounds": [
+        66,
+        266,
+        234,
+        340
+      ],
+      "colors": [
+        "henna",
+        "brown",
+        "maroon"
+      ]
+    },
+    {
+      "id": "paisley-mehndi",
+      "name": "paisley mehndi",
+      "slot": "mehndi",
+      "file": "bags/paisley-mehndi.svg",
+      "bounds": [
+        66,
+        272,
+        234,
+        340
+      ],
+      "colors": [
+        "henna",
+        "brown",
+        "maroon"
+      ]
+    },
+    {
+      "id": "bridal-full-mehndi",
+      "name": "bridal mehndi",
+      "slot": "mehndi",
+      "file": "bags/bridal-full-mehndi.svg",
+      "bounds": [
+        66,
+        246,
+        234,
+        340
+      ],
+      "colors": [
+        "henna",
+        "brown",
+        "maroon"
+      ]
+    },
+    {
+      "id": "rainbow-churiyan",
+      "name": "rainbow churiyan",
+      "slot": "bangles",
+      "file": "bags/rainbow-churiyan.svg",
+      "bounds": [
+        66,
+        280,
+        234,
+        320
+      ],
+      "colors": [
+        "pink"
+      ]
+    },
+    {
+      "id": "gold-kangan",
+      "name": "gold kangan",
+      "slot": "bangles",
+      "file": "bags/gold-kangan.svg",
+      "bounds": [
+        66,
+        290,
+        234,
+        320
+      ],
+      "colors": [
+        "red",
+        "emerald",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "pearl-bangles",
+      "name": "pearl bangles",
+      "slot": "bangles",
+      "file": "bags/pearl-bangles.svg",
+      "bounds": [
+        66,
+        288,
+        234,
+        320
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "gold",
+        "sky"
+      ]
+    },
+    {
+      "id": "velvet-bangles",
+      "name": "velvet bangles",
+      "slot": "bangles",
+      "file": "bags/velvet-bangles.svg",
+      "bounds": [
+        66,
+        286,
+        234,
+        318
+      ],
+      "colors": [
+        "maroon",
+        "emerald",
+        "purple",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "glass-churiyan-set",
+      "name": "glass churiyan set",
+      "slot": "bangles",
+      "file": "bags/glass-churiyan-set.svg",
+      "bounds": [
+        66,
+        280,
+        234,
+        326
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "emerald",
+        "purple",
+        "blue",
+        "orange"
+      ]
+    },
+    {
+      "id": "heart-nails",
+      "name": "heart nails",
+      "slot": "nails",
+      "file": "bags/heart-nails.svg",
+      "bounds": [
+        66,
+        320,
+        234,
+        342
+      ],
+      "colors": [
+        "pink",
+        "red",
+        "purple",
+        "sky"
+      ]
+    },
+    {
+      "id": "polka-dot-nails",
+      "name": "polka dot nails",
+      "slot": "nails",
+      "file": "bags/polka-dot-nails.svg",
+      "bounds": [
+        66,
+        320,
+        234,
+        342
+      ],
+      "colors": [
+        "coral",
+        "blue",
+        "mint",
+        "lilac"
+      ]
+    },
+    {
+      "id": "french-tip-nails",
+      "name": "french tip nails",
+      "slot": "nails",
+      "file": "bags/french-tip-nails.svg",
+      "bounds": [
+        66,
+        320,
+        234,
+        342
+      ],
+      "colors": [
+        "pink"
+      ]
+    },
+    {
+      "id": "rainbow-nails",
+      "name": "rainbow nails",
+      "slot": "nails",
+      "file": "bags/rainbow-nails.svg",
+      "bounds": [
+        66,
+        320,
+        234,
+        342
+      ],
+      "colors": [
+        "pink"
+      ]
+    },
+    {
+      "id": "sparkle-star-nails",
+      "name": "sparkle star nails",
+      "slot": "nails",
+      "file": "bags/sparkle-star-nails.svg",
+      "bounds": [
+        66,
+        320,
+        234,
+        342
+      ],
+      "colors": [
+        "purple",
+        "blue",
+        "pink",
+        "black"
+      ]
+    },
+    {
+      "id": "flower-nails",
+      "name": "flower nails",
+      "slot": "nails",
+      "file": "bags/flower-nails.svg",
+      "bounds": [
+        66,
+        320,
+        234,
+        342
+      ],
+      "colors": [
+        "turquoise",
+        "pink",
+        "lilac",
+        "orange"
+      ]
+    },
+    {
+      "id": "candy-stripe-nails",
+      "name": "candy stripe nails",
+      "slot": "nails",
+      "file": "bags/candy-stripe-nails.svg",
+      "bounds": [
+        66,
+        320,
+        234,
+        342
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "teal"
+      ]
+    },
+    {
+      "id": "bridal-gold-nails",
+      "name": "bridal gold nails",
+      "slot": "nails",
+      "file": "bags/bridal-gold-nails.svg",
+      "bounds": [
+        66,
+        320,
+        234,
+        342
+      ],
+      "colors": [
         "red"
       ]
     }

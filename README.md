@@ -13,10 +13,16 @@ You only need a new APK when the game itself gets a new feature, such as a new t
 | `bottoms/` | Skirts, trousers, shorts | `bottom` |
 | `shoes/` | Shoes and boots (both feet in one file) | `shoes` |
 | `hats/` | Hats, crowns, headbands, hair bows | `hat` |
+| `hats/` | Hijabs and head scarves (worn under a hat) | `hijab` |
+| `hats/` | Maang tikka and matha patti (worn with a hat or hijab) | `forehead` |
 | `bags/` | Anything held in a hand: bags, toys, wands | `bag` |
-| `jewels/` | Necklaces, scarves, dupattas | `necklace` |
+| `bags/` | Bangles (worn with something in the hand) | `bangles` |
+| `bags/` | Mehndi on the hands (worn with bangles) | `mehndi` |
+| `bags/` | Nail art on the fingertips (worn with mehndi, bangles and polish) | `nails` |
+| `jewels/` | Necklaces and scarves | `necklace` (or `dupatta` for a drape over the shoulder) |
 | `earrings/` | Earrings (both ears in one file) | `earrings` |
 | `glasses/` | Glasses and sunglasses | `glasses` |
+| `glasses/` | Nose rings (worn with glasses) | `nose` |
 | `wings/` | Wings and capes (drawn behind the doll) | `wings` |
 | `hair/` | Hairstyles: a `-back.svg` and a `-front.svg` file | listed under `hairStyles` |
 | `lips/` | Lip styles | listed under `lipStyles` |

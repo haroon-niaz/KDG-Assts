@@ -10,7 +10,9 @@ import xml.etree.ElementTree as ET
 
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 SLOTS = {'dress', 'top', 'bottom', 'shoes', 'hat', 'bag', 'hand', 'necklace', 'neck',
-         'earrings', 'ears', 'glasses', 'face', 'wings', 'back'}
+         'earrings', 'ears', 'glasses', 'face', 'wings', 'back',
+         'hijab', 'scarf', 'forehead', 'tikka', 'nose', 'bangles', 'wrists', 'mehndi', 'handArt',
+         'dupatta', 'drape', 'nails', 'nailArt'}
 # Items drawn inside the game itself. Challenges can use these ids too.
 BUILT_IN_ITEMS = {
     'party', 'sundress', 'gown', 'tshirt', 'blouse', 'hoodie', 'skirt', 'jeans', 'shorts',
