@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M116.3,101.0 Q108.2,103.4 102.6,98.1" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M117.6,96.8 Q109.2,96.6 105.5,89.8" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120.0,93.2 Q112.0,90.4 110.6,82.8" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M123.1,90.8 Q116.4,85.7 117.4,78.0" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.7,89.6 Q122.0,82.7 125.3,75.7" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M116.3,101.0 Q108.2,103.4 102.6,98.1" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M117.6,96.8 Q109.2,96.6 105.5,89.8" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120.0,93.2 Q112.0,90.4 110.6,82.8" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M123.1,90.8 Q116.4,85.7 117.4,78.0" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.7,89.6 Q122.0,82.7 125.3,75.7" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

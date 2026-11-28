@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M133,128 L167,128 Q163,152 150,153 Q137,152 133,128 Z" fill="#7A2236"/>
+  <rect x="135" y="128" width="30" height="6" fill="#FFFFFF"/>
+  <ellipse cx="150" cy="147" rx="9" ry="5" fill="#FF8FA3"/>
+  <path d="M133,128 L167,128 Q163,152 150,153 Q137,152 133,128 Z" fill="none" stroke="{{color}}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

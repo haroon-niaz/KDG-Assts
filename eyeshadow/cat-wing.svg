@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M112,100 Q118,84 130,84 Q144,85 146,99 Q130,90 114,101 Z" fill="{{color}}" fill-opacity="0.9"/>
+  <path d="M114,100 L98,88 L118,92 Z" fill="{{color}}" fill-opacity="0.9"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M112,100 Q118,84 130,84 Q144,85 146,99 Q130,90 114,101 Z" fill="{{color}}" fill-opacity="0.9"/>
+  <path d="M114,100 L98,88 L118,92 Z" fill="{{color}}" fill-opacity="0.9"/>
+  </g>
+</svg>

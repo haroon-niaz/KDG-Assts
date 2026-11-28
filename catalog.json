@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "palette": {
+    "red": "#EF4B5B",
+    "pink": "#FF8FC7",
+    "purple": "#A674E8",
+    "blue": "#4FA3F7",
+    "turquoise": "#38C9C0",
+    "green": "#6CCB5F",
+    "yellow": "#FFD84D",
+    "orange": "#FF9F45",
+    "white": "#F7F4F0",
+    "black": "#3A3340",
+    "brown": "#9B6A43",
+    "gold": "#F2C230",
+    "silver": "#C9CED6",
+    "denim": "#4C74B8",
+    "lilac": "#C8A8F0",
+    "mint": "#9BE3C3",
+    "peach": "#FFB48A",
+    "coral": "#FF7F57"
+  },
+  "items": [
+    {
+      "id": "tank-top",
+      "name": "tank top",
+      "slot": "top",
+      "file": "tops/tank-top.svg",
+      "bounds": [
+        106,
+        164,
+        194,
+        312
+      ],
+      "colors": [
+        "pink",
+        "mint",
+        "yellow",
+        "lilac",
+        "coral",
+        "blue"
+      ]
+    },
+    {
+      "id": "striped-sweater",
+      "name": "striped sweater",
+      "slot": "top",
+      "file": "tops/striped-sweater.svg",
+      "bounds": [
+        66,
+        160,
+        234,
+        320
+      ],
+      "colors": [
+        "red",
+        "blue",
+        "green",
+        "purple",
+        "pink",
+        "orange"
+      ]
+    },
+    {
+      "id": "denim-jacket",
+      "name": "denim jacket",
+      "slot": "top",
+      "file": "tops/denim-jacket.svg",
+      "bounds": [
+        68,
+        160,
+        232,
+        320
+      ],
+      "colors": [
+        "denim",
+        "pink",
+        "black",
+        "lilac",
+        "white"
+      ]
+    },
+    {
+      "id": "butterfly-tee",
+      "name": "butterfly t-shirt",
+      "slot": "top",
+      "file": "tops/butterfly-tee.svg",
+      "bounds": [
+        84,
+        160,
+        216,
+        312
+      ],
+      "colors": [
+        "turquoise",
+        "pink",
+        "yellow",
+        "purple",
+        "green",
+        "orange"
+      ]
+    },
+    {
+      "id": "rain-boots",
+      "name": "rain boots",
+      "slot": "shoes",
+      "file": "shoes/rain-boots.svg",
+      "bounds": [
+        100,
+        452,
+        200,
+        560
+      ],
+      "colors": [
+        "yellow",
+        "red",
+        "pink",
+        "blue",
+        "green",
+        "purple"
+      ]
+    },
+    {
+      "id": "ballet-slippers",
+      "name": "ballet slippers",
+      "slot": "shoes",
+      "file": "shoes/ballet-slippers.svg",
+      "bounds": [
+        102,
+        470,
+        198,
+        558
+      ],
+      "colors": [
+        "pink",
+        "white",
+        "lilac",
+        "peach",
+        "red"
+      ]
+    },
+    {
+      "id": "sparkly-sandals",
+      "name": "sparkly sandals",
+      "slot": "shoes",
+      "file": "shoes/sparkly-sandals.svg",
+      "bounds": [
+        100,
+        524,
+        200,
+        560
+      ],
+      "colors": [
+        "gold",
+        "silver",
+        "pink",
+        "turquoise",
+        "purple"
+      ]
+    },
+    {
+      "id": "hoop-earrings",
+      "name": "hoop earrings",
+      "slot": "earrings",
+      "file": "earrings/hoops.svg",
+      "bounds": [
+        82,
+        110,
+        218,
+        140
+      ],
+      "colors": [
+        "gold",
+        "silver",
+        "pink",
+        "purple"
+      ]
+    },
+    {
+      "id": "heart-earrings",
+      "name": "heart earrings",
+      "slot": "earrings",
+      "file": "earrings/hearts.svg",
+      "bounds": [
+        82,
+        110,
+        218,
+        140
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "purple",
+        "gold",
+        "blue"
+      ]
+    },
+    {
+      "id": "star-earrings",
+      "name": "star earrings",
+      "slot": "earrings",
+      "file": "earrings/stars.svg",
+      "bounds": [
+        82,
+        110,
+        218,
+        140
+      ],
+      "colors": [
+        "gold",
+        "silver",
+        "yellow",
+        "blue",
+        "pink"
+      ]
+    },
+    {
+      "id": "pearl-earrings",
+      "name": "pearl earrings",
+      "slot": "earrings",
+      "file": "earrings/pearl-drops.svg",
+      "bounds": [
+        82,
+        110,
+        218,
+        140
+      ],
+      "colors": [
+        "white",
+        "pink",
+        "lilac",
+        "mint"
+      ]
+    },
+    {
+      "id": "angel-wings",
+      "name": "angel wings",
+      "slot": "wings",
+      "file": "wings/angel-wings.svg",
+      "bounds": [
+        26,
+        96,
+        274,
+        300
+      ],
+      "colors": [
+        "white",
+        "pink",
+        "gold",
+        "lilac",
+        "blue"
+      ]
+    },
+    {
+      "id": "bee-wings",
+      "name": "bee wings",
+      "slot": "wings",
+      "file": "wings/bee-wings.svg",
+      "bounds": [
+        50,
+        120,
+        250,
+        290
+      ],
+      "colors": [
+        "blue",
+        "white",
+        "mint",
+        "lilac",
+        "yellow"
+      ]
+    },
+    {
+      "id": "rainbow-wings",
+      "name": "rainbow wings",
+      "slot": "wings",
+      "file": "wings/rainbow-wings.svg",
+      "bounds": [
+        30,
+        100,
+        270,
+        300
+      ],
+      "colors": [
+        "purple",
+        "pink",
+        "blue",
+        "white"
+      ]
+    },
+    {
+      "id": "heart-purse",
+      "name": "heart purse",
+      "slot": "bag",
+      "file": "bags/heart-purse.svg",
+      "bounds": [
+        200,
+        300,
+        250,
+        392
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "purple",
+        "gold",
+        "turquoise"
+      ]
+    },
+    {
+      "id": "tote-bag",
+      "name": "tote bag",
+      "slot": "bag",
+      "file": "bags/tote-bag.svg",
+      "bounds": [
+        190,
+        300,
+        248,
+        394
+      ],
+      "colors": [
+        "yellow",
+        "blue",
+        "pink",
+        "green",
+        "coral",
+        "lilac"
+      ]
+    },
+    {
+      "id": "shoulder-bag",
+      "name": "shoulder bag",
+      "slot": "bag",
+      "file": "bags/shoulder-bag.svg",
+      "bounds": [
+        116,
+        170,
+        244,
+        360
+      ],
+      "colors": [
+        "brown",
+        "black",
+        "pink",
+        "red",
+        "purple",
+        "white"
+      ]
+    },
+    {
+      "id": "star-purse",
+      "name": "star purse",
+      "slot": "bag",
+      "file": "bags/star-purse.svg",
+      "bounds": [
+        190,
+        330,
+        246,
+        392
+      ],
+      "colors": [
+        "gold",
+        "purple",
+        "pink",
+        "blue",
+        "silver"
+      ]
+    }
+  ],
+  "hairStyles": [
+    {
+      "id": "curly",
+      "name": "curly hair",
+      "back": "hair/curly-back.svg",
+      "front": "hair/curly-front.svg"
+    },
+    {
+      "id": "pigtails",
+      "name": "pigtails",
+      "back": "hair/pigtails-back.svg",
+      "front": "hair/pigtails-front.svg"
+    },
+    {
+      "id": "side-braid",
+      "name": "side braid",
+      "back": "hair/side-braid-back.svg",
+      "front": "hair/side-braid-front.svg"
+    },
+    {
+      "id": "top-knot",
+      "name": "top knot",
+      "back": "hair/top-knot-back.svg",
+      "front": "hair/top-knot-front.svg"
+    },
+    {
+      "id": "long-wavy",
+      "name": "long wavy hair",
+      "back": "hair/long-wavy-back.svg",
+      "front": "hair/long-wavy-front.svg"
+    }
+  ],
+  "lipStyles": [
+    {
+      "id": "bow-lips",
+      "name": "Bow lips",
+      "file": "lips/bow-lips.svg"
+    },
+    {
+      "id": "laughing",
+      "name": "Laughing",
+      "file": "lips/laughing.svg"
+    },
+    {
+      "id": "tiny-smile",
+      "name": "Tiny smile",
+      "file": "lips/tiny-smile.svg"
+    },
+    {
+      "id": "toothy-grin",
+      "name": "Toothy grin",
+      "file": "lips/toothy-grin.svg"
+    }
+  ],
+  "eyeShadowStyles": [
+    {
+      "id": "cat-wing",
+      "name": "Cat wing",
+      "file": "eyeshadow/cat-wing.svg"
+    },
+    {
+      "id": "two-tone",
+      "name": "Two colors",
+      "file": "eyeshadow/two-tone.svg"
+    },
+    {
+      "id": "sparkle",
+      "name": "Sparkle",
+      "file": "eyeshadow/sparkle.svg"
+    },
+    {
+      "id": "smoky",
+      "name": "Smoky",
+      "file": "eyeshadow/smoky.svg"
+    }
+  ],
+  "lashStyles": [
+    {
+      "id": "long",
+      "name": "Long lashes",
+      "file": "lashes/long-lashes.svg"
+    },
+    {
+      "id": "doll",
+      "name": "Doll lashes",
+      "file": "lashes/doll-lashes.svg"
+    },
+    {
+      "id": "butterfly",
+      "name": "Butterfly lashes",
+      "file": "lashes/butterfly-lashes.svg"
+    },
+    {
+      "id": "wing-liner",
+      "name": "Wing liner",
+      "file": "lashes/wing-liner.svg"
+    }
+  ],
+  "colors": {
+    "lash": [
+      {
+        "name": "glitter gold",
+        "hex": "#E3B21E"
+      }
+    ],
+    "brow": [
+      {
+        "name": "pink",
+        "hex": "#E5609E"
+      }
+    ]
+  }
+}

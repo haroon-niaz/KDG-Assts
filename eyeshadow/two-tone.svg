@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <ellipse cx="128" cy="97" rx="18" ry="13" fill="{{light}}" fill-opacity="0.9"/>
+  <path d="M128,84 Q110,84 110,98 Q112,106 120,108 L128,96 Z" fill="{{color}}" fill-opacity="0.9"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <ellipse cx="128" cy="97" rx="18" ry="13" fill="{{light}}" fill-opacity="0.9"/>
+  <path d="M128,84 Q110,84 110,98 Q112,106 120,108 L128,96 Z" fill="{{color}}" fill-opacity="0.9"/>
+  </g>
+</svg>

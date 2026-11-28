@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- A simple top. {{color}} is replaced by the colour the child picks,
+       {{dark}} by a darker shade for outlines, {{light}} by a lighter shade. -->
+  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L194,200 L188,306 L112,306 L106,200 Z"
+        fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="150" cy="236" r="12" fill="{{light}}"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M126.0,168.0 L127.0,192.0" fill="none" stroke="{{dark}}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.0,168.0 L127.0,192.0" fill="none" stroke="{{color}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174.0,168.0 L173.0,192.0" fill="none" stroke="{{dark}}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174.0,168.0 L173.0,192.0" fill="none" stroke="{{color}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116,186 Q150,204 184,186 L192,206 L188,306 L112,306 L108,206 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150,249.9 C133.9,239.5 140.1,224.4 150,234.3 C159.9,224.4 166.1,239.5 150,249.9 Z" fill="{{light}}"/>
+  <path d="M112.0,298.0 L188.0,298.0" fill="none" stroke="{{dark}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
