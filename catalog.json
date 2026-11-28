@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -4060,6 +4060,38 @@
       ],
       "colors": [
         "black"
+      ]
+    },
+    {
+      "id": "oakville-sports-shorts",
+      "name": "Oakville sports shorts",
+      "slot": "bottom",
+      "file": "bottoms/oakville-sports-shorts.svg",
+      "bounds": [
+        108,
+        276,
+        192,
+        390
+      ],
+      "colors": [
+        "navy",
+        "blue"
+      ]
+    },
+    {
+      "id": "oakville-track-trousers",
+      "name": "Oakville track trousers",
+      "slot": "bottom",
+      "file": "bottoms/oakville-track-trousers.svg",
+      "bounds": [
+        112,
+        276,
+        188,
+        544
+      ],
+      "colors": [
+        "navy",
+        "blue"
       ]
     }
   ],
