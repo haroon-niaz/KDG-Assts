@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -3493,6 +3493,465 @@
         "red",
         "pink",
         "orange"
+      ]
+    },
+    {
+      "id": "box-pleat-skirt",
+      "name": "box pleat skirt",
+      "slot": "bottom",
+      "file": "bottoms/box-pleat-skirt.svg",
+      "bounds": [
+        86,
+        276,
+        214,
+        408
+      ],
+      "colors": [
+        "brown",
+        "blue",
+        "maroon",
+        "green",
+        "black"
+      ]
+    },
+    {
+      "id": "a-line-midi-skirt",
+      "name": "a-line midi skirt",
+      "slot": "bottom",
+      "file": "bottoms/a-line-midi-skirt.svg",
+      "bounds": [
+        82,
+        276,
+        218,
+        470
+      ],
+      "colors": [
+        "blue",
+        "brown",
+        "denim",
+        "black",
+        "maroon"
+      ]
+    },
+    {
+      "id": "long-maxi-skirt",
+      "name": "long college skirt",
+      "slot": "bottom",
+      "file": "bottoms/long-maxi-skirt.svg",
+      "bounds": [
+        84,
+        272,
+        216,
+        550
+      ],
+      "colors": [
+        "brown",
+        "blue",
+        "denim",
+        "black",
+        "maroon"
+      ]
+    },
+    {
+      "id": "denim-button-skirt",
+      "name": "denim button skirt",
+      "slot": "bottom",
+      "file": "bottoms/denim-button-skirt.svg",
+      "bounds": [
+        94,
+        276,
+        206,
+        406
+      ],
+      "colors": [
+        "denim",
+        "blue",
+        "brown",
+        "black"
+      ]
+    },
+    {
+      "id": "check-pleated-skirt",
+      "name": "checked school skirt",
+      "slot": "bottom",
+      "file": "bottoms/check-pleated-skirt.svg",
+      "bounds": [
+        88,
+        276,
+        212,
+        406
+      ],
+      "colors": [
+        "brown",
+        "blue",
+        "maroon",
+        "green"
+      ]
+    },
+    {
+      "id": "school-blazer",
+      "name": "school blazer",
+      "slot": "top",
+      "file": "tops/school-blazer.svg",
+      "bounds": [
+        70,
+        162,
+        196,
+        308
+      ],
+      "colors": [
+        "blue",
+        "brown",
+        "maroon",
+        "green",
+        "black"
+      ]
+    },
+    {
+      "id": "sweater-vest",
+      "name": "sweater vest",
+      "slot": "top",
+      "file": "tops/sweater-vest.svg",
+      "bounds": [
+        68,
+        162,
+        232,
+        316
+      ],
+      "colors": [
+        "blue",
+        "brown",
+        "maroon",
+        "green",
+        "black"
+      ]
+    },
+    {
+      "id": "peter-pan-blouse",
+      "name": "peter pan blouse",
+      "slot": "top",
+      "file": "tops/peter-pan-blouse.svg",
+      "bounds": [
+        88,
+        162,
+        212,
+        302
+      ],
+      "colors": [
+        "blue",
+        "brown",
+        "pink",
+        "red",
+        "green"
+      ]
+    },
+    {
+      "id": "college-cardigan",
+      "name": "college cardigan",
+      "slot": "top",
+      "file": "tops/college-cardigan.svg",
+      "bounds": [
+        68,
+        162,
+        232,
+        316
+      ],
+      "colors": [
+        "brown",
+        "blue",
+        "peach",
+        "mint",
+        "lilac"
+      ]
+    },
+    {
+      "id": "button-pinafore",
+      "name": "button pinafore",
+      "slot": "dress",
+      "file": "dresses/button-pinafore.svg",
+      "bounds": [
+        86,
+        162,
+        214,
+        412
+      ],
+      "colors": [
+        "brown",
+        "blue",
+        "maroon",
+        "green",
+        "denim"
+      ]
+    },
+    {
+      "id": "college-kurta-jeans",
+      "name": "college kurta and jeans",
+      "slot": "dress",
+      "file": "dresses/college-kurta-jeans.svg",
+      "bounds": [
+        78,
+        162,
+        222,
+        542
+      ],
+      "colors": [
+        "peach",
+        "mint",
+        "sky",
+        "pink",
+        "white"
+      ]
+    },
+    {
+      "id": "stack-of-books",
+      "name": "stack of books",
+      "slot": "bag",
+      "file": "bags/stack-of-books.svg",
+      "bounds": [
+        46,
+        292,
+        114,
+        348
+      ],
+      "colors": [
+        "red",
+        "blue",
+        "pink",
+        "purple"
+      ]
+    },
+    {
+      "id": "id-card-lanyard",
+      "name": "student ID card",
+      "slot": "necklace",
+      "file": "jewels/id-card-lanyard.svg",
+      "bounds": [
+        128,
+        164,
+        172,
+        286
+      ],
+      "colors": [
+        "blue",
+        "red",
+        "green",
+        "purple",
+        "pink"
+      ]
+    },
+    {
+      "id": "laptop-bag",
+      "name": "laptop bag",
+      "slot": "bag",
+      "file": "bags/laptop-bag.svg",
+      "bounds": [
+        130,
+        164,
+        258,
+        380
+      ],
+      "colors": [
+        "brown",
+        "black",
+        "blue",
+        "pink"
+      ]
+    },
+    {
+      "id": "school-headband",
+      "name": "school headband",
+      "slot": "hat",
+      "file": "hats/school-headband.svg",
+      "bounds": [
+        92,
+        40,
+        208,
+        100
+      ],
+      "colors": [
+        "blue",
+        "brown",
+        "red",
+        "pink",
+        "maroon"
+      ]
+    },
+    {
+      "id": "calculator",
+      "name": "calculator",
+      "slot": "bag",
+      "file": "bags/calculator.svg",
+      "bounds": [
+        46,
+        282,
+        104,
+        352
+      ],
+      "colors": [
+        "blue",
+        "pink",
+        "purple",
+        "green"
+      ]
+    },
+    {
+      "id": "doctor-coat-dress",
+      "name": "long doctor coat",
+      "slot": "dress",
+      "file": "dresses/doctor-coat-dress.svg",
+      "bounds": [
+        66,
+        162,
+        234,
+        542
+      ],
+      "colors": [
+        "sky",
+        "pink",
+        "teal",
+        "lilac",
+        "maroon"
+      ]
+    },
+    {
+      "id": "nurse-dress",
+      "name": "nurse dress",
+      "slot": "dress",
+      "file": "dresses/nurse-dress.svg",
+      "bounds": [
+        86,
+        162,
+        214,
+        416
+      ],
+      "colors": [
+        "pink",
+        "sky",
+        "mint",
+        "lilac"
+      ]
+    },
+    {
+      "id": "scrub-top",
+      "name": "scrub top",
+      "slot": "top",
+      "file": "tops/scrub-top.svg",
+      "bounds": [
+        86,
+        162,
+        214,
+        304
+      ],
+      "colors": [
+        "teal",
+        "sky",
+        "pink",
+        "purple",
+        "green"
+      ]
+    },
+    {
+      "id": "medical-clipboard",
+      "name": "doctor clipboard",
+      "slot": "bag",
+      "file": "bags/medical-clipboard.svg",
+      "bounds": [
+        46,
+        258,
+        114,
+        350
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "first-aid-kit",
+      "name": "first aid kit",
+      "slot": "bag",
+      "file": "bags/first-aid-kit.svg",
+      "bounds": [
+        180,
+        298,
+        256,
+        378
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "toy-injection",
+      "name": "toy injection",
+      "slot": "bag",
+      "file": "bags/toy-injection.svg",
+      "bounds": [
+        204,
+        242,
+        232,
+        356
+      ],
+      "colors": [
+        "pink",
+        "blue",
+        "purple",
+        "green"
+      ]
+    },
+    {
+      "id": "reflex-hammer",
+      "name": "reflex hammer",
+      "slot": "bag",
+      "file": "bags/reflex-hammer.svg",
+      "bounds": [
+        62,
+        226,
+        102,
+        334
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "blue",
+        "purple"
+      ]
+    },
+    {
+      "id": "head-mirror",
+      "name": "doctor head mirror",
+      "slot": "hat",
+      "file": "hats/head-mirror.svg",
+      "bounds": [
+        92,
+        40,
+        208,
+        100
+      ],
+      "colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "medicine-tray",
+      "name": "medicine tray",
+      "slot": "bag",
+      "file": "bags/medicine-tray.svg",
+      "bounds": [
+        184,
+        300,
+        256,
+        350
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "blue",
+        "purple"
       ]
     }
   ],

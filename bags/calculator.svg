@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M54,286 L96,286 Q100,286 100,290 L100,344 Q100,348 96,348 L54,348 Q50,348 50,344 L50,290 Q50,286 54,286 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M58,292 L92,292 L92,306 L58,306 Z" fill="#CFE8C8" stroke="{{dark}}" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M58,312 L66,312 L66,319 L58,319 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M58,322 L66,322 L66,329 L58,329 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M58,332 L66,332 L66,339 L58,339 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M71,312 L79,312 L79,319 L71,319 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M71,322 L79,322 L79,329 L71,329 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M71,332 L79,332 L79,339 L71,339 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M84,312 L92,312 L92,319 L84,319 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M84,322 L92,322 L92,329 L84,329 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M84,332 L92,332 L92,339 L84,339 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

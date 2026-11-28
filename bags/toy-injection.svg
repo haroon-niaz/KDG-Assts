@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M212,268 L224,268 L224,330 L212,330 Z" fill="#E9F6FF" stroke="#8AB8D8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M212.0,276.0 L217.0,276.0" fill="none" stroke="#8AB8D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212.0,284.0 L217.0,284.0" fill="none" stroke="#8AB8D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212.0,292.0 L217.0,292.0" fill="none" stroke="#8AB8D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212.0,300.0 L217.0,300.0" fill="none" stroke="#8AB8D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212.0,308.0 L217.0,308.0" fill="none" stroke="#8AB8D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212.0,316.0 L217.0,316.0" fill="none" stroke="#8AB8D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212.0,324.0 L217.0,324.0" fill="none" stroke="#8AB8D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M213,300 L223,300 L223,328 L213,328 Z" fill="{{color}}" fill-opacity="0.7"/>
+  <path d="M206,330 L230,330 L230,336 L206,336 Z" fill="#8E8698"/>
+  <path d="M218.0,268.0 L218.0,250.0" fill="none" stroke="#8E8698" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M208,246 L228,246 L228,252 L208,252 Z" fill="#8E8698"/>
+  <path d="M218.0,336.0 L218.0,352.0" fill="none" stroke="#B8C0D0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
