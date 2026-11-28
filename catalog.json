@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -1639,5 +1639,241 @@
       ],
       "cheer": "Yellow like the sunshine! Great job!"
     }
-  ]
+  ],
+  "habits": [
+    {
+      "id": "wash-hands",
+      "icon": "clean_hands",
+      "say": "Let's wash our hands!",
+      "steps": [
+        {
+          "icon": "water_drop",
+          "say": "Wet your hands with water."
+        },
+        {
+          "icon": "soap",
+          "say": "Put on some soap."
+        },
+        {
+          "icon": "bubbles",
+          "say": "Rub, rub, rub! Scrub for twenty seconds."
+        },
+        {
+          "icon": "shower",
+          "say": "Rinse off all the bubbles."
+        },
+        {
+          "icon": "towel",
+          "say": "Dry your hands with a towel."
+        }
+      ],
+      "cheer": "Squeaky clean hands!"
+    },
+    {
+      "id": "brush-teeth",
+      "icon": "toothbrush",
+      "say": "Let's brush our teeth!",
+      "steps": [
+        {
+          "icon": "toothbrush",
+          "say": "Put a little toothpaste on your toothbrush."
+        },
+        {
+          "icon": "timer",
+          "say": "Brush all your teeth, top and bottom, round and round."
+        },
+        {
+          "icon": "drink",
+          "say": "Spit, and rinse with water."
+        },
+        {
+          "icon": "smile",
+          "say": "Show your shiny smile!"
+        }
+      ],
+      "cheer": "Sparkly clean teeth!"
+    },
+    {
+      "id": "good-morning",
+      "icon": "sun",
+      "say": "Good morning! Time to get ready for the day.",
+      "steps": [
+        {
+          "icon": "sun",
+          "say": "Wake up and stretch!"
+        },
+        {
+          "icon": "wash_face",
+          "say": "Wash your face."
+        },
+        {
+          "icon": "toothbrush",
+          "say": "Brush your teeth."
+        },
+        {
+          "icon": "clothes",
+          "say": "Get dressed."
+        },
+        {
+          "icon": "breakfast",
+          "say": "Eat a yummy breakfast."
+        },
+        {
+          "icon": "school_bag",
+          "say": "Pack your school bag."
+        }
+      ],
+      "cheer": "Ready for a wonderful day!"
+    },
+    {
+      "id": "bedtime",
+      "icon": "moon",
+      "say": "It's bedtime! Let's get ready for bed.",
+      "steps": [
+        {
+          "icon": "bath",
+          "say": "Take a warm bath."
+        },
+        {
+          "icon": "pajamas",
+          "say": "Put on your pajamas."
+        },
+        {
+          "icon": "toothbrush",
+          "say": "Brush your teeth."
+        },
+        {
+          "icon": "book",
+          "say": "Read a bedtime story."
+        },
+        {
+          "icon": "bed",
+          "say": "Snuggle into bed. Sleep tight!"
+        }
+      ],
+      "cheer": "Good night! Sweet dreams!"
+    },
+    {
+      "id": "mealtime",
+      "icon": "food",
+      "say": "It's time to eat!",
+      "steps": [
+        {
+          "icon": "clean_hands",
+          "say": "Wash your hands first."
+        },
+        {
+          "icon": "food",
+          "say": "Eat your food, nice and slowly."
+        },
+        {
+          "icon": "drink",
+          "say": "Drink some water."
+        },
+        {
+          "icon": "heart",
+          "say": "Say thank you!"
+        }
+      ],
+      "cheer": "Yum! What good manners!"
+    }
+  ],
+  "tracingWords": {
+    "A": {
+      "word": "apple"
+    },
+    "B": {
+      "word": "balloon",
+      "item": "balloon"
+    },
+    "C": {
+      "word": "crown",
+      "item": "crown"
+    },
+    "D": {
+      "word": "dress",
+      "item": "party"
+    },
+    "E": {
+      "word": "earrings",
+      "item": "hoop-earrings"
+    },
+    "F": {
+      "word": "flowers",
+      "item": "bouquet"
+    },
+    "G": {
+      "word": "glasses",
+      "item": "roundglasses"
+    },
+    "H": {
+      "word": "hat",
+      "item": "sunhat"
+    },
+    "I": {
+      "word": "ice cream",
+      "item": "icecream"
+    },
+    "J": {
+      "word": "jeans",
+      "item": "jeans"
+    },
+    "K": {
+      "word": "kite"
+    },
+    "L": {
+      "word": "lollipop",
+      "item": "lollipop"
+    },
+    "M": {
+      "word": "moon"
+    },
+    "N": {
+      "word": "necklace",
+      "item": "necklace"
+    },
+    "O": {
+      "word": "orange"
+    },
+    "P": {
+      "word": "purse",
+      "item": "heart-purse"
+    },
+    "Q": {
+      "word": "queen",
+      "item": "jewel-crown"
+    },
+    "R": {
+      "word": "rainbow",
+      "item": "rainbow"
+    },
+    "S": {
+      "word": "shoes",
+      "item": "sneakers"
+    },
+    "T": {
+      "word": "teddy bear",
+      "item": "teddy"
+    },
+    "U": {
+      "word": "umbrella",
+      "item": "umbrella"
+    },
+    "V": {
+      "word": "violin"
+    },
+    "W": {
+      "word": "wings",
+      "item": "fairywings"
+    },
+    "X": {
+      "word": "xylophone"
+    },
+    "Y": {
+      "word": "yo-yo"
+    },
+    "Z": {
+      "word": "zebra"
+    }
+  }
 }
