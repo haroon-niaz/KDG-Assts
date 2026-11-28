@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M116,169 L96,176 L68,306 L96,314 L111,216 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M68,300 L96,306 L95,314 L67,308 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M116,169 L96,176 L68,306 L96,314 L111,216 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M68,300 L96,306 L95,314 L67,308 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path d="M113,168 L136,165 L150,196 L164,165 L187,168 L196,222 L204,400 L96,400 L104,222 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M136,166 L150,196 L138,206 L126,172 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M136,166 L150,196 L138,206 L126,172 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path d="M150.0,196.0 L150.0,400.0" fill="none" stroke="#C9C2D0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112,300 L134,300 L134,326 L112,326 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M166,220 L186,220 L186,240 L166,240 Z" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M170.0,214.0 L170.0,230.0" fill="none" stroke="{{color}}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176.0,212.0 L176.0,230.0" fill="none" stroke="#5DB4F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M162,250 L188,250 L188,262 L162,262 Z" fill="{{color}}"/>
+  <circle cx="150" cy="236" r="2.5" fill="#C9C2D0"/>
+  <circle cx="150" cy="276" r="2.5" fill="#C9C2D0"/>
+  <circle cx="150" cy="316" r="2.5" fill="#C9C2D0"/>
+</svg>

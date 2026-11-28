@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -2158,6 +2158,299 @@
         "mint",
         "sky",
         "gold"
+      ]
+    },
+    {
+      "id": "doctor-coat",
+      "name": "doctor coat",
+      "slot": "top",
+      "file": "tops/doctor-coat.svg",
+      "bounds": [
+        66,
+        162,
+        206,
+        402
+      ],
+      "colors": [
+        "blue",
+        "pink",
+        "teal",
+        "purple",
+        "red"
+      ]
+    },
+    {
+      "id": "scrubs",
+      "name": "doctor scrubs",
+      "slot": "dress",
+      "file": "dresses/scrubs.svg",
+      "bounds": [
+        86,
+        162,
+        214,
+        542
+      ],
+      "colors": [
+        "teal",
+        "sky",
+        "pink",
+        "purple",
+        "blue"
+      ]
+    },
+    {
+      "id": "stethoscope",
+      "name": "stethoscope",
+      "slot": "necklace",
+      "file": "jewels/stethoscope.svg",
+      "bounds": [
+        122,
+        158,
+        194,
+        268
+      ],
+      "colors": [
+        "pink",
+        "blue",
+        "red",
+        "purple",
+        "green"
+      ]
+    },
+    {
+      "id": "doctor-bag",
+      "name": "doctor bag",
+      "slot": "bag",
+      "file": "bags/doctor-bag.svg",
+      "bounds": [
+        192,
+        302,
+        254,
+        374
+      ],
+      "colors": [
+        "red",
+        "brown",
+        "black",
+        "blue"
+      ]
+    },
+    {
+      "id": "face-mask",
+      "name": "doctor mask",
+      "slot": "glasses",
+      "file": "glasses/face-mask.svg",
+      "bounds": [
+        96,
+        108,
+        204,
+        152
+      ],
+      "colors": [
+        "sky",
+        "pink",
+        "white",
+        "mint"
+      ]
+    },
+    {
+      "id": "thermometer",
+      "name": "thermometer",
+      "slot": "bag",
+      "file": "bags/thermometer.svg",
+      "bounds": [
+        70,
+        244,
+        100,
+        338
+      ],
+      "colors": [
+        "red",
+        "blue",
+        "pink"
+      ]
+    },
+    {
+      "id": "scrub-cap",
+      "name": "doctor cap",
+      "slot": "hat",
+      "file": "hats/scrub-cap.svg",
+      "bounds": [
+        90,
+        30,
+        210,
+        88
+      ],
+      "colors": [
+        "teal",
+        "pink",
+        "sky",
+        "purple"
+      ]
+    },
+    {
+      "id": "hard-hat",
+      "name": "hard hat",
+      "slot": "hat",
+      "file": "hats/hard-hat.svg",
+      "bounds": [
+        84,
+        18,
+        216,
+        82
+      ],
+      "colors": [
+        "yellow",
+        "orange",
+        "white",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "hard-hat-and-hijab",
+      "name": "hard hat with hijab",
+      "slot": "hat",
+      "file": "hats/hard-hat-and-hijab.svg",
+      "bounds": [
+        70,
+        14,
+        230,
+        234
+      ],
+      "colors": [
+        "yellow",
+        "orange",
+        "white",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "safety-vest",
+      "name": "safety vest",
+      "slot": "top",
+      "file": "tops/safety-vest.svg",
+      "bounds": [
+        68,
+        162,
+        232,
+        312
+      ],
+      "colors": [
+        "blue",
+        "denim",
+        "pink",
+        "purple",
+        "green"
+      ]
+    },
+    {
+      "id": "overalls",
+      "name": "work overalls",
+      "slot": "dress",
+      "file": "dresses/overalls.svg",
+      "bounds": [
+        68,
+        162,
+        232,
+        542
+      ],
+      "colors": [
+        "denim",
+        "blue",
+        "orange",
+        "pink",
+        "green"
+      ]
+    },
+    {
+      "id": "toolbox",
+      "name": "toolbox",
+      "slot": "bag",
+      "file": "bags/toolbox.svg",
+      "bounds": [
+        192,
+        294,
+        254,
+        372
+      ],
+      "colors": [
+        "red",
+        "blue",
+        "yellow",
+        "pink"
+      ]
+    },
+    {
+      "id": "wrench",
+      "name": "wrench",
+      "slot": "bag",
+      "file": "bags/wrench.svg",
+      "bounds": [
+        50,
+        224,
+        92,
+        344
+      ],
+      "colors": [
+        "red",
+        "blue",
+        "yellow",
+        "pink"
+      ]
+    },
+    {
+      "id": "blueprints",
+      "name": "building plans",
+      "slot": "bag",
+      "file": "bags/blueprints.svg",
+      "bounds": [
+        44,
+        284,
+        116,
+        332
+      ],
+      "colors": [
+        "red",
+        "yellow",
+        "pink"
+      ]
+    },
+    {
+      "id": "safety-goggles",
+      "name": "safety goggles",
+      "slot": "glasses",
+      "file": "glasses/safety-goggles.svg",
+      "bounds": [
+        88,
+        82,
+        212,
+        124
+      ],
+      "colors": [
+        "orange",
+        "yellow",
+        "blue",
+        "pink"
+      ]
+    },
+    {
+      "id": "work-boots",
+      "name": "work boots",
+      "slot": "shoes",
+      "file": "shoes/work-boots.svg",
+      "bounds": [
+        100,
+        480,
+        200,
+        562
+      ],
+      "colors": [
+        "brown",
+        "yellow",
+        "black",
+        "pink"
       ]
     }
   ],
