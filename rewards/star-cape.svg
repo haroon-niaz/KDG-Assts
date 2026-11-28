@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M118,166 Q150,158 182,166 L238,458 Q220,476 202,462 Q184,478 166,464 Q150,478 134,464 Q116,478 98,462 Q80,476 62,458 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M120,176 L74,440 M180,176 L226,440" fill="none" stroke="{{dark}}" stroke-width="2" stroke-linecap="round" stroke-opacity="0.5"/>
+  <path d="M82.0,409.0 L84.9,416.0 L92.5,416.6 L86.7,421.5 L88.5,428.9 L82.0,424.9 L75.5,428.9 L77.3,421.5 L71.5,416.6 L79.1,416.0 Z" fill="#FFD84D" stroke="#C9A21E" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M218.0,409.0 L220.9,416.0 L228.5,416.6 L222.7,421.5 L224.5,428.9 L218.0,424.9 L211.5,428.9 L213.3,421.5 L207.5,416.6 L215.1,416.0 Z" fill="#FFD84D" stroke="#C9A21E" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M98.0,338.0 L100.1,343.1 L105.6,343.5 L101.4,347.1 L102.7,352.5 L98.0,349.6 L93.3,352.5 L94.6,347.1 L90.4,343.5 L95.9,343.1 Z" fill="#FFD84D" stroke="#C9A21E" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M202.0,338.0 L204.1,343.1 L209.6,343.5 L205.4,347.1 L206.7,352.5 L202.0,349.6 L197.3,352.5 L198.6,347.1 L194.4,343.5 L199.9,343.1 Z" fill="#FFD84D" stroke="#C9A21E" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M72.0,446.0 L73.6,449.8 L77.7,450.1 L74.6,452.8 L75.5,456.9 L72.0,454.7 L68.5,456.9 L69.4,452.8 L66.3,450.1 L70.4,449.8 Z" fill="#FFD84D" stroke="#C9A21E" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M228.0,446.0 L229.6,449.8 L233.7,450.1 L230.6,452.8 L231.5,456.9 L228.0,454.7 L224.5,456.9 L225.4,452.8 L222.3,450.1 L226.4,449.8 Z" fill="#FFD84D" stroke="#C9A21E" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M110.0,445.0 L111.9,449.5 L116.7,449.8 L113.0,453.0 L114.1,457.7 L110.0,455.1 L105.9,457.7 L107.0,453.0 L103.3,449.8 L108.1,449.5 Z" fill="#FFD84D" stroke="#C9A21E" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M190.0,445.0 L191.9,449.5 L196.7,449.8 L193.0,453.0 L194.1,457.7 L190.0,455.1 L185.9,457.7 L187.0,453.0 L183.3,449.8 L188.1,449.5 Z" fill="#FFD84D" stroke="#C9A21E" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>

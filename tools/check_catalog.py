@@ -11,6 +11,18 @@ import xml.etree.ElementTree as ET
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 SLOTS = {'dress', 'top', 'bottom', 'shoes', 'hat', 'bag', 'hand', 'necklace', 'neck',
          'earrings', 'ears', 'glasses', 'face', 'wings', 'back'}
+# Items drawn inside the game itself. Challenges can use these ids too.
+BUILT_IN_ITEMS = {
+    'party', 'sundress', 'gown', 'tshirt', 'blouse', 'hoodie', 'skirt', 'jeans', 'shorts',
+    'sneakers', 'boots', 'partyshoes', 'crown', 'sunhat', 'beanie', 'bow', 'handbag',
+    'umbrella', 'wand', 'necklace', 'scarf', 'sunglasses', 'heartglasses', 'tutu', 'kameez',
+    'mermaid', 'rainbow', 'raincoat', 'frock', 'tiara', 'flowercrown', 'catears', 'balloon',
+    'teddy', 'icecream', 'bouquet', 'dupatta', 'starpendant', 'starglasses', 'roundglasses',
+    'fairywings', 'butterflywings', 'cape',
+}
+ICONS = {'rain', 'sun', 'snow', 'beach', 'school', 'birthday', 'party', 'wedding', 'moon',
+         'ballet', 'magic', 'hero', 'garden', 'color', 'star', 'heart', 'night'}
+WEATHER = {'none', 'rain', 'snow', 'sun', 'confetti', 'hearts', 'sparkle', 'night'}
 errors = []
 
 
@@ -39,7 +51,7 @@ if not isinstance(cat.get('version'), int):
     errors.append('catalog.json: "version" must be a whole number')
 palette = cat.get('palette', {})
 ids = set()
-for item in cat.get('items', []):
+for item in cat.get('items', []) + cat.get('rewards', []):
     iid = item.get('id', '?')
     if iid in ids:
         errors.append(f'item {iid}: id used twice')
@@ -55,6 +67,42 @@ for item in cat.get('items', []):
         if c not in palette:
             errors.append(f'item {iid}: color "{c}" is not in "palette"')
     check_svg(item.get('file', ''))
+for r in cat.get('rewards', []):
+    if not isinstance(r.get('stars'), int) or r['stars'] < 1:
+        errors.append(f'reward {r.get("id", "?")}: "stars" must be a whole number, 1 or more')
+
+known_items = BUILT_IN_ITEMS | ids
+challenge_ids = set()
+for ch in cat.get('challenges', []):
+    cid = ch.get('id', '?')
+    if cid in challenge_ids:
+        errors.append(f'challenge {cid}: id used twice')
+    challenge_ids.add(cid)
+    for key in ('id', 'icon', 'say', 'goals', 'cheer'):
+        if key not in ch:
+            errors.append(f'challenge {cid}: missing "{key}"')
+    if ch.get('icon') not in ICONS:
+        errors.append(f'challenge {cid}: unknown icon "{ch.get("icon")}" (use one of {", ".join(sorted(ICONS))})')
+    if ch.get('weather', 'none') not in WEATHER:
+        errors.append(f'challenge {cid}: unknown weather "{ch.get("weather")}" (use one of {", ".join(sorted(WEATHER))})')
+    if not ch.get('goals'):
+        errors.append(f'challenge {cid}: needs at least one goal')
+    for n, g in enumerate(ch.get('goals', []), 1):
+        where = f'challenge {cid}, goal {n}'
+        if not any(g.get(k) for k in ('items', 'slots', 'colors')):
+            errors.append(f'{where}: needs "items", "slots" or "colors"')
+        if not g.get('hint'):
+            errors.append(f'{where}: missing "hint"')
+        for i in g.get('items', []):
+            if i not in known_items:
+                errors.append(f'{where}: unknown item "{i}"')
+        for sl in g.get('slots', []):
+            if sl not in SLOTS:
+                errors.append(f'{where}: unknown slot "{sl}"')
+        for c in g.get('colors', []):
+            if c not in palette:
+                errors.append(f'{where}: color "{c}" is not in "palette"')
+
 for h in cat.get('hairStyles', []):
     check_svg(h.get('back', ''))
     check_svg(h.get('front', ''))
@@ -67,4 +115,5 @@ if errors:
     for e in errors:
         print(' -', e)
     sys.exit(1)
-print(f'All good: version {cat["version"]}, {len(cat.get("items", []))} items.')
+print(f'All good: version {cat["version"]}, {len(cat.get("items", []))} items, '
+      f'{len(cat.get("rewards", []))} rewards, {len(cat.get("challenges", []))} challenges.')

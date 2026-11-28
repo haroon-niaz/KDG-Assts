@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -653,5 +653,555 @@
         "hex": "#E5609E"
       }
     ]
-  }
+  },
+  "rewards": [
+    {
+      "stars": 3,
+      "id": "unicorn-headband",
+      "name": "unicorn headband",
+      "slot": "hat",
+      "file": "rewards/unicorn-headband.svg",
+      "bounds": [
+        94,
+        0,
+        206,
+        86
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "mint",
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "stars": 6,
+      "id": "lollipop",
+      "name": "lollipop",
+      "slot": "bag",
+      "file": "rewards/lollipop.svg",
+      "bounds": [
+        202,
+        206,
+        258,
+        334
+      ],
+      "colors": [
+        "pink",
+        "red",
+        "turquoise",
+        "purple",
+        "orange",
+        "yellow"
+      ]
+    },
+    {
+      "stars": 10,
+      "id": "star-medal",
+      "name": "star medal",
+      "slot": "necklace",
+      "file": "rewards/star-medal.svg",
+      "bounds": [
+        130,
+        146,
+        170,
+        246
+      ],
+      "colors": [
+        "red",
+        "blue",
+        "pink",
+        "purple",
+        "green"
+      ]
+    },
+    {
+      "stars": 15,
+      "id": "star-cape",
+      "name": "star cape",
+      "slot": "wings",
+      "file": "rewards/star-cape.svg",
+      "bounds": [
+        60,
+        156,
+        240,
+        480
+      ],
+      "colors": [
+        "purple",
+        "blue",
+        "red",
+        "pink",
+        "black"
+      ]
+    },
+    {
+      "stars": 20,
+      "id": "star-gown",
+      "name": "starry gown",
+      "slot": "dress",
+      "file": "rewards/star-gown.svg",
+      "bounds": [
+        60,
+        158,
+        240,
+        512
+      ],
+      "colors": [
+        "blue",
+        "lilac",
+        "pink",
+        "mint",
+        "purple",
+        "white"
+      ]
+    },
+    {
+      "stars": 30,
+      "id": "jewel-crown",
+      "name": "jewel crown",
+      "slot": "hat",
+      "file": "rewards/jewel-crown.svg",
+      "bounds": [
+        88,
+        2,
+        212,
+        74
+      ],
+      "colors": [
+        "gold",
+        "silver",
+        "pink",
+        "purple"
+      ]
+    }
+  ],
+  "challenges": [
+    {
+      "id": "rainy-day",
+      "icon": "rain",
+      "weather": "rain",
+      "say": "Oh no, it's raining! Help her stay dry.",
+      "goals": [
+        {
+          "items": [
+            "raincoat",
+            "umbrella"
+          ],
+          "hint": "Something to keep the rain off, like a raincoat or an umbrella!"
+        },
+        {
+          "items": [
+            "rain-boots",
+            "boots"
+          ],
+          "hint": "Boots for splashing in puddles!"
+        }
+      ],
+      "cheer": "Hooray! Nice and dry!"
+    },
+    {
+      "id": "sunny-beach",
+      "icon": "beach",
+      "weather": "sun",
+      "say": "It's a hot, sunny day at the beach!",
+      "goals": [
+        {
+          "items": [
+            "sunhat"
+          ],
+          "hint": "A sun hat keeps the sun off her face."
+        },
+        {
+          "slots": [
+            "glasses"
+          ],
+          "hint": "Glasses to keep the sun out of her eyes!"
+        },
+        {
+          "items": [
+            "shorts",
+            "sundress",
+            "tank-top",
+            "mermaid"
+          ],
+          "hint": "Something cool to wear, like shorts or a sundress."
+        }
+      ],
+      "cheer": "Perfect for the beach!"
+    },
+    {
+      "id": "snowy-day",
+      "icon": "snow",
+      "weather": "snow",
+      "say": "Brrr! It's snowing! Help her keep warm.",
+      "goals": [
+        {
+          "items": [
+            "beanie"
+          ],
+          "hint": "A woolly hat for a warm head."
+        },
+        {
+          "items": [
+            "scarf"
+          ],
+          "hint": "A cosy scarf around her neck."
+        },
+        {
+          "items": [
+            "hoodie",
+            "striped-sweater",
+            "denim-jacket"
+          ],
+          "hint": "A warm top, like a hoodie or a sweater."
+        },
+        {
+          "items": [
+            "boots",
+            "rain-boots"
+          ],
+          "hint": "Boots for the snow!"
+        }
+      ],
+      "cheer": "Warm and cosy! Let's build a snowman!"
+    },
+    {
+      "id": "school-day",
+      "icon": "school",
+      "weather": "sun",
+      "say": "Good morning! Time to get ready for school.",
+      "goals": [
+        {
+          "slots": [
+            "top"
+          ],
+          "hint": "A top, like a t-shirt."
+        },
+        {
+          "slots": [
+            "bottom"
+          ],
+          "hint": "A skirt, or some jeans."
+        },
+        {
+          "items": [
+            "sneakers"
+          ],
+          "hint": "Sneakers for running in the playground."
+        },
+        {
+          "items": [
+            "tote-bag",
+            "shoulder-bag",
+            "handbag"
+          ],
+          "hint": "A bag for her books!"
+        }
+      ],
+      "cheer": "Ready for school! Have a great day!"
+    },
+    {
+      "id": "birthday-party",
+      "icon": "birthday",
+      "weather": "confetti",
+      "say": "It's a birthday party! Let's dress up!",
+      "goals": [
+        {
+          "items": [
+            "party",
+            "rainbow",
+            "frock",
+            "tutu",
+            "star-gown"
+          ],
+          "hint": "A party dress!"
+        },
+        {
+          "items": [
+            "balloon"
+          ],
+          "hint": "Don't forget a balloon!"
+        },
+        {
+          "items": [
+            "partyshoes",
+            "sparkly-sandals"
+          ],
+          "hint": "Party shoes for dancing!"
+        }
+      ],
+      "cheer": "Happy birthday! Let's dance!"
+    },
+    {
+      "id": "wedding",
+      "icon": "wedding",
+      "weather": "hearts",
+      "say": "We're going to a wedding! Let's look our best.",
+      "goals": [
+        {
+          "items": [
+            "gown",
+            "kameez",
+            "party",
+            "frock",
+            "star-gown",
+            "rose-gown",
+            "glass-slipper-ball-gown"
+          ],
+          "hint": "A fancy dress, or a shalwar kameez."
+        },
+        {
+          "slots": [
+            "necklace",
+            "earrings"
+          ],
+          "hint": "Some jewels, like a necklace or earrings."
+        },
+        {
+          "items": [
+            "partyshoes",
+            "sparkly-sandals",
+            "ballet-slippers"
+          ],
+          "hint": "Pretty shoes!"
+        }
+      ],
+      "cheer": "So beautiful! Ready for the wedding!"
+    },
+    {
+      "id": "eid",
+      "icon": "moon",
+      "weather": "sparkle",
+      "say": "Eid Mubarak! Let's get ready for Eid.",
+      "goals": [
+        {
+          "items": [
+            "kameez"
+          ],
+          "hint": "A shalwar kameez for Eid!"
+        },
+        {
+          "items": [
+            "dupatta"
+          ],
+          "hint": "A dupatta to go with it."
+        },
+        {
+          "slots": [
+            "earrings"
+          ],
+          "hint": "Pretty earrings!"
+        }
+      ],
+      "cheer": "Eid Mubarak! You look lovely!"
+    },
+    {
+      "id": "ballet-class",
+      "icon": "ballet",
+      "weather": "sparkle",
+      "say": "It's time for ballet class!",
+      "goals": [
+        {
+          "items": [
+            "tutu"
+          ],
+          "hint": "A ballet tutu!"
+        },
+        {
+          "items": [
+            "ballet-slippers"
+          ],
+          "hint": "Ballet slippers for twirling."
+        },
+        {
+          "items": [
+            "bow",
+            "tiara"
+          ],
+          "hint": "A bow or a tiara in her hair."
+        }
+      ],
+      "cheer": "Point your toes and twirl!"
+    },
+    {
+      "id": "fairy",
+      "icon": "magic",
+      "weather": "sparkle",
+      "say": "Let's be a fairy princess!",
+      "goals": [
+        {
+          "slots": [
+            "wings"
+          ],
+          "hint": "Wings to fly!"
+        },
+        {
+          "items": [
+            "wand"
+          ],
+          "hint": "A magic wand!"
+        },
+        {
+          "items": [
+            "tiara",
+            "crown",
+            "flowercrown",
+            "jewel-crown",
+            "frog-prince-crown"
+          ],
+          "hint": "A crown or a tiara!"
+        }
+      ],
+      "cheer": "Abracadabra! What a magical fairy!"
+    },
+    {
+      "id": "royal-ball",
+      "icon": "magic",
+      "weather": "sparkle",
+      "say": "You're invited to the royal ball! Let's get ready.",
+      "goals": [
+        {
+          "items": [
+            "glass-slipper-ball-gown",
+            "rose-gown",
+            "apple-princess-dress",
+            "gown",
+            "star-gown"
+          ],
+          "hint": "A beautiful ball gown!"
+        },
+        {
+          "items": [
+            "glass-slippers",
+            "partyshoes",
+            "sparkly-sandals"
+          ],
+          "hint": "Sparkly shoes, like glass slippers!"
+        },
+        {
+          "items": [
+            "tiara",
+            "crown",
+            "jewel-crown",
+            "frog-prince-crown"
+          ],
+          "hint": "A crown or a tiara!"
+        }
+      ],
+      "cheer": "What a princess! Time to dance at the ball!"
+    },
+    {
+      "id": "superhero",
+      "icon": "hero",
+      "weather": "none",
+      "say": "Superhero time! Let's save the day!",
+      "goals": [
+        {
+          "items": [
+            "cape",
+            "star-cape"
+          ],
+          "hint": "A superhero cape!"
+        },
+        {
+          "items": [
+            "boots",
+            "sneakers"
+          ],
+          "hint": "Strong boots or fast sneakers."
+        }
+      ],
+      "cheer": "Super! Up, up and away!"
+    },
+    {
+      "id": "garden-picnic",
+      "icon": "garden",
+      "weather": "sun",
+      "say": "Let's have a picnic in the garden!",
+      "goals": [
+        {
+          "items": [
+            "flowercrown"
+          ],
+          "hint": "A flower crown!"
+        },
+        {
+          "items": [
+            "sundress",
+            "frock",
+            "butterfly-tee"
+          ],
+          "hint": "A sundress or a butterfly t-shirt."
+        },
+        {
+          "items": [
+            "bouquet",
+            "icecream",
+            "teddy"
+          ],
+          "hint": "Something to take along, like flowers or a teddy."
+        }
+      ],
+      "cheer": "What a lovely picnic!"
+    },
+    {
+      "id": "red-day",
+      "icon": "color",
+      "weather": "none",
+      "say": "It's red day! Can you dress her in red?",
+      "goals": [
+        {
+          "slots": [
+            "dress",
+            "top"
+          ],
+          "colors": [
+            "red"
+          ],
+          "hint": "A red dress or a red top! Tap it on the doll to change its color."
+        },
+        {
+          "slots": [
+            "shoes"
+          ],
+          "colors": [
+            "red"
+          ],
+          "hint": "Red shoes! Tap the shoes on the doll to change their color."
+        }
+      ],
+      "cheer": "Red, red, red! Great job!"
+    },
+    {
+      "id": "yellow-day",
+      "icon": "color",
+      "weather": "sun",
+      "say": "It's yellow day! Can you dress her in yellow?",
+      "goals": [
+        {
+          "slots": [
+            "dress",
+            "top",
+            "bottom"
+          ],
+          "colors": [
+            "yellow"
+          ],
+          "hint": "Something yellow to wear! Tap it on the doll to change its color."
+        },
+        {
+          "slots": [
+            "shoes"
+          ],
+          "colors": [
+            "yellow"
+          ],
+          "hint": "Yellow shoes! Tap the shoes on the doll to change their color."
+        }
+      ],
+      "cheer": "Yellow like the sunshine! Great job!"
+    }
+  ]
 }

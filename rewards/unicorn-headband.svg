@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M104,62 L100,30 L124,46 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M108,56 L106,40 L118,48 Z" fill="{{light}}"/>
+  <path d="M196,62 L200,30 L176,46 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M192,56 L194,40 L182,48 Z" fill="{{light}}"/>
+  <path d="M96,80 Q150,14 204,80 L194,84 Q150,30 106,84 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M138,42 L150,2 L162,42 Q150,48 138,42 Z" fill="#F2C230" stroke="#B8901A" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M141,32 L157,26 M144,20 L155,16" fill="none" stroke="#B8901A" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="122" cy="50" r="7" fill="{{light}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="178" cy="50" r="7" fill="{{light}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="122" cy="50" r="2.5" fill="#FFD84D"/>
+  <circle cx="178" cy="50" r="2.5" fill="#FFD84D"/>
+</svg>
