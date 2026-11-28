@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M135,134 Q141,125 147,128 Q150,130 153,128 Q159,125 165,134 Z" fill="{{dark}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M135,134 Q150,148 165,134 Z" fill="{{dark}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="150" cy="134" rx="10" ry="4.5" fill="{{color}}"/>
+  <ellipse cx="150" cy="134" rx="5" ry="2.4" fill="{{light}}"/>
+</svg>

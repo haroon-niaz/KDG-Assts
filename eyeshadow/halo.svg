@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <ellipse cx="128" cy="97" rx="18" ry="13" fill="{{color}}" fill-opacity="0.9"/>
+  <ellipse cx="128" cy="93" rx="6" ry="5" fill="{{light}}" fill-opacity="0.95"/>
+  <circle cx="127" cy="92" r="1.5" fill="#FFFFFF"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <ellipse cx="128" cy="97" rx="18" ry="13" fill="{{color}}" fill-opacity="0.9"/>
+  <ellipse cx="128" cy="93" rx="6" ry="5" fill="{{light}}" fill-opacity="0.95"/>
+  <circle cx="127" cy="92" r="1.5" fill="#FFFFFF"/>
+  </g>
+</svg>

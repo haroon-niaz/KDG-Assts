@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -2452,6 +2452,79 @@
         "black",
         "pink"
       ]
+    },
+    {
+      "id": "bridal-khussa",
+      "name": "bridal khussa",
+      "slot": "shoes",
+      "file": "shoes/bridal-khussa.svg",
+      "bounds": [
+        88,
+        528,
+        212,
+        560
+      ],
+      "colors": [
+        "red",
+        "maroon",
+        "emerald",
+        "pink"
+      ]
+    },
+    {
+      "id": "bridal-heels",
+      "name": "bridal heels",
+      "slot": "shoes",
+      "file": "shoes/bridal-heels.svg",
+      "bounds": [
+        100,
+        526,
+        200,
+        564
+      ],
+      "colors": [
+        "gold",
+        "red",
+        "maroon",
+        "pink",
+        "white"
+      ]
+    },
+    {
+      "id": "kolhapuri-sandals",
+      "name": "kolhapuri sandals",
+      "slot": "shoes",
+      "file": "shoes/kolhapuri-sandals.svg",
+      "bounds": [
+        100,
+        526,
+        200,
+        560
+      ],
+      "colors": [
+        "red",
+        "maroon",
+        "gold",
+        "emerald"
+      ]
+    },
+    {
+      "id": "pearl-sandals",
+      "name": "pearl sandals",
+      "slot": "shoes",
+      "file": "shoes/pearl-sandals.svg",
+      "bounds": [
+        100,
+        524,
+        200,
+        562
+      ],
+      "colors": [
+        "pink",
+        "gold",
+        "lilac",
+        "red"
+      ]
     }
   ],
   "hairStyles": [
@@ -2524,6 +2597,31 @@
       "id": "toothy-grin",
       "name": "Toothy grin",
       "file": "lips/toothy-grin.svg"
+    },
+    {
+      "id": "glossy-pout",
+      "name": "Glossy pout",
+      "file": "lips/glossy-pout.svg"
+    },
+    {
+      "id": "ombre-lips",
+      "name": "Ombre lips",
+      "file": "lips/ombre-lips.svg"
+    },
+    {
+      "id": "glitter-lips",
+      "name": "Glitter lips",
+      "file": "lips/glitter-lips.svg"
+    },
+    {
+      "id": "rosebud-lips",
+      "name": "Rosebud",
+      "file": "lips/rosebud-lips.svg"
+    },
+    {
+      "id": "bridal-lips",
+      "name": "Bridal lips",
+      "file": "lips/bridal-lips.svg"
     }
   ],
   "eyeShadowStyles": [
@@ -2546,6 +2644,31 @@
       "id": "smoky",
       "name": "Smoky",
       "file": "eyeshadow/smoky.svg"
+    },
+    {
+      "id": "rainbow",
+      "name": "Rainbow",
+      "file": "eyeshadow/rainbow.svg"
+    },
+    {
+      "id": "bridal-gold",
+      "name": "Bridal gold",
+      "file": "eyeshadow/bridal-gold.svg"
+    },
+    {
+      "id": "halo",
+      "name": "Halo",
+      "file": "eyeshadow/halo.svg"
+    },
+    {
+      "id": "starry-night",
+      "name": "Starry night",
+      "file": "eyeshadow/starry-night.svg"
+    },
+    {
+      "id": "glitter-crease",
+      "name": "Glitter line",
+      "file": "eyeshadow/glitter-crease.svg"
     }
   ],
   "lashStyles": [
@@ -2568,6 +2691,16 @@
       "id": "wing-liner",
       "name": "Wing liner",
       "file": "lashes/wing-liner.svg"
+    },
+    {
+      "id": "bridal-lashes",
+      "name": "Bridal lashes",
+      "file": "lashes/bridal-lashes.svg"
+    },
+    {
+      "id": "sparkle-tip-lashes",
+      "name": "Sparkle tips",
+      "file": "lashes/sparkle-tip-lashes.svg"
     }
   ],
   "colors": {
@@ -2575,6 +2708,14 @@
       {
         "name": "glitter gold",
         "hex": "#E3B21E"
+      },
+      {
+        "name": "purple",
+        "hex": "#7A3FC0"
+      },
+      {
+        "name": "blue",
+        "hex": "#2E6FD0"
       }
     ],
     "brow": [
@@ -2591,6 +2732,50 @@
       {
         "name": "golden",
         "hex": "#F2B632"
+      }
+    ],
+    "lip": [
+      {
+        "name": "bridal red",
+        "hex": "#B5172F"
+      },
+      {
+        "name": "maroon",
+        "hex": "#8A1F3A"
+      },
+      {
+        "name": "coral",
+        "hex": "#FF7A5C"
+      },
+      {
+        "name": "plum",
+        "hex": "#8E3A7A"
+      },
+      {
+        "name": "nude pink",
+        "hex": "#E5A3A0"
+      }
+    ],
+    "shadow": [
+      {
+        "name": "gold",
+        "hex": "#E3B21E"
+      },
+      {
+        "name": "rose gold",
+        "hex": "#D98C7A"
+      },
+      {
+        "name": "emerald",
+        "hex": "#2FAE7A"
+      },
+      {
+        "name": "teal",
+        "hex": "#2A9D9C"
+      },
+      {
+        "name": "bronze",
+        "hex": "#A86A3A"
       }
     ]
   },
