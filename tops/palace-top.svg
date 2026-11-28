@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <ellipse cx="104" cy="186" rx="14" ry="14" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <ellipse cx="104" cy="186" rx="14" ry="14" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
+  </g>
+  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L194,200 L188,286 L112,286 L106,200 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M114,278 Q150,290 186,278" fill="none" stroke="#E8B828" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M136,170 Q150,192 164,170" fill="none" stroke="#E8B828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150,198 L158,210 L150,222 L142,210 Z" fill="{{light}}" stroke="#A87A10" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="126" cy="252" r="2.5" fill="#E8B828"/>
+  <circle cx="138" cy="252" r="2.5" fill="#E8B828"/>
+  <circle cx="150" cy="252" r="2.5" fill="#E8B828"/>
+  <circle cx="162" cy="252" r="2.5" fill="#E8B828"/>
+  <circle cx="174" cy="252" r="2.5" fill="#E8B828"/>
+</svg>

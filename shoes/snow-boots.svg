@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M114,484 L147,484 L147,548 L114,548 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="122" cy="547" rx="22" ry="11" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
+  <rect x="116" y="520" width="30" height="26" fill="{{color}}"/>
+  <path d="M124.0,512.0 L138.0,512.0" fill="none" stroke="{{light}}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M127.5,505.9 L134.5,518.1" fill="none" stroke="{{light}}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M134.5,505.9 L127.5,518.1" fill="none" stroke="{{light}}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135.2,512.0 L137.1,510.4" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135.2,512.0 L137.1,513.6" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M133.1,515.6 L135.4,516.5" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M133.1,515.6 L132.7,518.0" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128.9,515.6 L129.3,518.0" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128.9,515.6 L126.6,516.5" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.8,512.0 L124.9,513.6" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.8,512.0 L124.9,510.4" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128.9,508.4 L126.6,507.5" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128.9,508.4 L129.3,506.0" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M133.1,508.4 L132.7,506.0" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M133.1,508.4 L135.4,507.5" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112" cy="482" r="7" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="122" cy="482" r="7" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="132" cy="482" r="7" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="142" cy="482" r="7" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="150" cy="482" r="7" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <path d="M104,553 L146,553 L146,558 L104,558 Z" fill="{{dark}}"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+  <path d="M114,484 L147,484 L147,548 L114,548 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="122" cy="547" rx="22" ry="11" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
+  <rect x="116" y="520" width="30" height="26" fill="{{color}}"/>
+  <path d="M124.0,512.0 L138.0,512.0" fill="none" stroke="{{light}}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M127.5,505.9 L134.5,518.1" fill="none" stroke="{{light}}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M134.5,505.9 L127.5,518.1" fill="none" stroke="{{light}}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135.2,512.0 L137.1,510.4" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135.2,512.0 L137.1,513.6" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M133.1,515.6 L135.4,516.5" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M133.1,515.6 L132.7,518.0" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128.9,515.6 L129.3,518.0" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128.9,515.6 L126.6,516.5" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.8,512.0 L124.9,513.6" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.8,512.0 L124.9,510.4" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128.9,508.4 L126.6,507.5" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128.9,508.4 L129.3,506.0" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M133.1,508.4 L132.7,506.0" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M133.1,508.4 L135.4,507.5" fill="none" stroke="{{light}}" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112" cy="482" r="7" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="122" cy="482" r="7" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="132" cy="482" r="7" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="142" cy="482" r="7" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <circle cx="150" cy="482" r="7" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5"/>
+  <path d="M104,553 L146,553 L146,558 L104,558 Z" fill="{{dark}}"/>
+  </g>
+</svg>

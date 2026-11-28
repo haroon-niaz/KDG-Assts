@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <ellipse cx="150" cy="120" rx="60" ry="40" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
+</svg>
