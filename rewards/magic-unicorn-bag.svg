@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Rainbow strap -->
+  <path d="M210,302 Q230,264 250,302" fill="none" stroke="{{color}}" stroke-width="4" stroke-linecap="round"/>
+  <!-- Unicorn ears & golden horn -->
+  <polygon points="208,302 214,284 222,298" fill="#FFFFFF" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="252,302 246,284 238,298" fill="#FFFFFF" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="224,298 230,272 236,298" fill="#F2C230" stroke="#A87A10" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Unicorn face purse -->
+  <circle cx="230" cy="322" r="26" fill="#FFFFFF" stroke="{{dark}}" stroke-width="2.2"/>
+  <!-- Pastel mane flowers -->
+  <circle cx="218" cy="300" r="6" fill="{{color}}"/>
+  <circle cx="230" cy="298" r="6.5" fill="{{light}}"/>
+  <circle cx="242" cy="300" r="6" fill="#FFD84D"/>
+  <!-- Cute sleepy lashes & blush -->
+  <path d="M216,322 Q221,327 226,322 M234,322 Q239,327 244,322" fill="none" stroke="#3A3340" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="214" cy="330" r="4" fill="#FF8FC7" opacity="0.6"/>
+  <circle cx="246" cy="330" r="4" fill="#FF8FC7" opacity="0.6"/>
+</svg>

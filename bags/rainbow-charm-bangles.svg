@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Left wrist rainbow stack -->
+  <rect x="75" y="294" width="22" height="5.5" rx="2.7" fill="#FF5FA2" stroke="{{dark}}" stroke-width="1" transform="rotate(14 86 297)"/>
+  <rect x="73" y="301" width="22" height="5.5" rx="2.7" fill="#FFD84D" stroke="{{dark}}" stroke-width="1" transform="rotate(14 84 304)"/>
+  <rect x="71" y="308" width="22" height="5.5" rx="2.7" fill="{{color}}" stroke="{{dark}}" stroke-width="1" transform="rotate(14 82 311)"/>
+  <circle cx="77" cy="319" r="3" fill="#FFD84D" stroke="#A87A10" stroke-width="0.9"/>
+  <!-- Right wrist rainbow stack -->
+  <rect x="203" y="294" width="22" height="5.5" rx="2.7" fill="#FF5FA2" stroke="{{dark}}" stroke-width="1" transform="rotate(-14 214 297)"/>
+  <rect x="205" y="301" width="22" height="5.5" rx="2.7" fill="#FFD84D" stroke="{{dark}}" stroke-width="1" transform="rotate(-14 216 304)"/>
+  <rect x="207" y="308" width="22" height="5.5" rx="2.7" fill="{{color}}" stroke="{{dark}}" stroke-width="1" transform="rotate(-14 218 311)"/>
+  <circle cx="223" cy="319" r="3" fill="#FFD84D" stroke="#A87A10" stroke-width="0.9"/>
+</svg>

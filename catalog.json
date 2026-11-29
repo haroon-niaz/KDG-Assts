@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 28,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -4418,6 +4418,198 @@
       "file": "bags/artist-paintbrush-palette.svg",
       "bounds": [198, 256, 268, 340],
       "colors": ["khaki", "pink", "sky", "mint", "white"]
+    },
+    {
+      "id": "rainbow-cloud-dress",
+      "name": "rainbow cloud dress",
+      "slot": "dress",
+      "file": "dresses/rainbow-cloud-dress.svg",
+      "bounds": [64, 166, 236, 462],
+      "colors": ["sky", "pink", "lilac", "mint", "yellow"]
+    },
+    {
+      "id": "heart-puff-blouse",
+      "name": "heart puff blouse",
+      "slot": "top",
+      "file": "tops/heart-puff-blouse.svg",
+      "bounds": [78, 164, 222, 296],
+      "colors": ["pink", "lilac", "sky", "mint", "coral", "yellow"]
+    },
+    {
+      "id": "star-denim-skirt",
+      "name": "star denim skirt",
+      "slot": "bottom",
+      "file": "bottoms/star-denim-skirt.svg",
+      "bounds": [96, 274, 204, 396],
+      "colors": ["denim", "pink", "purple", "black", "sky"]
+    },
+    {
+      "id": "bunny-ears-sneakers",
+      "name": "bunny sneakers",
+      "slot": "shoes",
+      "file": "shoes/bunny-ears-sneakers.svg",
+      "bounds": [96, 512, 204, 560],
+      "colors": ["pink", "white", "sky", "lilac", "mint", "yellow"]
+    },
+    {
+      "id": "pastel-sun-visor",
+      "name": "pastel sun visor",
+      "slot": "hat",
+      "file": "hats/pastel-sun-visor.svg",
+      "bounds": [86, 26, 214, 74],
+      "colors": ["pink", "sky", "yellow", "mint", "lilac"]
+    },
+    {
+      "id": "polka-dot-hijab",
+      "name": "polka dot hijab",
+      "slot": "hijab",
+      "file": "hats/polka-dot-hijab.svg",
+      "bounds": [82, 38, 218, 214],
+      "colors": ["lilac", "pink", "sky", "mint", "peach", "navy"]
+    },
+    {
+      "id": "strawberry-crossbody",
+      "name": "strawberry bag",
+      "slot": "bag",
+      "file": "bags/strawberry-crossbody.svg",
+      "bounds": [200, 274, 260, 354],
+      "colors": ["red", "pink", "coral", "purple"]
+    },
+    {
+      "id": "pearl-heart-locket",
+      "name": "pearl heart locket",
+      "slot": "necklace",
+      "file": "jewels/pearl-heart-locket.svg",
+      "bounds": [122, 154, 178, 204],
+      "colors": ["gold", "pink", "silver", "purple", "sky"]
+    },
+    {
+      "id": "daisy-stud-earrings",
+      "name": "daisy earrings",
+      "slot": "earrings",
+      "file": "earrings/daisy-stud-earrings.svg",
+      "bounds": [86, 108, 214, 134],
+      "colors": ["white", "pink", "yellow", "lilac", "sky"]
+    },
+    {
+      "id": "cat-eye-sunglasses",
+      "name": "cat eye sunglasses",
+      "slot": "glasses",
+      "file": "glasses/cat-eye-sunglasses.svg",
+      "bounds": [96, 86, 204, 122],
+      "colors": ["pink", "red", "black", "purple", "turquoise"]
+    },
+    {
+      "id": "pastel-angel-wings",
+      "name": "pastel angel wings",
+      "slot": "wings",
+      "file": "wings/pastel-angel-wings.svg",
+      "bounds": [18, 152, 282, 336],
+      "colors": ["white", "pink", "sky", "lilac", "yellow"]
+    },
+    {
+      "id": "rainbow-charm-bangles",
+      "name": "rainbow bangles",
+      "slot": "bangles",
+      "file": "bags/rainbow-charm-bangles.svg",
+      "bounds": [70, 290, 230, 326],
+      "colors": ["turquoise", "pink", "purple", "blue", "green"]
+    },
+    {
+      "id": "frost-palace-gown",
+      "name": "frost palace gown",
+      "slot": "dress",
+      "file": "dresses/frost-palace-gown.svg",
+      "bounds": [52, 166, 248, 544],
+      "colors": ["sky", "turquoise", "blue", "lilac", "white"]
+    },
+    {
+      "id": "crystal-snowflake-tiara",
+      "name": "snowflake tiara",
+      "slot": "hat",
+      "file": "hats/crystal-snowflake-tiara.svg",
+      "bounds": [96, 4, 204, 68],
+      "colors": ["sky", "silver", "turquoise", "white", "blue"]
+    },
+    {
+      "id": "ice-magic-wand",
+      "name": "ice magic wand",
+      "slot": "bag",
+      "file": "bags/ice-magic-wand.svg",
+      "bounds": [198, 184, 264, 348],
+      "colors": ["sky", "turquoise", "silver", "blue", "lilac"]
+    },
+    {
+      "id": "frost-crystal-heels",
+      "name": "frost crystal heels",
+      "slot": "shoes",
+      "file": "shoes/frost-crystal-heels.svg",
+      "bounds": [98, 524, 202, 562],
+      "colors": ["sky", "silver", "turquoise", "white", "blue"]
+    },
+    {
+      "id": "midnight-carriage-gown",
+      "name": "midnight ball gown",
+      "slot": "dress",
+      "file": "dresses/midnight-carriage-gown.svg",
+      "bounds": [40, 166, 260, 544],
+      "colors": ["sky", "blue", "pink", "lilac", "silver"]
+    },
+    {
+      "id": "princess-satin-headband",
+      "name": "satin headband",
+      "slot": "hat",
+      "file": "hats/princess-satin-headband.svg",
+      "bounds": [92, 16, 208, 68],
+      "colors": ["sky", "blue", "pink", "silver", "lilac"]
+    },
+    {
+      "id": "velvet-ribbon-choker",
+      "name": "velvet choker",
+      "slot": "necklace",
+      "file": "jewels/velvet-ribbon-choker.svg",
+      "bounds": [126, 152, 174, 176],
+      "colors": ["black", "navy", "blue", "pink", "purple"]
+    },
+    {
+      "id": "pumpkin-carriage-purse",
+      "name": "carriage purse",
+      "slot": "bag",
+      "file": "bags/pumpkin-carriage-purse.svg",
+      "bounds": [196, 272, 264, 354],
+      "colors": ["gold", "sky", "silver", "pink", "orange"]
+    },
+    {
+      "id": "apple-cottage-gown",
+      "name": "apple cottage gown",
+      "slot": "dress",
+      "file": "dresses/apple-cottage-gown.svg",
+      "bounds": [46, 144, 254, 544],
+      "colors": ["yellow", "gold", "pink", "sky", "mint"]
+    },
+    {
+      "id": "red-ribbon-bow-band",
+      "name": "ribbon bow band",
+      "slot": "hat",
+      "file": "hats/red-ribbon-bow-band.svg",
+      "bounds": [94, 12, 206, 68],
+      "colors": ["red", "pink", "blue", "yellow", "purple"]
+    },
+    {
+      "id": "forest-apple-basket",
+      "name": "apple basket",
+      "slot": "bag",
+      "file": "bags/forest-apple-basket.svg",
+      "bounds": [196, 272, 266, 354],
+      "colors": ["brown", "khaki", "red", "pink", "yellow"]
+    },
+    {
+      "id": "royal-velvet-short-cape",
+      "name": "royal velvet cape",
+      "slot": "wings",
+      "file": "wings/royal-velvet-short-cape.svg",
+      "bounds": [54, 162, 246, 386],
+      "colors": ["red", "maroon", "navy", "purple", "blue"]
     }
   ],
   "hairStyles": [
@@ -5000,6 +5192,33 @@
         "pink",
         "emerald"
       ]
+    },
+    {
+      "stars": 165,
+      "id": "crystal-butterfly-wings",
+      "name": "crystal butterfly wings",
+      "slot": "wings",
+      "file": "rewards/crystal-butterfly-wings.svg",
+      "bounds": [10, 140, 290, 340],
+      "colors": ["turquoise", "pink", "lilac", "sky", "gold"]
+    },
+    {
+      "stars": 180,
+      "id": "magic-unicorn-bag",
+      "name": "magic unicorn bag",
+      "slot": "bag",
+      "file": "rewards/magic-unicorn-bag.svg",
+      "bounds": [194, 266, 266, 356],
+      "colors": ["pink", "lilac", "sky", "mint", "gold"]
+    },
+    {
+      "stars": 200,
+      "id": "royal-aurora-gown",
+      "name": "royal aurora gown",
+      "slot": "dress",
+      "file": "rewards/royal-aurora-gown.svg",
+      "bounds": [40, 162, 260, 548],
+      "colors": ["pink", "purple", "sky", "emerald", "red"]
     }
   ],
   "challenges": [
@@ -6196,15 +6415,15 @@
     }
   ],
   "whatsNew": {
-    "title": "New Play & Learn Pack!",
-    "say": "Hooray! New places, cute accessories, color days, and good habits arrived!",
+    "title": "Fairytale Princess Pack!",
+    "say": "Sparkle time! New Ice Queen, Midnight Ball, and Apple Princess costumes and accessories arrived!",
     "items": [
-      "floral-pastel-hijab",
-      "star-sparkle-glasses",
-      "butterfly-drop-earrings",
-      "little-chef-hat",
-      "doctor-teddy-patient",
-      "artist-paintbrush-palette"
+      "frost-palace-gown",
+      "crystal-snowflake-tiara",
+      "midnight-carriage-gown",
+      "pumpkin-carriage-purse",
+      "apple-cottage-gown",
+      "red-ribbon-bow-band"
     ],
     "backgrounds": [
       "doctor-clinic",

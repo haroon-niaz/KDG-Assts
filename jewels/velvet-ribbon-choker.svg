@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Velvet ribbon choker -->
+  <path d="M132,158 Q150,166 168,158" fill="none" stroke="{{color}}" stroke-width="7" stroke-linecap="round"/>
+  <!-- Tiny diamond drop -->
+  <polygon points="150,159 154,165 150,171 146,165" fill="#FFFFFF" stroke="#9CCBF5" stroke-width="1.2"/>
+</svg>

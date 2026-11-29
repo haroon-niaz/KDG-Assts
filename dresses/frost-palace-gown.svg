@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Sheer icy sleeves -->
+  <path d="M114,174 L76,294 L92,300 L120,206 Z" fill="{{light}}" opacity="0.72" stroke="{{dark}}" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M186,174 L224,294 L208,300 L180,206 Z" fill="{{light}}" opacity="0.72" stroke="{{dark}}" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Flowing icy skirt -->
+  <path d="M114,272 L186,272 C214,344 238,446 244,532 Q200,544 150,534 Q100,544 56,532 C62,446 86,344 114,272 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Frosted crystal overlay & snowflakes -->
+  <path d="M116,274 L184,274 L206,420 Q150,446 94,420 Z" fill="{{light}}" opacity="0.45"/>
+  <g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round">
+    <line x1="150" y1="360" x2="150" y2="392"/>
+    <line x1="136" y1="368" x2="164" y2="384"/>
+    <line x1="164" y1="368" x2="136" y2="384"/>
+    <line x1="108" y1="464" x2="108" y2="486"/>
+    <line x1="98" y1="470" x2="118" y2="480"/>
+    <line x1="118" y1="470" x2="98" y2="480"/>
+    <line x1="192" y1="464" x2="192" y2="486"/>
+    <line x1="182" y1="470" x2="202" y2="480"/>
+    <line x1="202" y1="470" x2="182" y2="480"/>
+  </g>
+  <!-- Sweetheart crystal bodice -->
+  <path d="M114,178 Q132,168 150,188 Q168,168 186,178 L186,274 L114,274 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M114,264 L186,264 L186,274 L114,274 Z" fill="#FFFFFF" opacity="0.85"/>
+  <!-- White diamond sparkles -->
+  <path d="M150,206 L154,218 L150,230 L146,218 Z" fill="#FFFFFF"/>
+</svg>

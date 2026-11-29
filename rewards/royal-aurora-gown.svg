@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Off-shoulder ruffled sleeves -->
+  <ellipse cx="102" cy="192" rx="18" ry="12" fill="{{light}}" stroke="#F2C230" stroke-width="2" transform="rotate(-18 102 192)"/>
+  <ellipse cx="198" cy="192" rx="18" ry="12" fill="{{light}}" stroke="#F2C230" stroke-width="2" transform="rotate(18 198 192)"/>
+  <!-- Grand aurora ball skirt -->
+  <path d="M112,272 L188,272 C228,334 256,440 260,532 Q232,546 204,532 Q177,546 150,532 Q123,546 96,532 Q68,546 40,532 C44,440 72,334 112,272 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Shimmering aurora petal overskirt -->
+  <path d="M112,272 L188,272 C214,322 232,374 236,410 Q204,432 176,406 Q150,434 124,406 Q96,432 64,410 C68,374 86,322 112,272 Z" fill="{{light}}" opacity="0.88" stroke="#F2C230" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Gold hem border -->
+  <path d="M44,518 Q70,532 96,518 Q123,532 150,518 Q177,532 204,518 Q230,532 256,518" fill="none" stroke="#F2C230" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Sweetheart bodice -->
+  <path d="M114,174 Q132,166 150,184 Q168,166 186,174 L188,274 L112,274 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Gold waist crown belt & bodice gem -->
+  <path d="M112,262 L188,262 L188,276 L112,276 Z" fill="#F2C230" stroke="#A87A10" stroke-width="1.5"/>
+  <polygon points="150,198 158,210 150,222 142,210" fill="#FFFFFF" stroke="#F2C230" stroke-width="2"/>
+  <!-- Sparkling stars on skirt -->
+  <path d="M104,462 L106,467 L111,467.5 L107.2,471 L108.4,476 L104,473.2 L99.6,476 L100.8,471 L97,467.5 L102,467 Z" fill="#FFE27A"/>
+  <path d="M196,462 L198,467 L203,467.5 L199.2,471 L200.4,476 L196,473.2 L191.6,476 L192.8,471 L189,467.5 L194,467 Z" fill="#FFE27A"/>
+  <path d="M150,484 L152.4,490 L158.6,490.6 L154,494.8 L155.4,501 L150,497.6 L144.6,501 L146,494.8 L141.4,490.6 L147.6,490 Z" fill="#FFFFFF"/>
+</svg>

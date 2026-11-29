@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Puffy off-shoulder satin sleeves -->
+  <ellipse cx="102" cy="188" rx="18" ry="14" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
+  <ellipse cx="198" cy="188" rx="18" ry="14" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
+  <!-- Grand ball skirt -->
+  <path d="M112,272 L188,272 C230,334 256,438 260,530 Q204,546 150,534 Q96,546 40,530 C44,438 70,334 112,272 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Iconic puffy hip peplum paniers -->
+  <path d="M112,272 C76,284 62,324 72,356 Q98,370 118,334 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M188,272 C224,284 238,324 228,356 Q202,370 182,334 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Fitted satin bodice -->
+  <path d="M114,174 Q150,192 186,174 L188,274 L112,274 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Silver sparkle stars -->
+  <path d="M150,384 L152,390 L158,392 L152,394 L150,400 L148,394 L142,392 L148,390 Z" fill="#FFFFFF"/>
+  <path d="M104,458 L105.6,463 L110,464.5 L105.6,466 L104,471 L102.4,466 L98,464.5 L102.4,463 Z" fill="#FFFFFF"/>
+  <path d="M196,458 L197.6,463 L202,464.5 L197.6,466 L196,471 L194.4,466 L190,464.5 L194.4,463 Z" fill="#FFFFFF"/>
+  <path d="M150,492 L152,498 L158,500 L152,502 L150,508 L148,502 L142,500 L148,498 Z" fill="#FFFFFF"/>
+</svg>

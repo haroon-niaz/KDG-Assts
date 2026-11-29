@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Cloud-scallop skirt -->
+  <path d="M112,268 L188,268 C214,328 230,396 234,446 Q216,462 198,448 Q174,464 150,448 Q126,464 102,448 Q84,462 66,446 C70,396 86,328 112,268 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Fluffy white cloud hem -->
+  <circle cx="88" cy="436" r="14" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="114" cy="442" r="16" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="150" cy="440" r="18" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="186" cy="442" r="16" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="212" cy="436" r="14" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Rainbow arcs on skirt -->
+  <path d="M104,366 Q150,316 196,366" fill="none" stroke="#EF4B5B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M112,374 Q150,332 188,374" fill="none" stroke="#FFD84D" stroke-width="7" stroke-linecap="round"/>
+  <path d="M120,382 Q150,348 180,382" fill="none" stroke="#4FA3F7" stroke-width="7" stroke-linecap="round"/>
+  <!-- Bodice & straps -->
+  <path d="M114,170 Q150,186 186,170 L188,268 L112,268 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="112" y="256" width="76" height="12" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Wide satin headband -->
+  <path d="M96,62 Q150,20 204,62" fill="none" stroke="{{dark}}" stroke-width="14" stroke-linecap="round"/>
+  <path d="M96,62 Q150,20 204,62" fill="none" stroke="{{color}}" stroke-width="10" stroke-linecap="round"/>
+  <path d="M110,50 Q150,24 190,50" fill="none" stroke="{{light}}" stroke-width="3" stroke-linecap="round"/>
+  <!-- Center sparkling gem -->
+  <polygon points="150,26 157,36 150,46 143,36" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.5"/>
+</svg>

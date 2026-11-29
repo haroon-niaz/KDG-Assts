@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- A-line denim skirt -->
+  <path d="M112,276 L188,276 L202,388 Q150,396 98,388 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Waistband & button -->
+  <rect x="111" y="274" width="78" height="14" rx="3" fill="{{dark}}" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="150" cy="281" r="3.5" fill="#F2C230"/>
+  <!-- Front stitching & pockets -->
+  <line x1="150" y1="288" x2="150" y2="390" stroke="{{light}}" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <path d="M116,296 L138,296 L136,320 Q126,326 116,320 Z" fill="{{light}}" opacity="0.45" stroke="{{dark}}" stroke-width="1.4"/>
+  <path d="M162,296 L184,296 L184,320 Q174,326 164,320 Z" fill="{{light}}" opacity="0.45" stroke="{{dark}}" stroke-width="1.4"/>
+  <!-- Gold star patches -->
+  <path d="M124,354 L126,359 L131,359.5 L127,363 L128,368 L124,365 L120,368 L121,363 L117,359.5 L122,359 Z" fill="#FFD84D"/>
+  <path d="M176,354 L178,359 L183,359.5 L179,363 L180,368 L176,365 L172,368 L173,363 L169,359.5 L174,359 Z" fill="#FFD84D"/>
+</svg>
