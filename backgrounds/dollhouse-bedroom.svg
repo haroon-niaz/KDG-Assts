@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <!-- Dreamy lavender & blush bedroom wall -->
+  <rect x="0" y="0" width="600" height="780" fill="#F4ECFF"/>
+  <rect x="0" y="530" width="600" height="250" fill="#EAE0FF"/>
+  <!-- Subtle wall stripes -->
+  <rect x="40" y="0" width="40" height="780" fill="#FFFFFF" opacity="0.28"/>
+  <rect x="160" y="0" width="40" height="780" fill="#FFFFFF" opacity="0.28"/>
+  <rect x="280" y="0" width="40" height="780" fill="#FFFFFF" opacity="0.28"/>
+  <rect x="400" y="0" width="40" height="780" fill="#FFFFFF" opacity="0.28"/>
+  <rect x="520" y="0" width="40" height="780" fill="#FFFFFF" opacity="0.28"/>
+  <!-- Warm honey-oak floor -->
+  <rect x="0" y="780" width="600" height="220" fill="#E8C39E"/>
+  <path d="M0,828 L600,828 M0,882 L600,882 M0,936 L600,936" stroke="#D1A477" stroke-width="2.5"/>
+  <rect x="0" y="768" width="600" height="16" fill="#FFFFFF"/>
+  <!-- Fluffy cloud rug -->
+  <ellipse cx="300" cy="882" rx="195" ry="56" fill="#FFFFFF" stroke="#E0C8FF" stroke-width="5"/>
+  <ellipse cx="210" cy="872" rx="75" ry="38" fill="#FFFFFF"/>
+  <ellipse cx="390" cy="872" rx="75" ry="38" fill="#FFFFFF"/>
+  <ellipse cx="300" cy="884" rx="150" ry="36" fill="#FFF4FA"/>
+  <!-- Starry arched window (left) -->
+  <path d="M46,320 L46,180 A68,68 0 0,1 182,180 L182,320 Z" fill="#5A68B8" stroke="#FFFFFF" stroke-width="10"/>
+  <path d="M138,162 A24,24 0 1,1 114,194 A18,18 0 1,0 138,162 Z" fill="#FFE66D"/>
+  <circle cx="88" cy="178" r="4" fill="#FFF9C4"/>
+  <circle cx="102" cy="210" r="3" fill="#FFF9C4"/>
+  <circle cx="146" cy="222" r="4" fill="#FFF9C4"/>
+  <line x1="114" y1="112" x2="114" y2="320" stroke="#FFFFFF" stroke-width="6"/>
+  <line x1="46" y1="224" x2="182" y2="224" stroke="#FFFFFF" stroke-width="6"/>
+  <!-- Draped lavender canopy swag across top -->
+  <path d="M0,0 L600,0 L600,108 Q450,156 300,96 Q150,156 0,108 Z" fill="#D8B8FF" stroke="#B68CEB" stroke-width="4"/>
+  <path d="M0,96 Q150,144 300,84 Q450,144 600,96" fill="none" stroke="#FFE066" stroke-width="4"/>
+  <!-- Hanging gold stars -->
+  <line x1="150" y1="120" x2="150" y2="176" stroke="#F2C230" stroke-width="2.5"/>
+  <polygon points="150,162 155,174 168,174 158,182 162,194 150,186 138,194 142,182 132,174 145,174" fill="#FFE066" stroke="#D9A31E" stroke-width="2"/>
+  <line x1="450" y1="120" x2="450" y2="168" stroke="#F2C230" stroke-width="2.5"/>
+  <polygon points="450,154 455,166 468,166 458,174 462,186 450,178 438,186 442,174 432,166 445,166" fill="#FFE066" stroke="#D9A31E" stroke-width="2"/>
+  <!-- Rainbow framed wall art (right) -->
+  <rect x="424" y="198" width="124" height="114" rx="14" fill="#FFFFFF" stroke="#FFB8DB" stroke-width="6"/>
+  <path d="M446,282 A40,40 0 0,1 526,282" fill="none" stroke="#FF7EB6" stroke-width="9" stroke-linecap="round"/>
+  <path d="M456,282 A30,30 0 0,1 516,282" fill="none" stroke="#FFD84D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M466,282 A20,20 0 0,1 506,282" fill="none" stroke="#7CCBF5" stroke-width="8" stroke-linecap="round"/>
+</svg>

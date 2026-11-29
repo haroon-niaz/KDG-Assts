@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Soft warm glow halo -->
+  <circle cx="100" cy="86" r="64" fill="#FFF6B8" opacity="0.55"/>
+  <!-- Pastel lamp base -->
+  <ellipse cx="100" cy="168" rx="44" ry="12" fill="#FF8FC7" stroke="#C44D87" stroke-width="3.5"/>
+  <rect x="88" y="128" width="24" height="40" rx="8" fill="#FFB8DB" stroke="#C44D87" stroke-width="3"/>
+  <!-- Smiling cloud shade -->
+  <circle cx="70" cy="96" r="28" fill="#FFFFFF" stroke="#8CC8F5" stroke-width="3.5"/>
+  <circle cx="130" cy="96" r="28" fill="#FFFFFF" stroke="#8CC8F5" stroke-width="3.5"/>
+  <circle cx="100" cy="76" r="34" fill="#FFFFFF" stroke="#8CC8F5" stroke-width="3.5"/>
+  <rect x="66" y="92" width="68" height="32" rx="14" fill="#FFFFFF"/>
+  <!-- Cute smiling face -->
+  <circle cx="86" cy="90" r="4" fill="#4A3F55"/>
+  <circle cx="114" cy="90" r="4" fill="#4A3F55"/>
+  <circle cx="78" cy="98" r="5" fill="#FFB8DB"/>
+  <circle cx="122" cy="98" r="5" fill="#FFB8DB"/>
+  <path d="M92,98 Q100,106 108,98" fill="none" stroke="#4A3F55" stroke-width="3" stroke-linecap="round"/>
+  <!-- Golden star topper -->
+  <polygon points="100,24 106,38 122,38 110,48 114,62 100,53 86,62 90,48 78,38 94,38" fill="#FFE066" stroke="#D9A31E" stroke-width="2.5"/>
+</svg>

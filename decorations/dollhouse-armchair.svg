@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Wooden legs -->
+  <rect x="48" y="152" width="12" height="24" rx="4" fill="#9B6A43"/>
+  <rect x="140" y="152" width="12" height="24" rx="4" fill="#9B6A43"/>
+  <!-- Scalloped lavender backrest -->
+  <path d="M44,122 L44,64 Q44,34 74,38 Q100,24 126,38 Q156,34 156,64 L156,122 Z" fill="#C9A0FF" stroke="#8558C4" stroke-width="4"/>
+  <!-- Tufted buttons -->
+  <circle cx="80" cy="70" r="4" fill="#8558C4"/>
+  <circle cx="120" cy="70" r="4" fill="#8558C4"/>
+  <circle cx="100" cy="90" r="4" fill="#8558C4"/>
+  <!-- Plush seat cushion -->
+  <rect x="44" y="114" width="112" height="40" rx="16" fill="#E1C9FF" stroke="#8558C4" stroke-width="3.5"/>
+  <!-- Rolled armrests -->
+  <rect x="26" y="96" width="28" height="60" rx="14" fill="#B684FA" stroke="#8558C4" stroke-width="3.5"/>
+  <rect x="146" y="96" width="28" height="60" rx="14" fill="#B684FA" stroke="#8558C4" stroke-width="3.5"/>
+  <!-- Cute pink heart pillow -->
+  <path d="M100,124 C78,108 82,86 100,98 C118,86 122,108 100,124 Z" fill="#FF7EB6" stroke="#C44D87" stroke-width="2.5"/>
+</svg>

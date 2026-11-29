@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Pastel wooden bookcase frame -->
+  <rect x="34" y="24" width="132" height="156" rx="12" fill="#FFF3E0" stroke="#C48B57" stroke-width="4.5"/>
+  <!-- Top decorative scalloped crown -->
+  <path d="M30,28 Q65,12 100,24 Q135,12 170,28 L170,38 L30,38 Z" fill="#FFB8DB" stroke="#C95E92" stroke-width="3"/>
+  <!-- Shelves -->
+  <rect x="40" y="78" width="120" height="8" fill="#D9A36C"/>
+  <rect x="40" y="126" width="120" height="8" fill="#D9A36C"/>
+  <!-- Row 1 books -->
+  <rect x="48" y="44" width="16" height="34" rx="3" fill="#FF7EB6" stroke="#C44D87" stroke-width="2"/>
+  <rect x="66" y="48" width="14" height="30" rx="3" fill="#FFD84D" stroke="#C99616" stroke-width="2"/>
+  <rect x="82" y="42" width="16" height="36" rx="3" fill="#7CCBF5" stroke="#3F8FBC" stroke-width="2"/>
+  <rect x="100" y="48" width="14" height="30" rx="3" fill="#A6E3C5" stroke="#4D9E78" stroke-width="2"/>
+  <!-- Mini potted plant on top shelf -->
+  <polygon points="128,64 150,64 146,78 132,78" fill="#F29B76" stroke="#B86240" stroke-width="2"/>
+  <ellipse cx="139" cy="56" rx="11" ry="9" fill="#63C784" stroke="#388A54" stroke-width="2"/>
+  <!-- Row 2 books + star globe -->
+  <rect x="48" y="92" width="16" height="34" rx="3" fill="#C9A0FF" stroke="#8558C4" stroke-width="2"/>
+  <rect x="66" y="96" width="16" height="30" rx="3" fill="#FF9E7D" stroke="#C46142" stroke-width="2"/>
+  <rect x="86" y="112" width="44" height="14" rx="3" fill="#FF7EB6" stroke="#C44D87" stroke-width="2"/>
+  <rect x="92" y="98" width="36" height="14" rx="3" fill="#FFE066" stroke="#C99616" stroke-width="2"/>
+  <!-- Row 3 storage baskets -->
+  <rect x="48" y="142" width="46" height="30" rx="8" fill="#FFD6E7" stroke="#D95B96" stroke-width="2.5"/>
+  <rect x="62" y="152" width="18" height="6" rx="3" fill="#FFFFFF"/>
+  <rect x="106" y="142" width="46" height="30" rx="8" fill="#D5F5E6" stroke="#5EA988" stroke-width="2.5"/>
+  <rect x="120" y="152" width="18" height="6" rx="3" fill="#FFFFFF"/>
+</svg>

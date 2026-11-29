@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Left & right wooden stools -->
+  <rect x="18" y="128" width="38" height="12" rx="6" fill="#FF8FC7" stroke="#C44D87" stroke-width="2.5"/>
+  <line x1="26" y1="140" x2="22" y2="174" stroke="#B88352" stroke-width="5" stroke-linecap="round"/>
+  <line x1="48" y1="140" x2="52" y2="174" stroke="#B88352" stroke-width="5" stroke-linecap="round"/>
+  <rect x="144" y="128" width="38" height="12" rx="6" fill="#FF8FC7" stroke="#C44D87" stroke-width="2.5"/>
+  <line x1="152" y1="140" x2="148" y2="174" stroke="#B88352" stroke-width="5" stroke-linecap="round"/>
+  <line x1="174" y1="140" x2="178" y2="174" stroke="#B88352" stroke-width="5" stroke-linecap="round"/>
+  <!-- Table pedestal -->
+  <rect x="92" y="108" width="16" height="64" rx="5" fill="#D9A36C" stroke="#9B6A43" stroke-width="3"/>
+  <ellipse cx="100" cy="174" rx="34" ry="8" fill="#D9A36C" stroke="#9B6A43" stroke-width="3"/>
+  <!-- Tablecloth scalloped skirt -->
+  <path d="M44,96 L156,96 L156,118 Q142,130 128,118 Q114,130 100,118 Q86,130 72,118 Q58,130 44,118 Z" fill="#FFD6E7" stroke="#D95B96" stroke-width="3"/>
+  <!-- Tabletop -->
+  <ellipse cx="100" cy="96" rx="58" ry="16" fill="#FFF7FB" stroke="#D95B96" stroke-width="3"/>
+  <!-- Flower vase centerpiece -->
+  <rect x="92" y="68" width="16" height="24" rx="6" fill="#7CCBF5" stroke="#3F8FBC" stroke-width="2"/>
+  <circle cx="94" cy="60" r="8" fill="#FF7EB6"/>
+  <circle cx="106" cy="60" r="8" fill="#FFE066"/>
+  <circle cx="100" cy="52" r="7" fill="#FFFFFF"/>
+</svg>
