@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 31,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -6224,6 +6224,11 @@
       "id": "starry-space",
       "name": "Starry space",
       "file": "backgrounds/starry-space.svg"
+    },
+    {
+      "id": "dollhouse-living-room",
+      "name": "Dollhouse room",
+      "file": "backgrounds/dollhouse-living-room.svg"
     }
   ],
   "faceStickers": [
@@ -6458,7 +6463,17 @@
       "id": "wall-clock",
       "name": "Clock",
       "file": "decorations/wall-clock.svg"
-    }
+    },
+    { "id": "cozy-sofa", "name": "Cozy sofa", "file": "decorations/cozy-sofa.svg" },
+    { "id": "princess-bed", "name": "Princess bed", "file": "decorations/princess-bed.svg" },
+    { "id": "vanity-mirror", "name": "Vanity mirror", "file": "decorations/vanity-mirror.svg" },
+    { "id": "floor-lamp", "name": "Floor lamp", "file": "decorations/floor-lamp.svg" },
+    { "id": "potted-plant", "name": "Potted plant", "file": "decorations/potted-plant.svg" },
+    { "id": "kitchen-stove", "name": "Kitchen stove", "file": "decorations/kitchen-stove.svg" },
+    { "id": "mini-fridge", "name": "Mini fridge", "file": "decorations/mini-fridge.svg" },
+    { "id": "tea-party-table", "name": "Tea table", "file": "decorations/tea-party-table.svg" },
+    { "id": "cupcake-stand", "name": "Cupcake stand", "file": "decorations/cupcake-stand.svg" },
+    { "id": "fruit-bowl", "name": "Fruit bowl", "file": "decorations/fruit-bowl.svg" }
   ],
   "whatsNew": {
     "title": "Golden Hair Princess Pack!",
@@ -6488,5 +6503,54 @@
       "sharing-friends",
       "doctor-visit"
     ]
-  }
+  },
+  "sets": [
+    {
+      "id": "tower-princess",
+      "name": "Tower Princess",
+      "items": ["tower-princess-gown", "golden-sun-tiara", "glowing-sky-lantern", "golden-sun-pendant", "lavender-ribbon-flats"],
+      "hair": "flowing golden waves",
+      "hairColor": "blonde",
+      "background": "castle-ballroom"
+    },
+    {
+      "id": "ice-queen",
+      "name": "Ice Queen",
+      "items": ["frost-palace-gown", "crystal-snowflake-tiara", "ice-magic-wand", "frost-crystal-heels"],
+      "hairColor": "blonde",
+      "background": "snowy-land"
+    },
+    {
+      "id": "midnight-ball",
+      "name": "Midnight Princess",
+      "items": ["midnight-carriage-gown", "princess-satin-headband", "velvet-ribbon-choker", "pumpkin-carriage-purse"],
+      "hairColor": "blonde",
+      "background": "castle-ballroom"
+    },
+    {
+      "id": "apple-princess",
+      "name": "Apple Princess",
+      "items": ["apple-cottage-gown", "red-ribbon-bow-band", "forest-apple-basket", "royal-velvet-short-cape"],
+      "hairColor": "black",
+      "background": "fairy-forest"
+    },
+    {
+      "id": "little-doctor",
+      "name": "Doctor",
+      "items": ["lab-coat-blazer", "medical-scrub-pants", "doctor-head-mirror", "doctor-medicine-kit", "hospital-clogs"],
+      "background": "doctor-clinic"
+    },
+    {
+      "id": "smart-student",
+      "name": "Student",
+      "items": ["varsity-cardigan", "checked-school-skirt", "scholar-beret", "study-notebook-set", "round-study-glasses"],
+      "background": "classroom"
+    },
+    {
+      "id": "royal-bride",
+      "name": "Royal Bride",
+      "items": ["emerald-bridal-lehenga", "bridal-matha-patti", "bridal-kundan-necklace", "bridal-kalire-bangles", "bridal-flower-gajra"],
+      "background": "wedding-stage"
+    }
+  ]
 }

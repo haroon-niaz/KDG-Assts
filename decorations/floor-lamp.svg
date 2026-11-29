@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Soft glow behind lampshade -->
+  <circle cx="100" cy="62" r="48" fill="#FFF3B0" opacity="0.55"/>
+  <!-- Lamp stand & base -->
+  <rect x="95" y="76" width="10" height="96" rx="4" fill="#F2C230" stroke="#A87A10" stroke-width="2.5"/>
+  <ellipse cx="100" cy="174" rx="30" ry="10" fill="#F2C230" stroke="#A87A10" stroke-width="3"/>
+  <!-- Pastel lampshade -->
+  <path d="M68,30 L132,30 L148,84 L52,84 Z" fill="#FF8FC7" stroke="#C44D87" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M54,84 Q70,92 86,84 Q100,92 114,84 Q130,92 146,84" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>

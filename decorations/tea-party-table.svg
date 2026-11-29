@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Cute pink teapot -->
+  <circle cx="100" cy="84" r="22" fill="#FF8FC7" stroke="#C44D87" stroke-width="3.5"/>
+  <path d="M120,82 Q136,74 134,90" fill="none" stroke="#C44D87" stroke-width="4" stroke-linecap="round"/>
+  <path d="M78,86 L64,74" stroke="#C44D87" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="100" cy="60" r="6" fill="#FFD84D" stroke="#C44D87" stroke-width="2.5"/>
+  <!-- Two little teacups -->
+  <rect x="40" y="92" width="22" height="18" rx="6" fill="#FFFFFF" stroke="#4FA3F7" stroke-width="3"/>
+  <rect x="138" y="92" width="22" height="18" rx="6" fill="#FFFFFF" stroke="#A674E8" stroke-width="3"/>
+  <!-- Round tablecloth & table -->
+  <ellipse cx="100" cy="116" rx="76" ry="20" fill="#FFF7FB" stroke="#FF8FC7" stroke-width="4"/>
+  <rect x="92" y="134" width="16" height="44" rx="4" fill="#D99B66" stroke="#8C5327" stroke-width="3"/>
+  <ellipse cx="100" cy="178" rx="40" ry="10" fill="#D99B66" stroke="#8C5327" stroke-width="3"/>
+</svg>

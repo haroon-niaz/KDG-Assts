@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Bed headboard -->
+  <path d="M24,132 L24,62 Q100,26 176,62 L176,132 Z" fill="#C8A8F0" stroke="#7C56B5" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Fluffy white pillow -->
+  <rect x="46" y="76" width="108" height="34" rx="16" fill="#FFFFFF" stroke="#D8C6F0" stroke-width="3"/>
+  <!-- Mattress & star quilt -->
+  <rect x="18" y="104" width="164" height="54" rx="14" fill="#FF8FC7" stroke="#C44D87" stroke-width="4"/>
+  <path d="M18,126 Q60,114 100,126 Q140,114 182,126 L182,158 L18,158 Z" fill="#A674E8" stroke="#7C56B5" stroke-width="3"/>
+  <!-- Bed feet -->
+  <rect x="26" y="158" width="14" height="18" rx="4" fill="#7C56B5"/>
+  <rect x="160" y="158" width="14" height="18" rx="4" fill="#7C56B5"/>
+  <!-- Star on quilt -->
+  <path d="M100,130 L103,138 L111,139 L105,144 L107,152 L100,148 L93,152 L95,144 L89,139 L97,138 Z" fill="#FFE27A"/>
+</svg>

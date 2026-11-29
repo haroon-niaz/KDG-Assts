@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Leafy branches -->
+  <ellipse cx="72" cy="84" rx="22" ry="38" fill="#6CCB5F" stroke="#3F8F3A" stroke-width="3" transform="rotate(-26 72 84)"/>
+  <ellipse cx="128" cy="84" rx="22" ry="38" fill="#6CCB5F" stroke="#3F8F3A" stroke-width="3" transform="rotate(26 128 84)"/>
+  <ellipse cx="100" cy="64" rx="22" ry="42" fill="#84E077" stroke="#3F8F3A" stroke-width="3"/>
+  <!-- Cute pink polka-dot pot -->
+  <path d="M60,116 L140,116 L128,176 L72,176 Z" fill="#FF9F45" stroke="#B86214" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="52" y="106" width="96" height="16" rx="6" fill="#FFB469" stroke="#B86214" stroke-width="3.5"/>
+  <circle cx="84" cy="146" r="5" fill="#FFFFFF"/>
+  <circle cx="116" cy="146" r="5" fill="#FFFFFF"/>
+  <circle cx="100" cy="160" r="5" fill="#FFFFFF"/>
+</svg>
