@@ -1,19 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <!-- Tall wooden plant stand -->
-  <line x1="68" y1="128" x2="54" y2="180" stroke="#B88352" stroke-width="7" stroke-linecap="round"/>
-  <line x1="132" y1="128" x2="146" y2="180" stroke="#B88352" stroke-width="7" stroke-linecap="round"/>
-  <line x1="62" y1="154" x2="138" y2="154" stroke="#B88352" stroke-width="6" stroke-linecap="round"/>
-  <!-- Ceramic pastel pot -->
-  <polygon points="58,96 142,96 132,146 68,146" fill="#FFB8DB" stroke="#C95E92" stroke-width="3.5"/>
-  <rect x="52" y="88" width="96" height="14" rx="6" fill="#FF8FC7" stroke="#C95E92" stroke-width="3"/>
-  <!-- Green leaves & stems -->
-  <path d="M100,88 Q74,62 60,72 Q76,88 100,88 Z" fill="#63C784" stroke="#388A54" stroke-width="2.5"/>
-  <path d="M100,88 Q126,62 140,72 Q124,88 100,88 Z" fill="#63C784" stroke="#388A54" stroke-width="2.5"/>
-  <line x1="100" y1="88" x2="100" y2="42" stroke="#388A54" stroke-width="4"/>
-  <line x1="88" y1="88" x2="72" y2="52" stroke="#388A54" stroke-width="4"/>
-  <line x1="112" y1="88" x2="128" y2="52" stroke="#388A54" stroke-width="4"/>
-  <!-- Blooming tulips -->
-  <path d="M84,42 Q100,18 116,42 Q112,58 100,58 Q88,58 84,42 Z" fill="#FF6FA8" stroke="#C44D87" stroke-width="2.5"/>
-  <path d="M58,52 Q72,32 86,52 Q82,66 72,66 Q62,66 58,52 Z" fill="#FFE066" stroke="#C99616" stroke-width="2.5"/>
-  <path d="M114,52 Q128,32 142,52 Q138,66 128,66 Q118,66 114,52 Z" fill="#C9A0FF" stroke="#8558C4" stroke-width="2.5"/>
+  <defs>
+    <linearGradient id="fpPot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFD6EB"/>
+      <stop offset="45%" stop-color="#FFAAD4"/>
+      <stop offset="100%" stop-color="#D9689E"/>
+    </linearGradient>
+    <linearGradient id="fpLeaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8AE0A4"/>
+      <stop offset="100%" stop-color="#3E995C"/>
+    </linearGradient>
+  </defs>
+  <line x1="68" y1="128" x2="54" y2="180" stroke="#A36E3D" stroke-width="7" stroke-linecap="round"/>
+  <line x1="132" y1="128" x2="146" y2="180" stroke="#A36E3D" stroke-width="7" stroke-linecap="round"/>
+  <line x1="62" y1="154" x2="138" y2="154" stroke="#A36E3D" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="58,96 142,96 132,146 68,146" fill="url(#fpPot)" stroke="#B84B82" stroke-width="3.5"/>
+  <rect x="52" y="88" width="96" height="14" rx="6" fill="url(#fpPot)" stroke="#B84B82" stroke-width="3"/>
+  <path d="M100,88 Q74,62 60,72 Q76,88 100,88 Z" fill="url(#fpLeaf)" stroke="#2E7546" stroke-width="2.5"/>
+  <path d="M100,88 Q126,62 140,72 Q124,88 100,88 Z" fill="url(#fpLeaf)" stroke="#2E7546" stroke-width="2.5"/>
+  <line x1="100" y1="88" x2="100" y2="42" stroke="#2E7546" stroke-width="4"/>
+  <line x1="88" y1="88" x2="72" y2="52" stroke="#2E7546" stroke-width="4"/>
+  <line x1="112" y1="88" x2="128" y2="52" stroke="#2E7546" stroke-width="4"/>
+  <path d="M84,42 Q100,18 116,42 Q112,58 100,58 Q88,58 84,42 Z" fill="#FF6FA8" stroke="#B83B70" stroke-width="2.5"/>
+  <ellipse cx="95" cy="39" rx="4" ry="7" fill="#FFFFFF" opacity="0.35"/>
+  <path d="M58,52 Q72,32 86,52 Q82,66 72,66 Q62,66 58,52 Z" fill="#FFE675" stroke="#B88312" stroke-width="2.5"/>
+  <path d="M114,52 Q128,32 142,52 Q138,66 128,66 Q118,66 114,52 Z" fill="#C9A0FF" stroke="#7A4DBA" stroke-width="2.5"/>
 </svg>

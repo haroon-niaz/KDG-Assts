@@ -1,17 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="kmBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFB8DC"/>
+      <stop offset="55%" stop-color="#FF6FA8"/>
+      <stop offset="100%" stop-color="#D44482"/>
+    </linearGradient>
+    <linearGradient id="kmSteel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8C8D4"/>
+      <stop offset="35%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#DCE6ED"/>
+      <stop offset="100%" stop-color="#8C9FA9"/>
+    </linearGradient>
+  </defs>
   <!-- Base plate -->
-  <rect x="34" y="156" width="132" height="20" rx="10" fill="#FF8FC7" stroke="#C44D87" stroke-width="3.5"/>
-  <!-- Rear stand arm -->
-  <path d="M126,156 L126,74 Q126,42 94,42 L56,42 Q40,42 40,62 L40,76 Q40,88 56,88 L112,88 L112,156 Z" fill="#FF7EB6" stroke="#C44D87" stroke-width="3.5"/>
-  <!-- Speed dial -->
-  <circle cx="116" cy="66" r="10" fill="#FFE066" stroke="#C99616" stroke-width="2.5"/>
-  <line x1="116" y1="66" x2="122" y2="60" stroke="#C99616" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="34" y="156" width="132" height="20" rx="10" fill="url(#kmBody)" stroke="#B83B70" stroke-width="3.5"/>
+  <line x1="48" y1="162" x2="152" y2="162" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+  <!-- Enamel stand arm -->
+  <path d="M126,156 L126,74 Q126,42 94,42 L56,42 Q40,42 40,62 L40,76 Q40,88 56,88 L112,88 L112,156 Z" fill="url(#kmBody)" stroke="#B83B70" stroke-width="3.5"/>
+  <!-- Glossy enamel highlight -->
+  <path d="M52,50 L96,50 Q114,50 116,66" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <!-- Gold speed dial -->
+  <circle cx="116" cy="66" r="10.5" fill="#FFE675" stroke="#B88312" stroke-width="2.5"/>
+  <line x1="116" y1="66" x2="122" y2="60" stroke="#9E6E0B" stroke-width="2.5" stroke-linecap="round"/>
   <!-- Whisk -->
-  <line x1="72" y1="88" x2="72" y2="112" stroke="#9EB0BD" stroke-width="4"/>
-  <ellipse cx="72" cy="120" rx="12" ry="14" fill="none" stroke="#9EB0BD" stroke-width="3"/>
-  <!-- Mixing bowl with pink batter -->
-  <path d="M40,112 L106,112 L98,156 L48,156 Z" fill="#E6EEF2" stroke="#8A9BA8" stroke-width="3.5"/>
-  <ellipse cx="73" cy="112" rx="33" ry="8" fill="#FFD6E7" stroke="#8A9BA8" stroke-width="2.5"/>
+  <line x1="72" y1="88" x2="72" y2="112" stroke="#8597A3" stroke-width="4"/>
+  <ellipse cx="72" cy="120" rx="12" ry="14" fill="none" stroke="#8597A3" stroke-width="3"/>
+  <!-- Brushed steel mixing bowl -->
+  <path d="M40,112 L106,112 L98,156 L48,156 Z" fill="url(#kmSteel)" stroke="#758894" stroke-width="3.5"/>
+  <ellipse cx="73" cy="112" rx="33" ry="8" fill="#FFD6E7" stroke="#758894" stroke-width="2.5"/>
   <!-- Heart emblem -->
   <path d="M74,68 C66,62 68,54 74,58 C80,54 82,62 74,68 Z" fill="#FFFFFF"/>
 </svg>

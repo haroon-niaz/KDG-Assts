@@ -1,55 +1,115 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
-  <!-- Pastel mint & cream kitchen wall -->
-  <rect x="0" y="0" width="600" height="540" fill="#E8FBF2"/>
-  <rect x="0" y="540" width="600" height="240" fill="#FFF8E7"/>
-  <!-- Subway backsplash lines -->
-  <path d="M0,585 L600,585 M0,630 L600,630 M0,675 L600,675 M0,720 L600,720" stroke="#EFE2C6" stroke-width="2"/>
-  <path d="M75,540 L75,585 M225,540 L225,585 M375,540 L375,585 M525,540 L525,585 M150,585 L150,630 M300,585 L300,630 M450,585 L450,630 M75,630 L75,675 M225,630 L225,675 M375,630 L375,675 M525,630 L525,675" stroke="#EFE2C6" stroke-width="2"/>
-  <!-- Checkered pastel kitchen floor -->
-  <rect x="0" y="780" width="600" height="220" fill="#FFF5F8"/>
-  <rect x="0" y="780" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="150" y="780" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="300" y="780" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="450" y="780" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="75" y="835" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="225" y="835" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="375" y="835" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="525" y="835" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="0" y="890" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="150" y="890" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="300" y="890" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="450" y="890" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="75" y="945" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="225" y="945" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="375" y="945" width="75" height="55" fill="#FFD6E7"/>
-  <rect x="525" y="945" width="75" height="55" fill="#FFD6E7"/>
-  <!-- Baseboard -->
-  <rect x="0" y="768" width="600" height="16" fill="#FFFFFF" stroke="#E0C9A6" stroke-width="2"/>
-  <!-- Upper left pastel cabinet -->
-  <rect x="26" y="130" width="150" height="190" rx="14" fill="#FFFFFF" stroke="#8AD2B2" stroke-width="5"/>
-  <rect x="40" y="146" width="56" height="158" rx="8" fill="#D5F5E6" stroke="#8AD2B2" stroke-width="3"/>
-  <rect x="106" y="146" width="56" height="158" rx="8" fill="#D5F5E6" stroke="#8AD2B2" stroke-width="3"/>
-  <circle cx="88" cy="235" r="5" fill="#F2B84B"/>
-  <circle cx="114" cy="235" r="5" fill="#F2B84B"/>
-  <!-- Sunny center window with gingham valance -->
-  <rect x="215" y="135" width="170" height="185" rx="14" fill="#BCE8FF" stroke="#FFFFFF" stroke-width="10"/>
-  <circle cx="335" cy="185" r="24" fill="#FFE066"/>
-  <ellipse cx="265" cy="225" rx="30" ry="14" fill="#FFFFFF" opacity="0.9"/>
+  <defs>
+    <linearGradient id="kwall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7F7E8"/>
+      <stop offset="65%" stop-color="#EEFCF5"/>
+      <stop offset="100%" stop-color="#C8EEDB"/>
+    </linearGradient>
+    <linearGradient id="kback" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="100%" stop-color="#F7E8CC"/>
+    </linearGradient>
+    <linearGradient id="kfloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2D4E1"/>
+      <stop offset="22%" stop-color="#FFF4F8"/>
+      <stop offset="100%" stop-color="#F8DFEA"/>
+    </linearGradient>
+    <linearGradient id="kcab" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D8F3E6"/>
+    </linearGradient>
+    <linearGradient id="kdoor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E4FAF0"/>
+      <stop offset="100%" stop-color="#B0E4CC"/>
+    </linearGradient>
+    <linearGradient id="ksky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8FD4FF"/>
+      <stop offset="100%" stop-color="#E3F6FF"/>
+    </linearGradient>
+    <linearGradient id="kvalance" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFAAD4"/>
+      <stop offset="100%" stop-color="#E865A5"/>
+    </linearGradient>
+    <linearGradient id="ksunbeam" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#FFF9C4" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FFF9C4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="kwood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0C699"/>
+      <stop offset="100%" stop-color="#C68E59"/>
+    </linearGradient>
+    <linearGradient id="kfloorShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B425B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6B425B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Ambient shaded wall -->
+  <rect x="0" y="0" width="600" height="540" fill="url(#kwall)"/>
+  <rect x="0" y="540" width="600" height="240" fill="url(#kback)"/>
+  <!-- Backsplash bevel lines -->
+  <path d="M0,585 L600,585 M0,630 L600,630 M0,675 L600,675 M0,720 L600,720" stroke="#E8D8B8" stroke-width="2"/>
+  <path d="M75,540 L75,585 M225,540 L225,585 M375,540 L375,585 M525,540 L525,585 M150,585 L150,630 M300,585 L300,630 M450,585 L450,630 M75,630 L75,675 M225,630 L225,675 M375,630 L375,675 M525,630 L525,675" stroke="#E8D8B8" stroke-width="2"/>
+  <!-- Soft wall corner shadows -->
+  <rect x="0" y="0" width="42" height="780" fill="#70A88D" opacity="0.12"/>
+  <rect x="558" y="0" width="42" height="780" fill="#70A88D" opacity="0.12"/>
+  <!-- Perspective-shaded checkered kitchen floor -->
+  <rect x="0" y="780" width="600" height="220" fill="url(#kfloor)"/>
+  <g opacity="0.82">
+    <polygon points="0,780 80,780 68,832 0,832" fill="#FFC9E0"/>
+    <polygon points="155,780 230,780 226,832 146,832" fill="#FFC9E0"/>
+    <polygon points="300,780 375,780 382,832 300,832" fill="#FFC9E0"/>
+    <polygon points="445,780 520,780 536,832 456,832" fill="#FFC9E0"/>
+    <polygon points="68,832 146,832 134,892 48,892" fill="#FFC9E0"/>
+    <polygon points="226,832 300,832 300,892 220,892" fill="#FFC9E0"/>
+    <polygon points="382,832 456,832 470,892 388,892" fill="#FFC9E0"/>
+    <polygon points="536,832 600,832 600,892 552,892" fill="#FFC9E0"/>
+    <polygon points="0,892 48,892 28,960 0,960" fill="#FFC9E0"/>
+    <polygon points="134,892 220,892 212,960 118,960" fill="#FFC9E0"/>
+    <polygon points="300,892 388,892 398,960 300,960" fill="#FFC9E0"/>
+    <polygon points="470,892 552,892 574,960 484,960" fill="#FFC9E0"/>
+  </g>
+  <!-- Ambient occlusion shadow along baseboard -->
+  <rect x="0" y="780" width="600" height="34" fill="url(#kfloorShadow)"/>
+  <rect x="0" y="766" width="600" height="16" fill="#FFFFFF" stroke="#D9C3A3" stroke-width="2"/>
+  <!-- Upper left 3D beveled cabinet with wall shadow -->
+  <rect x="34" y="140" width="150" height="190" rx="14" fill="#5D947A" opacity="0.22"/>
+  <rect x="26" y="130" width="150" height="190" rx="14" fill="url(#kcab)" stroke="#75C2A0" stroke-width="4.5"/>
+  <rect x="40" y="146" width="56" height="158" rx="8" fill="url(#kdoor)" stroke="#75C2A0" stroke-width="2.5"/>
+  <rect x="106" y="146" width="56" height="158" rx="8" fill="url(#kdoor)" stroke="#75C2A0" stroke-width="2.5"/>
+  <line x1="46" y1="152" x2="90" y2="152" stroke="#FFFFFF" stroke-width="3" opacity="0.8"/>
+  <line x1="112" y1="152" x2="156" y2="152" stroke="#FFFFFF" stroke-width="3" opacity="0.8"/>
+  <circle cx="88" cy="235" r="5.5" fill="#F2B84B" stroke="#B87E1E" stroke-width="1.5"/>
+  <circle cx="114" cy="235" r="5.5" fill="#F2B84B" stroke="#B87E1E" stroke-width="1.5"/>
+  <!-- Sunny center window with 3D sill & sunbeam -->
+  <rect x="220" y="142" width="170" height="186" rx="14" fill="#5D947A" opacity="0.2"/>
+  <rect x="215" y="135" width="170" height="185" rx="14" fill="url(#ksky)" stroke="#FFFFFF" stroke-width="10"/>
+  <circle cx="336" cy="186" r="26" fill="#FFE675"/>
+  <circle cx="336" cy="186" r="34" fill="#FFF3A6" opacity="0.35"/>
+  <ellipse cx="264" cy="228" rx="30" ry="14" fill="#FFFFFF" opacity="0.92"/>
   <line x1="300" y1="135" x2="300" y2="320" stroke="#FFFFFF" stroke-width="6"/>
   <line x1="215" y1="228" x2="385" y2="228" stroke="#FFFFFF" stroke-width="6"/>
-  <!-- Scalloped pink curtain valance -->
-  <path d="M205,126 L395,126 L395,164 Q372,184 348,164 Q324,184 300,164 Q276,184 252,164 Q228,184 205,164 Z" fill="#FF8FC7" stroke="#D95B96" stroke-width="3"/>
-  <!-- Upper right open shelves with jars & plates -->
-  <rect x="424" y="210" width="150" height="14" rx="6" fill="#E3B587" stroke="#B88352" stroke-width="3"/>
-  <rect x="424" y="302" width="150" height="14" rx="6" fill="#E3B587" stroke="#B88352" stroke-width="3"/>
+  <rect x="204" y="316" width="192" height="14" rx="6" fill="#FFFFFF" stroke="#D5E8DF" stroke-width="2"/>
+  <!-- Soft sunbeam pouring into room -->
+  <polygon points="215,325 385,325 465,860 155,860" fill="url(#ksunbeam)"/>
+  <!-- 3D shaded scalloped valance -->
+  <path d="M205,126 L395,126 L395,164 Q372,186 348,164 Q324,186 300,164 Q276,186 252,164 Q228,186 205,164 Z" fill="url(#kvalance)" stroke="#C94B87" stroke-width="3"/>
+  <path d="M214,134 L386,134" stroke="#FFD6EB" stroke-width="3" opacity="0.7"/>
+  <!-- Upper right 3D wooden shelves with shadows & glossy jars -->
+  <rect x="428" y="218" width="148" height="14" rx="6" fill="#5D947A" opacity="0.2"/>
+  <rect x="424" y="210" width="150" height="14" rx="6" fill="url(#kwood)" stroke="#A6703F" stroke-width="2.5"/>
+  <rect x="428" y="310" width="148" height="14" rx="6" fill="#5D947A" opacity="0.2"/>
+  <rect x="424" y="302" width="150" height="14" rx="6" fill="url(#kwood)" stroke="#A6703F" stroke-width="2.5"/>
   <circle cx="462" cy="182" r="24" fill="#FFFDF5" stroke="#FF8FC7" stroke-width="4"/>
   <circle cx="526" cy="182" r="24" fill="#FFFDF5" stroke="#7CCBF5" stroke-width="4"/>
-  <rect x="444" y="256" width="32" height="44" rx="8" fill="#FFD84D" stroke="#C99616" stroke-width="3"/>
+  <rect x="444" y="256" width="32" height="44" rx="8" fill="#FFD84D" stroke="#B88312" stroke-width="2.5"/>
+  <rect x="450" y="262" width="6" height="28" rx="3" fill="#FFF7B8" opacity="0.7"/>
   <rect x="448" y="246" width="24" height="10" rx="4" fill="#FF8FC7"/>
-  <rect x="490" y="264" width="28" height="36" rx="8" fill="#B8EBD4" stroke="#5EA988" stroke-width="3"/>
-  <rect x="530" y="258" width="28" height="42" rx="8" fill="#FFB8DB" stroke="#C95E92" stroke-width="3"/>
-  <!-- Cute pennant bunting -->
-  <path d="M0,48 Q150,92 300,56 Q450,92 600,48" fill="none" stroke="#F2B84B" stroke-width="3"/>
+  <rect x="490" y="264" width="28" height="36" rx="8" fill="#A6E6C9" stroke="#4D9675" stroke-width="2.5"/>
+  <rect x="495" y="270" width="5" height="22" rx="2.5" fill="#FFFFFF" opacity="0.65"/>
+  <rect x="530" y="258" width="28" height="42" rx="8" fill="#FFB8DB" stroke="#C44D87" stroke-width="2.5"/>
+  <rect x="535" y="264" width="5" height="26" rx="2.5" fill="#FFFFFF" opacity="0.65"/>
+  <!-- Cute bunting -->
+  <path d="M0,48 Q150,92 300,56 Q450,92 600,48" fill="none" stroke="#E0A52B" stroke-width="3"/>
   <polygon points="70,60 98,68 82,96" fill="#FF8FC7"/>
   <polygon points="172,68 200,66 186,96" fill="#FFD84D"/>
   <polygon points="398,66 426,68 412,96" fill="#8AD2B2"/>

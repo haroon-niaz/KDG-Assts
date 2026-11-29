@@ -1,18 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <!-- Wooden legs -->
-  <rect x="48" y="152" width="12" height="24" rx="4" fill="#9B6A43"/>
-  <rect x="140" y="152" width="12" height="24" rx="4" fill="#9B6A43"/>
-  <!-- Scalloped lavender backrest -->
-  <path d="M44,122 L44,64 Q44,34 74,38 Q100,24 126,38 Q156,34 156,64 L156,122 Z" fill="#C9A0FF" stroke="#8558C4" stroke-width="4"/>
-  <!-- Tufted buttons -->
-  <circle cx="80" cy="70" r="4" fill="#8558C4"/>
-  <circle cx="120" cy="70" r="4" fill="#8558C4"/>
-  <circle cx="100" cy="90" r="4" fill="#8558C4"/>
-  <!-- Plush seat cushion -->
-  <rect x="44" y="114" width="112" height="40" rx="16" fill="#E1C9FF" stroke="#8558C4" stroke-width="3.5"/>
+  <defs>
+    <linearGradient id="acBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFC4FF"/>
+      <stop offset="65%" stop-color="#BA8CF7"/>
+      <stop offset="100%" stop-color="#9260D6"/>
+    </linearGradient>
+    <linearGradient id="acSeat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0E2FF"/>
+      <stop offset="100%" stop-color="#C69DF7"/>
+    </linearGradient>
+    <linearGradient id="acArm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4B0FF"/>
+      <stop offset="100%" stop-color="#9B6AE0"/>
+    </linearGradient>
+    <radialGradient id="acHeart" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFB8DB"/>
+      <stop offset="60%" stop-color="#FF6FA8"/>
+      <stop offset="100%" stop-color="#C93F79"/>
+    </radialGradient>
+  </defs>
+  <!-- Beveled wooden legs -->
+  <rect x="48" y="152" width="12" height="24" rx="4" fill="#8C5B36"/>
+  <rect x="51" y="152" width="4" height="22" rx="2" fill="#B88352"/>
+  <rect x="140" y="152" width="12" height="24" rx="4" fill="#8C5B36"/>
+  <rect x="143" y="152" width="4" height="22" rx="2" fill="#B88352"/>
+  <!-- Plush velvet backrest -->
+  <path d="M44,122 L44,64 Q44,34 74,38 Q100,24 126,38 Q156,34 156,64 L156,122 Z" fill="url(#acBack)" stroke="#7547B3" stroke-width="3.5"/>
+  <!-- Soft top sheen -->
+  <path d="M62,48 Q100,34 138,48" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <!-- Tufted dimples -->
+  <circle cx="80" cy="70" r="6" fill="#7E4FBE" opacity="0.35"/>
+  <circle cx="80" cy="70" r="3.5" fill="#6E3FB0"/>
+  <circle cx="120" cy="70" r="6" fill="#7E4FBE" opacity="0.35"/>
+  <circle cx="120" cy="70" r="3.5" fill="#6E3FB0"/>
+  <!-- Plush seat cushion with bottom crease -->
+  <rect x="44" y="114" width="112" height="40" rx="16" fill="url(#acSeat)" stroke="#7547B3" stroke-width="3.5"/>
+  <path d="M56,122 L144,122" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
   <!-- Rolled armrests -->
-  <rect x="26" y="96" width="28" height="60" rx="14" fill="#B684FA" stroke="#8558C4" stroke-width="3.5"/>
-  <rect x="146" y="96" width="28" height="60" rx="14" fill="#B684FA" stroke="#8558C4" stroke-width="3.5"/>
-  <!-- Cute pink heart pillow -->
-  <path d="M100,124 C78,108 82,86 100,98 C118,86 122,108 100,124 Z" fill="#FF7EB6" stroke="#C44D87" stroke-width="2.5"/>
+  <rect x="24" y="94" width="30" height="62" rx="15" fill="url(#acArm)" stroke="#7547B3" stroke-width="3.5"/>
+  <ellipse cx="36" cy="106" rx="7" ry="4" fill="#FFFFFF" opacity="0.45"/>
+  <rect x="146" y="94" width="30" height="62" rx="15" fill="url(#acArm)" stroke="#7547B3" stroke-width="3.5"/>
+  <ellipse cx="158" cy="106" rx="7" ry="4" fill="#FFFFFF" opacity="0.45"/>
+  <!-- Satin 3D heart throw pillow -->
+  <path d="M100,126 C78,110 82,88 100,100 C118,88 122,110 100,126 Z" fill="url(#acHeart)" stroke="#B83B70" stroke-width="2.5"/>
+  <ellipse cx="92" cy="102" rx="5" ry="3" fill="#FFFFFF" opacity="0.6"/>
 </svg>

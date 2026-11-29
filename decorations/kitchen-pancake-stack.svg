@@ -1,17 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <!-- Plate -->
-  <ellipse cx="100" cy="156" rx="76" ry="20" fill="#FFFFFF" stroke="#7CCBF5" stroke-width="4"/>
-  <!-- 4 golden pancakes / cake layers -->
-  <ellipse cx="100" cy="144" rx="56" ry="15" fill="#F2B866" stroke="#C47E2B" stroke-width="3"/>
-  <ellipse cx="100" cy="126" rx="54" ry="15" fill="#F7C77E" stroke="#C47E2B" stroke-width="3"/>
-  <ellipse cx="100" cy="108" rx="52" ry="15" fill="#F2B866" stroke="#C47E2B" stroke-width="3"/>
-  <ellipse cx="100" cy="90" rx="50" ry="15" fill="#FAD293" stroke="#C47E2B" stroke-width="3"/>
-  <!-- Maple syrup drizzle -->
-  <path d="M56,90 Q66,118 76,98 Q88,128 102,102 Q118,122 128,98 Q138,112 144,90 Q100,104 56,90 Z" fill="#C46A2B"/>
+  <defs>
+    <linearGradient id="pkCake" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D99442"/>
+      <stop offset="40%" stop-color="#FCD997"/>
+      <stop offset="100%" stop-color="#C97F2E"/>
+    </linearGradient>
+    <linearGradient id="pkSyrup" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0863B"/>
+      <stop offset="100%" stop-color="#8F3F14"/>
+    </linearGradient>
+    <radialGradient id="pkBerry" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FF96B0"/>
+      <stop offset="60%" stop-color="#FF3D6E"/>
+      <stop offset="100%" stop-color="#A81E44"/>
+    </radialGradient>
+  </defs>
+  <!-- Ceramic plate with inner rim shading -->
+  <ellipse cx="100" cy="158" rx="76" ry="20" fill="#E8F6FF" stroke="#6ABAE8" stroke-width="4"/>
+  <ellipse cx="100" cy="156" rx="58" ry="13" fill="#FFFFFF"/>
+  <!-- 4 golden 3D-shaded pancakes -->
+  <ellipse cx="100" cy="144" rx="56" ry="15" fill="url(#pkCake)" stroke="#A6651F" stroke-width="2.5"/>
+  <ellipse cx="100" cy="126" rx="54" ry="15" fill="url(#pkCake)" stroke="#A6651F" stroke-width="2.5"/>
+  <ellipse cx="100" cy="108" rx="52" ry="15" fill="url(#pkCake)" stroke="#A6651F" stroke-width="2.5"/>
+  <ellipse cx="100" cy="90" rx="50" ry="15" fill="url(#pkCake)" stroke="#A6651F" stroke-width="2.5"/>
+  <!-- Glossy maple syrup drizzle -->
+  <path d="M56,90 Q66,118 76,98 Q88,128 102,102 Q118,122 128,98 Q138,112 144,90 Q100,104 56,90 Z" fill="url(#pkSyrup)"/>
+  <path d="M66,96 Q70,106 72,98 M92,100 Q96,114 98,104" fill="none" stroke="#FFD6A6" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
   <!-- Melting butter pat -->
-  <rect x="86" y="72" width="28" height="16" rx="5" fill="#FFF176" stroke="#D9A31E" stroke-width="2.5"/>
-  <!-- Fresh strawberries & blueberries -->
-  <path d="M68,84 Q76,66 84,84 Q76,92 68,84 Z" fill="#FF4F7B" stroke="#B82952" stroke-width="2"/>
-  <path d="M116,84 Q124,66 132,84 Q124,92 116,84 Z" fill="#FF4F7B" stroke="#B82952" stroke-width="2"/>
-  <circle cx="100" cy="68" r="7" fill="#5A78D9" stroke="#364C99" stroke-width="2"/>
+  <rect x="86" y="72" width="28" height="16" rx="5" fill="#FFF385" stroke="#D19A15" stroke-width="2.5"/>
+  <line x1="91" y1="76" x2="109" y2="76" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Juicy 3D strawberries & blueberry -->
+  <path d="M67,85 Q76,64 85,85 Q76,94 67,85 Z" fill="url(#pkBerry)" stroke="#9E1E42" stroke-width="2"/>
+  <path d="M115,85 Q124,64 133,85 Q124,94 115,85 Z" fill="url(#pkBerry)" stroke="#9E1E42" stroke-width="2"/>
+  <circle cx="100" cy="67" r="7.5" fill="#5A78D9" stroke="#2E428A" stroke-width="2"/>
+  <circle cx="97.5" cy="64.5" r="2" fill="#FFFFFF" opacity="0.8"/>
 </svg>

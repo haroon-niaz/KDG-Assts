@@ -1,17 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <!-- Pastel mint blender motor base -->
-  <path d="M44,126 L112,126 L120,170 L36,170 Z" fill="#8EE3BE" stroke="#479C77" stroke-width="3.5"/>
-  <circle cx="78" cy="148" r="10" fill="#FFFFFF" stroke="#479C77" stroke-width="2.5"/>
-  <!-- Glass pitcher with handle -->
-  <path d="M110,64 Q128,64 128,90 Q128,114 106,114" fill="none" stroke="#A6D9F2" stroke-width="7" stroke-linecap="round"/>
-  <polygon points="44,50 112,50 104,126 52,126" fill="#E8F7FF" stroke="#6FB4D9" stroke-width="3.5"/>
-  <!-- Pink berry smoothie inside -->
-  <polygon points="48,74 108,74 102,122 54,122" fill="#FF8FC7"/>
-  <!-- Lid -->
-  <rect x="40" y="38" width="76" height="14" rx="6" fill="#479C77"/>
-  <rect x="68" y="30" width="20" height="10" rx="4" fill="#FFE066"/>
-  <!-- Matching smoothie cup with straw (right) -->
+  <defs>
+    <linearGradient id="blBase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8F5DA"/>
+      <stop offset="50%" stop-color="#82DEC0"/>
+      <stop offset="100%" stop-color="#4FA886"/>
+    </linearGradient>
+    <linearGradient id="blSmoothie" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFB8DC"/>
+      <stop offset="50%" stop-color="#FF7EB6"/>
+      <stop offset="100%" stop-color="#D9528F"/>
+    </linearGradient>
+  </defs>
+  <path d="M44,126 L112,126 L120,170 L36,170 Z" fill="url(#blBase)" stroke="#3D8C6A" stroke-width="3.5"/>
+  <circle cx="78" cy="148" r="10" fill="#FFFFFF" stroke="#3D8C6A" stroke-width="2.5"/>
+  <path d="M110,64 Q128,64 128,90 Q128,114 106,114" fill="none" stroke="#9CCBF5" stroke-width="7" stroke-linecap="round"/>
+  <polygon points="44,50 112,50 104,126 52,126" fill="#EDF9FF" stroke="#62A8CF" stroke-width="3.5"/>
+  <polygon points="48,74 108,74 102,122 54,122" fill="url(#blSmoothie)"/>
+  <!-- Glass specular reflection -->
+  <line x1="56" y1="58" x2="60" y2="118" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+  <rect x="40" y="38" width="76" height="14" rx="6" fill="#3D8C6A"/>
+  <rect x="68" y="30" width="20" height="10" rx="4" fill="#FFE675"/>
   <line x1="154" y1="74" x2="164" y2="114" stroke="#FF5FA2" stroke-width="5" stroke-linecap="round"/>
-  <polygon points="136,112 176,112 170,170 142,170" fill="#FFB8DB" stroke="#C95E92" stroke-width="3"/>
-  <ellipse cx="156" cy="112" rx="20" ry="6" fill="#FFFFFF" stroke="#C95E92" stroke-width="2"/>
+  <polygon points="136,112 176,112 170,170 142,170" fill="url(#blSmoothie)" stroke="#B8427C" stroke-width="3"/>
+  <line x1="145" y1="120" x2="148" y2="162" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <ellipse cx="156" cy="112" rx="20" ry="6" fill="#FFFFFF" stroke="#B8427C" stroke-width="2"/>
 </svg>

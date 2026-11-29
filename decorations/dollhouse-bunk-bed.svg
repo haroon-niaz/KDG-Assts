@@ -1,27 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <!-- Frame posts -->
-  <rect x="22" y="22" width="12" height="156" rx="5" fill="#F2C89B" stroke="#B88352" stroke-width="3"/>
-  <rect x="166" y="22" width="12" height="156" rx="5" fill="#F2C89B" stroke="#B88352" stroke-width="3"/>
-  <!-- Top mattress & mint quilt -->
-  <rect x="34" y="66" width="132" height="20" rx="6" fill="#FFFFFF" stroke="#B88352" stroke-width="2.5"/>
-  <rect x="74" y="62" width="92" height="24" rx="8" fill="#8EE3BE" stroke="#479C77" stroke-width="3"/>
-  <ellipse cx="52" cy="64" rx="16" ry="9" fill="#FFE066" stroke="#C99616" stroke-width="2"/>
-  <!-- Top safety rail -->
-  <rect x="34" y="50" width="90" height="8" rx="4" fill="#F2C89B" stroke="#B88352" stroke-width="2.5"/>
-  <rect x="34" y="84" width="132" height="12" rx="4" fill="#F2C89B" stroke="#B88352" stroke-width="3"/>
-  <!-- Bottom mattress & pink polka quilt -->
-  <rect x="34" y="136" width="132" height="22" rx="6" fill="#FFFFFF" stroke="#B88352" stroke-width="2.5"/>
-  <rect x="74" y="132" width="92" height="26" rx="8" fill="#FF8FC7" stroke="#C44D87" stroke-width="3"/>
-  <circle cx="96" cy="145" r="4" fill="#FFFFFF"/>
-  <circle cx="118" cy="145" r="4" fill="#FFFFFF"/>
-  <circle cx="140" cy="145" r="4" fill="#FFFFFF"/>
-  <ellipse cx="52" cy="134" rx="16" ry="9" fill="#C9A0FF" stroke="#8558C4" stroke-width="2"/>
-  <rect x="34" y="154" width="132" height="12" rx="4" fill="#F2C89B" stroke="#B88352" stroke-width="3"/>
-  <!-- Wooden ladder -->
-  <rect x="132" y="66" width="6" height="110" rx="3" fill="#D9A36C" stroke="#9B6A43" stroke-width="2"/>
-  <rect x="154" y="66" width="6" height="110" rx="3" fill="#D9A36C" stroke="#9B6A43" stroke-width="2"/>
-  <rect x="134" y="84" width="24" height="5" fill="#D9A36C"/>
-  <rect x="134" y="106" width="24" height="5" fill="#D9A36C"/>
-  <rect x="134" y="128" width="24" height="5" fill="#D9A36C"/>
-  <rect x="134" y="150" width="24" height="5" fill="#D9A36C"/>
+  <defs>
+    <linearGradient id="bbWood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAD9B2"/>
+      <stop offset="55%" stop-color="#E8B884"/>
+      <stop offset="100%" stop-color="#C48A54"/>
+    </linearGradient>
+    <linearGradient id="bbMint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B8F5DA"/>
+      <stop offset="100%" stop-color="#5EC499"/>
+    </linearGradient>
+    <linearGradient id="bbPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFB8DC"/>
+      <stop offset="100%" stop-color="#E862A4"/>
+    </linearGradient>
+  </defs>
+  <!-- Posts with wood cylinder shading -->
+  <rect x="22" y="22" width="12" height="156" rx="5" fill="url(#bbWood)" stroke="#A36E3D" stroke-width="2.5"/>
+  <rect x="166" y="22" width="12" height="156" rx="5" fill="url(#bbWood)" stroke="#A36E3D" stroke-width="2.5"/>
+  <!-- Top mattress & 3D shaded mint quilt -->
+  <rect x="34" y="66" width="132" height="20" rx="6" fill="#FFFFFF" stroke="#B88352" stroke-width="2"/>
+  <rect x="74" y="62" width="92" height="24" rx="8" fill="url(#bbMint)" stroke="#3D8C6A" stroke-width="2.5"/>
+  <path d="M84,68 L156,68" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="52" cy="64" rx="16" ry="9" fill="#FFE675" stroke="#C49014" stroke-width="2"/>
+  <rect x="34" y="50" width="90" height="8" rx="4" fill="url(#bbWood)" stroke="#A36E3D" stroke-width="2"/>
+  <rect x="34" y="84" width="132" height="12" rx="4" fill="url(#bbWood)" stroke="#A36E3D" stroke-width="2.5"/>
+  <!-- Under-bunk ambient shadow -->
+  <rect x="34" y="96" width="132" height="10" fill="#6B425B" opacity="0.16"/>
+  <!-- Bottom mattress & 3D shaded pink polka quilt -->
+  <rect x="34" y="136" width="132" height="22" rx="6" fill="#FFFFFF" stroke="#B88352" stroke-width="2"/>
+  <rect x="74" y="132" width="92" height="26" rx="8" fill="url(#bbPink)" stroke="#B8427C" stroke-width="2.5"/>
+  <path d="M84,138 L156,138" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="96" cy="147" r="4" fill="#FFFFFF"/>
+  <circle cx="118" cy="147" r="4" fill="#FFFFFF"/>
+  <circle cx="140" cy="147" r="4" fill="#FFFFFF"/>
+  <ellipse cx="52" cy="134" rx="16" ry="9" fill="#D4B0FF" stroke="#7E50BD" stroke-width="2"/>
+  <rect x="34" y="154" width="132" height="12" rx="4" fill="url(#bbWood)" stroke="#A36E3D" stroke-width="2.5"/>
+  <!-- 3D wooden ladder with cast shadow -->
+  <rect x="135" y="68" width="26" height="108" fill="#5A396B" opacity="0.12"/>
+  <rect x="132" y="66" width="6" height="110" rx="3" fill="url(#bbWood)" stroke="#8F5D32" stroke-width="2"/>
+  <rect x="154" y="66" width="6" height="110" rx="3" fill="url(#bbWood)" stroke="#8F5D32" stroke-width="2"/>
+  <rect x="134" y="84" width="24" height="5" fill="#E8B884" stroke="#8F5D32" stroke-width="1"/>
+  <rect x="134" y="106" width="24" height="5" fill="#E8B884" stroke="#8F5D32" stroke-width="1"/>
+  <rect x="134" y="128" width="24" height="5" fill="#E8B884" stroke="#8F5D32" stroke-width="1"/>
+  <rect x="134" y="150" width="24" height="5" fill="#E8B884" stroke="#8F5D32" stroke-width="1"/>
 </svg>

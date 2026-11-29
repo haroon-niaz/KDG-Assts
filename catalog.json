@@ -1,5 +1,5 @@
 {
-    "version":  32,
+    "version":  33,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -7336,8 +7336,8 @@
                         }
                     ],
     "whatsNew":  {
-                     "title":  "Doll House \u0026 Kitchen!",
-                     "say":  "Yay! Two brand new dollhouse rooms and sixteen cute furniture and kitchen toys arrived! Tap Places to decorate!",
+                     "title":  "2.5D Doll House \u0026 Kitchen!",
+                     "say":  "Wow! Your Doll House rooms and Kitchen toys now shine with brand new 2.5D lighting and glossy colors!",
                      "items":  [
                                    "tower-princess-gown",
                                    "golden-sun-tiara",
@@ -7452,5 +7452,26 @@
                                ],
                      "background":  "wedding-stage"
                  }
-             ]
+             ],
+    "refreshFiles":  [
+                         "backgrounds/dollhouse-bedroom.svg",
+                         "backgrounds/dollhouse-kitchen.svg",
+                         "backgrounds/dollhouse-living-room.svg",
+                         "decorations/dollhouse-armchair.svg",
+                         "decorations/dollhouse-bookshelf.svg",
+                         "decorations/dollhouse-bunk-bed.svg",
+                         "decorations/dollhouse-cat-clock.svg",
+                         "decorations/dollhouse-flower-plant.svg",
+                         "decorations/dollhouse-night-lamp.svg",
+                         "decorations/dollhouse-study-desk.svg",
+                         "decorations/dollhouse-window-bench.svg",
+                         "decorations/kitchen-blender.svg",
+                         "decorations/kitchen-dining-table.svg",
+                         "decorations/kitchen-mixer.svg",
+                         "decorations/kitchen-pancake-stack.svg",
+                         "decorations/kitchen-pantry-shelf.svg",
+                         "decorations/kitchen-sink-counter.svg",
+                         "decorations/kitchen-teapot-set.svg",
+                         "decorations/kitchen-toaster.svg"
+                     ]
 }
