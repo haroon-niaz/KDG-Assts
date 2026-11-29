@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Side matha patti pearl chains -->
+  <path d="M98,82 Q122,52 150,52 Q178,52 202,82" fill="none" stroke="{{color}}" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="110" cy="68" r="3" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="128" cy="57" r="3" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="172" cy="57" r="3" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="190" cy="68" r="3" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1"/>
+  <!-- Center tikka chain & pendant -->
+  <line x1="150" y1="36" x2="150" y2="62" stroke="{{color}}" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="150" cy="68" r="8" fill="{{color}}" stroke="{{dark}}" stroke-width="1.8"/>
+  <circle cx="150" cy="68" r="4" fill="#EF4B5B"/>
+  <circle cx="150" cy="79" r="2.8" fill="#FFFFFF" stroke="{{dark}}" stroke-width="0.8"/>
+</svg>

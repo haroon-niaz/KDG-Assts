@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Puff sleeves -->
+  <ellipse cx="104" cy="188" rx="16" ry="16" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
+  <ellipse cx="196" cy="188" rx="16" ry="16" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
+  <!-- Grand celestial ball skirt -->
+  <path d="M112,272 L188,272 C226,334 252,438 256,530 Q230,544 204,530 Q177,544 150,530 Q123,544 96,530 Q70,544 44,530 C48,438 74,334 112,272 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Gold hem border -->
+  <path d="M46,518 Q70,532 96,518 Q123,532 150,518 Q177,532 204,518 Q230,532 254,518" fill="none" stroke="#F2C230" stroke-width="3" stroke-linecap="round"/>
+  <!-- Bodice -->
+  <path d="M114,168 Q150,186 186,168 L188,274 L112,274 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Gold waist sash -->
+  <path d="M112,262 L188,262 L188,276 L112,276 Z" fill="#F2C230" stroke="#A87A10" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Crescent moon & star on bodice -->
+  <path d="M154,204 A14,14 0 1,0 154,230 A10,10 0 1,1 154,204 Z" fill="#F2C230" stroke="#A87A10" stroke-width="1.2"/>
+  <!-- Golden stars on skirt -->
+  <path d="M106,360 L108,365 L113,365.5 L109.2,369 L110.4,374 L106,371.2 L101.6,374 L102.8,369 L99,365.5 L104,365 Z" fill="#F2C230"/>
+  <path d="M194,360 L196,365 L201,365.5 L197.2,369 L198.4,374 L194,371.2 L189.6,374 L190.8,369 L187,365.5 L192,365 Z" fill="#F2C230"/>
+  <path d="M150,420 L152.4,426 L158.6,426.6 L154,430.8 L155.4,437 L150,433.6 L144.6,437 L146,430.8 L141.4,426.6 L147.6,426 Z" fill="#F2C230"/>
+  <path d="M84,468 L86,473 L91,473.5 L87.2,477 L88.4,482 L84,479.2 L79.6,482 L80.8,477 L77,473.5 L82,473 Z" fill="#F2C230"/>
+  <path d="M216,468 L218,473 L223,473.5 L219.2,477 L220.4,482 L216,479.2 L211.6,482 L212.8,477 L209,473.5 L214,473 Z" fill="#F2C230"/>
+  <!-- White twinkle sparkles -->
+  <path d="M130,316 L131.2,319.8 L135,321 L131.2,322.2 L130,326 L128.8,322.2 L125,321 L128.8,319.8 Z" fill="#FFFFFF"/>
+  <path d="M170,316 L171.2,319.8 L175,321 L171.2,322.2 L170,326 L168.8,322.2 L165,321 L168.8,319.8 Z" fill="#FFFFFF"/>
+  <path d="M150,484 L151.4,488.6 L156,490 L151.4,491.4 L150,496 L148.6,491.4 L144,490 L148.6,488.6 Z" fill="#FFFFFF"/>
+</svg>

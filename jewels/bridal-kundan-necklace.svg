@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Upper choker strand -->
+  <path d="M126,158 Q150,174 174,158" fill="none" stroke="{{color}}" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="136" cy="165" r="3.5" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="150" cy="168" r="4" fill="#EF4B5B" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="164" cy="165" r="3.5" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1"/>
+  <!-- Lower rani-haar strand -->
+  <path d="M122,162 Q150,218 178,162" fill="none" stroke="{{color}}" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="130" cy="182" r="3.2" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="170" cy="182" r="3.2" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
+  <!-- Center kundan pendant -->
+  <polygon points="150,192 160,204 150,218 140,204" fill="{{color}}" stroke="{{dark}}" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="150" cy="204" r="4" fill="#2FAE7A"/>
+  <circle cx="150" cy="222" r="3" fill="#FFFFFF" stroke="{{dark}}" stroke-width="0.8"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Flared mermaid fin hem -->
+  <path d="M116,440 Q94,486 88,532 Q108,522 124,536 Q138,522 150,538 Q162,522 176,536 Q192,522 212,532 Q206,486 184,440 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Fitted mermaid skirt -->
+  <path d="M115,274 L185,274 C198,324 196,386 184,444 Q150,458 116,444 C104,386 102,324 115,274 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Scale arcs on skirt -->
+  <path d="M120,312 Q135,324 150,312 Q165,324 180,312" fill="none" stroke="{{light}}" stroke-width="2" stroke-linecap="round"/>
+  <path d="M116,348 Q133,360 150,348 Q167,360 184,348" fill="none" stroke="{{light}}" stroke-width="2" stroke-linecap="round"/>
+  <path d="M120,384 Q135,396 150,384 Q165,396 180,384" fill="none" stroke="{{light}}" stroke-width="2" stroke-linecap="round"/>
+  <path d="M124,418 Q137,428 150,418 Q163,428 176,418" fill="none" stroke="{{light}}" stroke-width="2" stroke-linecap="round"/>
+  <!-- Sweetheart bodice with thin straps -->
+  <path d="M122,168 L124,186 M178,168 L176,186" fill="none" stroke="{{dark}}" stroke-width="3" stroke-linecap="round"/>
+  <path d="M114,184 Q132,174 150,192 Q168,174 186,184 L185,274 L115,274 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Shell bodice highlight & pearl waist belt -->
+  <path d="M124,196 Q136,192 146,210 M176,196 Q164,192 154,210 M150,194 L150,214" fill="none" stroke="{{light}}" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="122" cy="274" r="4" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.2"/>
+  <circle cx="136" cy="274" r="4" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.2"/>
+  <circle cx="150" cy="274" r="4.5" fill="#F2C230" stroke="{{dark}}" stroke-width="1.2"/>
+  <circle cx="164" cy="274" r="4" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.2"/>
+  <circle cx="178" cy="274" r="4" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.2"/>
+  <!-- Sparkles -->
+  <path d="M132,326 L133.2,329.8 L137,331 L133.2,332.2 L132,336 L130.8,332.2 L127,331 L130.8,329.8 Z" fill="#FFFFFF"/>
+  <path d="M168,364 L169.2,367.8 L173,369 L169.2,370.2 L168,374 L166.8,370.2 L163,369 L166.8,367.8 Z" fill="#FFFFFF"/>
+  <path d="M150,486 L151.4,490.6 L156,492 L151.4,493.4 L150,498 L148.6,493.4 L144,492 L148.6,490.6 Z" fill="#FFFFFF"/>
+</svg>

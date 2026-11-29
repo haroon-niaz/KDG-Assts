@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Flutter sleeves -->
+  <ellipse cx="104" cy="186" rx="16" ry="12" fill="{{light}}" stroke="{{dark}}" stroke-width="2" transform="rotate(-20 104 186)"/>
+  <ellipse cx="196" cy="186" rx="16" ry="12" fill="{{light}}" stroke="{{dark}}" stroke-width="2" transform="rotate(20 196 186)"/>
+  <!-- Lower tulle skirt -->
+  <path d="M110,274 L190,274 C224,344 242,436 244,510 Q218,524 196,512 Q174,526 150,512 Q126,526 104,512 Q82,524 56,510 C58,436 76,344 110,274 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Upper petal overlay skirt -->
+  <path d="M112,274 L188,274 C208,318 220,356 222,386 Q196,404 174,386 Q150,406 126,386 Q104,404 78,386 C80,356 92,318 112,274 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Bodice -->
+  <path d="M114,170 Q150,188 186,170 L188,274 L112,274 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Waist sash & bow -->
+  <path d="M112,262 L188,262 L188,275 L112,275 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.8"/>
+  <path d="M150,268 L136,258 L136,278 Z M150,268 L164,258 L164,278 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="150" cy="268" r="4" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.5"/>
+  <!-- Butterfly accents on skirt -->
+  <g transform="translate(114 452) rotate(-12)">
+    <ellipse cx="-6" cy="-4" rx="6" ry="4.5" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="6" cy="-4" rx="6" ry="4.5" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="-5" cy="4" rx="4.5" ry="3.5" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="5" cy="4" rx="4.5" ry="3.5" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <rect x="-1.5" y="-6" width="3" height="12" rx="1.5" fill="{{dark}}"/>
+  </g>
+  <g transform="translate(184 440) rotate(14)">
+    <ellipse cx="-6" cy="-4" rx="6" ry="4.5" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="6" cy="-4" rx="6" ry="4.5" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="-5" cy="4" rx="4.5" ry="3.5" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="5" cy="4" rx="4.5" ry="3.5" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <rect x="-1.5" y="-6" width="3" height="12" rx="1.5" fill="{{dark}}"/>
+  </g>
+  <path d="M150,476 L151.4,480.6 L156,482 L151.4,483.4 L150,488 L148.6,483.4 L144,482 L148.6,480.6 Z" fill="#FFFFFF"/>
+</svg>

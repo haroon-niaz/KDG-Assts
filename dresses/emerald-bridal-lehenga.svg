@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Short bridal choli sleeves -->
+  <ellipse cx="106" cy="186" rx="14" ry="13" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
+  <ellipse cx="194" cy="186" rx="14" ry="13" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
+  <!-- Voluminous bridal lehenga skirt -->
+  <path d="M112,276 L188,276 C224,336 248,438 252,530 Q228,544 204,532 Q177,546 150,532 Q123,546 96,532 Q72,544 48,530 C52,438 76,336 112,276 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Gold zari panel lines & scalloped border -->
+  <path d="M126,282 L94,528 M150,282 L150,530 M174,282 L206,528" fill="none" stroke="#F2C230" stroke-width="2" opacity="0.8"/>
+  <path d="M52,512 Q74,526 96,512 Q123,526 150,512 Q177,526 204,512 Q226,526 248,512" fill="none" stroke="#F2C230" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="96" cy="500" r="3.5" fill="#FFFFFF"/>
+  <circle cx="150" cy="500" r="3.5" fill="#FFFFFF"/>
+  <circle cx="204" cy="500" r="3.5" fill="#FFFFFF"/>
+  <!-- Embroidered choli bodice (showing a peek of midriff or gold belt) -->
+  <path d="M114,170 Q150,188 186,170 L186,250 L114,250 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M120,178 Q150,196 180,178" fill="none" stroke="#F2C230" stroke-width="3" stroke-linecap="round"/>
+  <path d="M114,242 L186,242 L186,252 L114,252 Z" fill="#F2C230" stroke="#A87A10" stroke-width="1.2"/>
+  <!-- Gold kamarbandh waist belt -->
+  <path d="M112,270 L188,270 L188,282 L112,282 Z" fill="#F2C230" stroke="#A87A10" stroke-width="1.5"/>
+  <circle cx="150" cy="276" r="4.5" fill="#EF4B5B" stroke="#A87A10" stroke-width="1.2"/>
+</svg>

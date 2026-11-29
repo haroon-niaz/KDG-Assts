@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Scrub trousers -->
+  <path d="M114,274 L186,274 L192,516 L156,516 L150,356 L144,516 L108,516 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Waistband & drawstring -->
+  <rect x="113" y="274" width="74" height="14" rx="3" fill="{{dark}}" stroke="{{dark}}" stroke-width="2"/>
+  <path d="M146,282 Q140,296 144,308 M154,282 Q160,296 156,308" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <!-- Side cargo pocket -->
+  <rect x="162" y="346" width="20" height="28" rx="4" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5"/>
+</svg>

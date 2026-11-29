@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Left clog -->
+  <ellipse cx="122" cy="544" rx="22" ry="12" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5"/>
+  <path d="M104,548 L140,548" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="114" cy="540" r="2" fill="{{dark}}"/>
+  <circle cx="122" cy="538" r="2" fill="{{dark}}"/>
+  <circle cx="130" cy="540" r="2" fill="{{dark}}"/>
+  <!-- Right clog -->
+  <ellipse cx="178" cy="544" rx="22" ry="12" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5"/>
+  <path d="M160,548 L196,548" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="170" cy="540" r="2" fill="{{dark}}"/>
+  <circle cx="178" cy="538" r="2" fill="{{dark}}"/>
+  <circle cx="186" cy="540" r="2" fill="{{dark}}"/>
+</svg>

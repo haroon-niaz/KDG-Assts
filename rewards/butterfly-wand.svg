@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Ribbon streamers -->
+  <path d="M230,234 Q212,260 218,288" fill="none" stroke="{{light}}" stroke-width="4" stroke-linecap="round"/>
+  <path d="M230,234 Q248,262 242,292" fill="none" stroke="{{color}}" stroke-width="4" stroke-linecap="round"/>
+  <!-- Wand staff -->
+  <line x1="230" y1="226" x2="230" y2="346" stroke="#F2C230" stroke-width="5" stroke-linecap="round"/>
+  <line x1="230" y1="226" x2="230" y2="346" stroke="#A87A10" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Butterfly topper -->
+  <g transform="translate(230 208)">
+    <ellipse cx="-14" cy="-8" rx="14" ry="11" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(-18 -14 -8)"/>
+    <ellipse cx="14" cy="-8" rx="14" ry="11" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(18 14 -8)"/>
+    <ellipse cx="-11" cy="9" rx="10" ry="8" fill="{{light}}" stroke="{{dark}}" stroke-width="2" transform="rotate(15 -11 9)"/>
+    <ellipse cx="11" cy="9" rx="10" ry="8" fill="{{light}}" stroke="{{dark}}" stroke-width="2" transform="rotate(-15 11 9)"/>
+    <circle cx="-14" cy="-8" r="4" fill="#FFFFFF"/>
+    <circle cx="14" cy="-8" r="4" fill="#FFFFFF"/>
+    <rect x="-3" y="-12" width="6" height="24" rx="3" fill="#F2C230" stroke="#A87A10" stroke-width="1.5"/>
+    <circle cx="0" cy="-14" r="3.5" fill="#F2C230" stroke="#A87A10" stroke-width="1.5"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M204,186 L205.2,189.8 L209,191 L205.2,192.2 L204,196 L202.8,192.2 L199,191 L202.8,189.8 Z" fill="#FFFFFF"/>
+  <path d="M256,190 L257.2,193.8 L261,195 L257.2,196.2 L256,200 L254.8,196.2 L251,195 L254.8,193.8 Z" fill="#FFFFFF"/>
+</svg>

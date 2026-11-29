@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Temple arms & bridge -->
+  <line x1="100" y1="102" x2="110" y2="104" stroke="{{color}}" stroke-width="3" stroke-linecap="round"/>
+  <line x1="190" y1="104" x2="200" y2="102" stroke="{{color}}" stroke-width="3" stroke-linecap="round"/>
+  <path d="M144,104 Q150,99 156,104" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round"/>
+  <!-- Round lenses & frames -->
+  <circle cx="128" cy="104" r="17" fill="#FFFFFF" fill-opacity="0.22" stroke="{{color}}" stroke-width="3.5"/>
+  <circle cx="172" cy="104" r="17" fill="#FFFFFF" fill-opacity="0.22" stroke="{{color}}" stroke-width="3.5"/>
+  <!-- Subtle glass shine -->
+  <path d="M119,96 Q123,92 128,93" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M163,96 Q167,92 172,93" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+</svg>

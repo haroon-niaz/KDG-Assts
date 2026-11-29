@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- A-line summer skirt -->
+  <path d="M114,270 L186,270 C206,326 222,378 226,424 Q188,434 150,426 Q112,434 74,424 C78,378 94,326 114,270 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Soft pleat lines -->
+  <path d="M132,276 L112,422 M150,276 L150,424 M168,276 L188,422" fill="none" stroke="{{light}}" stroke-width="2" stroke-linecap="round"/>
+  <!-- Sundress bodice & straps -->
+  <path d="M118,168 L130,168 L132,190 L116,190 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M170,168 L182,168 L184,190 L168,190 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M114,186 Q150,202 186,186 L186,270 L114,270 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Waist ribbon -->
+  <path d="M113,262 L187,262 L187,274 L113,274 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Sunflower emblem on skirt -->
+  <g transform="translate(150 356)">
+    <ellipse cx="0" cy="-14" rx="4.5" ry="9" fill="#FFD84D" stroke="#B87A14" stroke-width="1.2"/>
+    <ellipse cx="0" cy="14" rx="4.5" ry="9" fill="#FFD84D" stroke="#B87A14" stroke-width="1.2"/>
+    <ellipse cx="-14" cy="0" rx="9" ry="4.5" fill="#FFD84D" stroke="#B87A14" stroke-width="1.2"/>
+    <ellipse cx="14" cy="0" rx="9" ry="4.5" fill="#FFD84D" stroke="#B87A14" stroke-width="1.2"/>
+    <ellipse cx="-10" cy="-10" rx="4.5" ry="8.5" fill="#FFD84D" stroke="#B87A14" stroke-width="1.2" transform="rotate(-45 -10 -10)"/>
+    <ellipse cx="10" cy="-10" rx="4.5" ry="8.5" fill="#FFD84D" stroke="#B87A14" stroke-width="1.2" transform="rotate(45 10 -10)"/>
+    <ellipse cx="-10" cy="10" rx="4.5" ry="8.5" fill="#FFD84D" stroke="#B87A14" stroke-width="1.2" transform="rotate(45 -10 10)"/>
+    <ellipse cx="10" cy="10" rx="4.5" ry="8.5" fill="#FFD84D" stroke="#B87A14" stroke-width="1.2" transform="rotate(-45 10 10)"/>
+    <circle cx="0" cy="0" r="7.5" fill="#8C5327" stroke="#5A3314" stroke-width="1.5"/>
+  </g>
+  <!-- Small white daisies near hem -->
+  <circle cx="104" cy="402" r="4" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="104" cy="402" r="1.5" fill="#FFD84D"/>
+  <circle cx="196" cy="402" r="4" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="196" cy="402" r="1.5" fill="#FFD84D"/>
+</svg>

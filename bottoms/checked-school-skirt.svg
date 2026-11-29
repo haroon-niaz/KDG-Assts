@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Pleated A-line skirt -->
+  <path d="M112,276 L188,276 L204,390 Q150,400 96,390 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Tartan horizontal & vertical stripes -->
+  <path d="M104,334 L196,334 M100,364 L200,364" fill="none" stroke="{{light}}" stroke-width="3" opacity="0.85"/>
+  <path d="M128,288 L116,390 M150,288 L150,394 M172,288 L184,390" fill="none" stroke="{{dark}}" stroke-width="2" stroke-linecap="round"/>
+  <path d="M138,288 L130,392 M162,288 L170,392" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.7" stroke-linecap="round"/>
+  <!-- Waistband -->
+  <rect x="111" y="274" width="78" height="14" rx="3" fill="{{dark}}" stroke="{{dark}}" stroke-width="2"/>
+  <rect x="144" y="276" width="12" height="10" rx="2" fill="#F2C230"/>
+</svg>

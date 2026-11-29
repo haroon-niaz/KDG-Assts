@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 24,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -4190,6 +4190,186 @@
       "colors": [
         "navy"
       ]
+    },
+    {
+      "id": "mermaid-sparkle-dress",
+      "name": "mermaid sparkle dress",
+      "slot": "dress",
+      "file": "dresses/mermaid-sparkle-dress.svg",
+      "bounds": [
+        88,
+        168,
+        212,
+        540
+      ],
+      "colors": [
+        "turquoise",
+        "pink",
+        "lilac",
+        "purple",
+        "sky",
+        "mint"
+      ]
+    },
+    {
+      "id": "sunflower-summer-dress",
+      "name": "sunflower summer dress",
+      "slot": "dress",
+      "file": "dresses/sunflower-summer-dress.svg",
+      "bounds": [
+        72,
+        168,
+        228,
+        430
+      ],
+      "colors": [
+        "yellow",
+        "sky",
+        "pink",
+        "mint",
+        "white",
+        "coral"
+      ]
+    },
+    {
+      "id": "butterfly-garden-gown",
+      "name": "butterfly garden gown",
+      "slot": "dress",
+      "file": "dresses/butterfly-garden-gown.svg",
+      "bounds": [
+        54,
+        166,
+        246,
+        520
+      ],
+      "colors": [
+        "lilac",
+        "pink",
+        "sky",
+        "mint",
+        "peach",
+        "yellow"
+      ]
+    },
+    {
+      "id": "varsity-cardigan",
+      "name": "varsity cardigan",
+      "slot": "top",
+      "file": "tops/varsity-cardigan.svg",
+      "bounds": [68, 162, 232, 316],
+      "colors": ["navy", "maroon", "emerald", "pink", "purple"]
+    },
+    {
+      "id": "checked-school-skirt",
+      "name": "checked school skirt",
+      "slot": "bottom",
+      "file": "bottoms/checked-school-skirt.svg",
+      "bounds": [96, 274, 204, 396],
+      "colors": ["navy", "maroon", "emerald", "red", "purple"]
+    },
+    {
+      "id": "scholar-beret",
+      "name": "scholar beret",
+      "slot": "hat",
+      "file": "hats/scholar-beret.svg",
+      "bounds": [94, 16, 206, 68],
+      "colors": ["maroon", "navy", "emerald", "purple", "pink"]
+    },
+    {
+      "id": "study-notebook-set",
+      "name": "study notebook",
+      "slot": "bag",
+      "file": "bags/study-notebook-set.svg",
+      "bounds": [198, 258, 264, 344],
+      "colors": ["blue", "pink", "purple", "mint", "yellow"]
+    },
+    {
+      "id": "round-study-glasses",
+      "name": "round study glasses",
+      "slot": "glasses",
+      "file": "glasses/round-study-glasses.svg",
+      "bounds": [98, 86, 202, 124],
+      "colors": ["black", "gold", "brown", "pink", "blue"]
+    },
+    {
+      "id": "lab-coat-blazer",
+      "name": "lab coat blazer",
+      "slot": "top",
+      "file": "tops/lab-coat-blazer.svg",
+      "bounds": [68, 162, 232, 344],
+      "colors": ["white", "sky", "mint", "pink", "lilac"]
+    },
+    {
+      "id": "medical-scrub-pants",
+      "name": "medical scrub pants",
+      "slot": "bottom",
+      "file": "bottoms/medical-scrub-pants.svg",
+      "bounds": [106, 274, 194, 520],
+      "colors": ["teal", "sky", "mint", "navy", "pink"]
+    },
+    {
+      "id": "doctor-head-mirror",
+      "name": "doctor head mirror",
+      "slot": "hat",
+      "file": "hats/doctor-head-mirror.svg",
+      "bounds": [94, 26, 206, 80],
+      "colors": ["silver", "sky", "black", "blue", "teal"]
+    },
+    {
+      "id": "doctor-medicine-kit",
+      "name": "doctor medicine kit",
+      "slot": "bag",
+      "file": "bags/doctor-medicine-kit.svg",
+      "bounds": [198, 266, 264, 332],
+      "colors": ["white", "red", "sky", "pink", "mint"]
+    },
+    {
+      "id": "hospital-clogs",
+      "name": "hospital clogs",
+      "slot": "shoes",
+      "file": "shoes/hospital-clogs.svg",
+      "bounds": [98, 524, 202, 560],
+      "colors": ["sky", "white", "mint", "pink", "navy"]
+    },
+    {
+      "id": "emerald-bridal-lehenga",
+      "name": "emerald bridal lehenga",
+      "slot": "dress",
+      "file": "dresses/emerald-bridal-lehenga.svg",
+      "bounds": [48, 166, 252, 544],
+      "colors": ["emerald", "maroon", "red", "pink", "purple"]
+    },
+    {
+      "id": "bridal-matha-patti",
+      "name": "bridal matha patti",
+      "slot": "forehead",
+      "file": "hats/bridal-matha-patti.svg",
+      "bounds": [94, 34, 206, 88],
+      "colors": ["gold", "silver", "rose", "emerald"]
+    },
+    {
+      "id": "bridal-kundan-necklace",
+      "name": "bridal kundan necklace",
+      "slot": "necklace",
+      "file": "jewels/bridal-kundan-necklace.svg",
+      "bounds": [116, 152, 184, 226],
+      "colors": ["gold", "silver", "emerald", "maroon"]
+    },
+    {
+      "id": "bridal-kalire-bangles",
+      "name": "bridal kalire bangles",
+      "slot": "bangles",
+      "file": "bags/bridal-kalire-bangles.svg",
+      "bounds": [64, 290, 236, 358],
+      "colors": ["gold", "red", "pink", "emerald"]
+    },
+    {
+      "id": "bridal-flower-gajra",
+      "name": "bridal flower gajra",
+      "slot": "hat",
+      "file": "hats/bridal-flower-gajra.svg",
+      "bounds": [92, 18, 208, 72],
+      "colors": ["white", "pink", "yellow", "coral"]
     }
   ],
   "hairStyles": [
@@ -4711,6 +4891,66 @@
         "blue",
         "emerald",
         "pink"
+      ]
+    },
+    {
+      "stars": 115,
+      "id": "butterfly-wand",
+      "name": "butterfly wand",
+      "slot": "bag",
+      "file": "rewards/butterfly-wand.svg",
+      "bounds": [
+        196,
+        178,
+        266,
+        350
+      ],
+      "colors": [
+        "pink",
+        "lilac",
+        "gold",
+        "turquoise",
+        "sky"
+      ]
+    },
+    {
+      "stars": 130,
+      "id": "fairy-flower-crown",
+      "name": "fairy flower crown",
+      "slot": "hat",
+      "file": "rewards/fairy-flower-crown.svg",
+      "bounds": [
+        90,
+        4,
+        210,
+        76
+      ],
+      "colors": [
+        "pink",
+        "yellow",
+        "lilac",
+        "mint",
+        "coral"
+      ]
+    },
+    {
+      "stars": 150,
+      "id": "celestial-princess-gown",
+      "name": "celestial princess gown",
+      "slot": "dress",
+      "file": "rewards/celestial-princess-gown.svg",
+      "bounds": [
+        44,
+        164,
+        256,
+        544
+      ],
+      "colors": [
+        "navy",
+        "purple",
+        "blue",
+        "pink",
+        "emerald"
       ]
     }
   ],

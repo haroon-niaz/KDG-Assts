@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Sleeves -->
+  <path d="M114,170 L74,296 L94,304 L120,206 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M186,170 L226,296 L206,304 L180,206 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Inner scrub shirt -->
+  <path d="M130,168 L170,168 L170,222 L130,222 Z" fill="#4FA3F7" stroke="{{dark}}" stroke-width="2"/>
+  <!-- Lab coat body -->
+  <path d="M114,168 L134,168 L150,214 L166,168 L186,168 L192,340 L108,340 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Lapels -->
+  <polygon points="134,168 150,214 126,204" fill="{{light}}" stroke="{{dark}}" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="166,168 150,214 174,204" fill="{{light}}" stroke="{{dark}}" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Center seam & buttons -->
+  <line x1="150" y1="214" x2="150" y2="340" stroke="{{dark}}" stroke-width="1.8"/>
+  <circle cx="150" cy="238" r="3" fill="{{dark}}"/>
+  <circle cx="150" cy="268" r="3" fill="{{dark}}"/>
+  <circle cx="150" cy="298" r="3" fill="{{dark}}"/>
+  <!-- Chest pocket with pen & red cross -->
+  <rect x="160" y="218" width="20" height="22" rx="3" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5"/>
+  <line x1="166" y1="212" x2="166" y2="220" stroke="#4FA3F7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M126,222 L132,222 L132,226 L136,226 L136,232 L132,232 L132,236 L126,236 L126,232 L122,232 L122,226 L126,226 Z" fill="#EF4B5B"/>
+</svg>
