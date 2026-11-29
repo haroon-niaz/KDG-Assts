@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Bridge & arms -->
+  <line x1="98" y1="102" x2="108" y2="104" stroke="{{dark}}" stroke-width="3" stroke-linecap="round"/>
+  <line x1="192" y1="104" x2="202" y2="102" stroke="{{dark}}" stroke-width="3" stroke-linecap="round"/>
+  <path d="M144,104 Q150,100 156,104" fill="none" stroke="{{dark}}" stroke-width="3" stroke-linecap="round"/>
+  <!-- Left star frame -->
+  <polygon points="128,84 133,96 146,97 136,106 139,119 128,112 117,119 120,106 110,97 123,96" fill="{{light}}" fill-opacity="0.45" stroke="{{color}}" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Right star frame -->
+  <polygon points="172,84 177,96 190,97 180,106 183,119 172,112 161,119 164,106 154,97 167,96" fill="{{light}}" fill-opacity="0.45" stroke="{{color}}" stroke-width="3" stroke-linejoin="round"/>
+</svg>

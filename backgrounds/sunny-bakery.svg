@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <!-- Bakery cream wall & pink-and-white checkered floor -->
+  <rect x="0" y="0" width="600" height="780" fill="#FFF4EC"/>
+  <rect x="0" y="780" width="600" height="220" fill="#FFE0EE"/>
+  <path d="M0,840 L600,840 M0,910 L600,910 M100,780 L100,1000 M200,780 L200,1000 M300,780 L300,1000 M400,780 L400,1000 M500,780 L500,1000" stroke="#F6BDD6" stroke-width="3"/>
+  <!-- Striped pink awning across top -->
+  <rect x="0" y="0" width="75" height="96" fill="#FF7EB6"/>
+  <rect x="75" y="0" width="75" height="96" fill="#FFFFFF"/>
+  <rect x="150" y="0" width="75" height="96" fill="#FF7EB6"/>
+  <rect x="225" y="0" width="75" height="96" fill="#FFFFFF"/>
+  <rect x="300" y="0" width="75" height="96" fill="#FF7EB6"/>
+  <rect x="375" y="0" width="75" height="96" fill="#FFFFFF"/>
+  <rect x="450" y="0" width="75" height="96" fill="#FF7EB6"/>
+  <rect x="525" y="0" width="75" height="96" fill="#FFFFFF"/>
+  <!-- Scalloped awning edge -->
+  <circle cx="37.5" cy="96" r="37.5" fill="#FF7EB6"/>
+  <circle cx="112.5" cy="96" r="37.5" fill="#FFFFFF"/>
+  <circle cx="187.5" cy="96" r="37.5" fill="#FF7EB6"/>
+  <circle cx="262.5" cy="96" r="37.5" fill="#FFFFFF"/>
+  <circle cx="337.5" cy="96" r="37.5" fill="#FF7EB6"/>
+  <circle cx="412.5" cy="96" r="37.5" fill="#FFFFFF"/>
+  <circle cx="487.5" cy="96" r="37.5" fill="#FF7EB6"/>
+  <circle cx="562.5" cy="96" r="37.5" fill="#FFFFFF"/>
+  <!-- Left bakery shelf & cupcakes -->
+  <rect x="26" y="290" width="136" height="16" rx="6" fill="#D99B66"/>
+  <rect x="44" y="256" width="28" height="34" rx="5" fill="#FF8FC7"/>
+  <circle cx="58" cy="250" r="16" fill="#FFFDF9" stroke="#F3C6DC" stroke-width="2"/>
+  <circle cx="58" cy="236" r="5" fill="#EF4B5B"/>
+  <rect x="104" y="256" width="28" height="34" rx="5" fill="#7FD8BE"/>
+  <circle cx="118" cy="250" r="16" fill="#FFE27A" stroke="#E8B828" stroke-width="2"/>
+  <circle cx="118" cy="236" r="5" fill="#EF4B5B"/>
+  <!-- Right bakery counter & cake dome -->
+  <rect x="438" y="610" width="142" height="170" rx="10" fill="#FF9FC8" stroke="#E0689D" stroke-width="5"/>
+  <rect x="430" y="596" width="158" height="22" rx="8" fill="#FFFFFF" stroke="#E0689D" stroke-width="4"/>
+  <rect x="476" y="556" width="66" height="40" rx="6" fill="#FFE27A" stroke="#D99B66" stroke-width="3"/>
+  <path d="M476,566 Q492,580 509,566 Q526,580 542,566" fill="none" stroke="#FF5FA2" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="509" cy="548" r="7" fill="#EF4B5B"/>
+</svg>

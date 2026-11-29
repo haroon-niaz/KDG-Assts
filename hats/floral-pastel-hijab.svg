@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Soft hijab wrap framing face and draping over shoulders -->
+  <path d="M150,40 C102,40 84,82 86,128 C88,162 104,190 122,202 Q150,214 178,202 C196,190 212,162 214,128 C216,82 198,40 150,40 Z M150,56 C182,56 196,82 194,116 C192,146 174,160 150,160 C126,160 108,146 106,116 C104,82 118,56 150,56 Z" fill="{{color}}" fill-rule="evenodd" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Soft drape fold across chest -->
+  <path d="M104,166 Q150,186 196,166" fill="none" stroke="{{light}}" stroke-width="3" stroke-linecap="round"/>
+  <!-- Cute floral pin on side -->
+  <g transform="translate(198 118)">
+    <circle cx="0" cy="-6" r="4.5" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
+    <circle cx="6" cy="0" r="4.5" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
+    <circle cx="0" cy="6" r="4.5" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
+    <circle cx="-6" cy="0" r="4.5" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
+    <circle cx="0" cy="0" r="3.5" fill="#FFD84D"/>
+  </g>
+</svg>

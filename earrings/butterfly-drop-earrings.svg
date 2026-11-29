@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Left butterfly earring (ear at x~96, y~106) -->
+  <line x1="96" y1="112" x2="96" y2="122" stroke="#F2C230" stroke-width="2"/>
+  <g transform="translate(96 128)">
+    <ellipse cx="-5" cy="-3" rx="5" ry="4" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="5" cy="-3" rx="5" ry="4" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="-4" cy="3" rx="3.5" ry="3" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="4" cy="3" rx="3.5" ry="3" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="2" fill="#F2C230"/>
+  </g>
+  <!-- Right butterfly earring (ear at x~204, y~106) -->
+  <line x1="204" y1="112" x2="204" y2="122" stroke="#F2C230" stroke-width="2"/>
+  <g transform="translate(204 128)">
+    <ellipse cx="-5" cy="-3" rx="5" ry="4" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="5" cy="-3" rx="5" ry="4" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="-4" cy="3" rx="3.5" ry="3" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="4" cy="3" rx="3.5" ry="3" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="2" fill="#F2C230"/>
+  </g>
+</svg>

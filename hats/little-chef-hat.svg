@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Puffy chef hat clouds -->
+  <circle cx="116" cy="28" r="20" fill="{{color}}" stroke="{{dark}}" stroke-width="2.2"/>
+  <circle cx="150" cy="20" r="22" fill="{{color}}" stroke="{{dark}}" stroke-width="2.2"/>
+  <circle cx="184" cy="28" r="20" fill="{{color}}" stroke="{{dark}}" stroke-width="2.2"/>
+  <!-- Chef hat band -->
+  <rect x="108" y="34" width="84" height="28" rx="6" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5"/>
+  <line x1="112" y1="50" x2="188" y2="50" stroke="{{light}}" stroke-width="4" stroke-linecap="round"/>
+  <!-- Cute pink heart badge on band -->
+  <path d="M150,55 C142,49 144,41 150,46 C156,41 158,49 150,55 Z" fill="#FF5FA2"/>
+</svg>

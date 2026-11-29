@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Wooden artist palette -->
+  <path d="M202,312 C200,290 222,276 244,280 C264,284 268,308 258,324 C250,336 232,334 230,322 C228,314 218,326 208,324 C202,322 202,316 202,312 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Paint blobs -->
+  <circle cx="216" cy="298" r="5" fill="#EF4B5B"/>
+  <circle cx="230" cy="290" r="5" fill="#FFD84D"/>
+  <circle cx="246" cy="292" r="5" fill="#4FA3F7"/>
+  <circle cx="254" cy="306" r="5" fill="#6CCB5F"/>
+  <circle cx="246" cy="320" r="5" fill="#A674E8"/>
+  <!-- Paintbrush tucked across -->
+  <line x1="210" y1="334" x2="254" y2="268" stroke="#9B6A43" stroke-width="4" stroke-linecap="round"/>
+  <path d="M252,271 L262,258 Q264,268 256,274 Z" fill="#FF5FA2" stroke="#B83E7A" stroke-width="1.2"/>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -4370,6 +4370,54 @@
       "file": "hats/bridal-flower-gajra.svg",
       "bounds": [92, 18, 208, 72],
       "colors": ["white", "pink", "yellow", "coral"]
+    },
+    {
+      "id": "floral-pastel-hijab",
+      "name": "floral hijab",
+      "slot": "hijab",
+      "file": "hats/floral-pastel-hijab.svg",
+      "bounds": [82, 38, 218, 214],
+      "colors": ["pink", "mint", "lilac", "sky", "peach", "white"]
+    },
+    {
+      "id": "star-sparkle-glasses",
+      "name": "star sparkle glasses",
+      "slot": "glasses",
+      "file": "glasses/star-sparkle-glasses.svg",
+      "bounds": [96, 82, 204, 122],
+      "colors": ["pink", "gold", "purple", "turquoise", "blue"]
+    },
+    {
+      "id": "butterfly-drop-earrings",
+      "name": "butterfly earrings",
+      "slot": "earrings",
+      "file": "earrings/butterfly-drop-earrings.svg",
+      "bounds": [88, 110, 212, 136],
+      "colors": ["pink", "purple", "sky", "yellow", "mint"]
+    },
+    {
+      "id": "little-chef-hat",
+      "name": "chef hat",
+      "slot": "hat",
+      "file": "hats/little-chef-hat.svg",
+      "bounds": [94, 0, 206, 64],
+      "colors": ["white", "pink", "sky", "yellow", "mint"]
+    },
+    {
+      "id": "doctor-teddy-patient",
+      "name": "teddy patient",
+      "slot": "bag",
+      "file": "bags/doctor-teddy-patient.svg",
+      "bounds": [198, 264, 258, 348],
+      "colors": ["brown", "pink", "peach", "white", "sky"]
+    },
+    {
+      "id": "artist-paintbrush-palette",
+      "name": "paint palette",
+      "slot": "bag",
+      "file": "bags/artist-paintbrush-palette.svg",
+      "bounds": [198, 256, 268, 340],
+      "colors": ["khaki", "pink", "sky", "mint", "white"]
     }
   ],
   "hairStyles": [
@@ -5442,6 +5490,99 @@
         }
       ],
       "cheer": "What a radiant bride! Happy wedding!"
+    },
+    {
+      "id": "blue-day",
+      "icon": "color",
+      "weather": "sparkle",
+      "say": "It's blue day! Can you dress her in blue?",
+      "goals": [
+        {
+          "slots": ["dress", "top", "bottom"],
+          "colors": ["blue", "sky", "navy"],
+          "hint": "Something blue to wear! Tap it to change its color."
+        },
+        {
+          "slots": ["shoes"],
+          "colors": ["blue", "sky", "navy"],
+          "hint": "Blue shoes! Tap the shoes on the doll to change their color."
+        }
+      ],
+      "cheer": "Blue like the sky! Wonderful!"
+    },
+    {
+      "id": "green-day",
+      "icon": "garden",
+      "weather": "sun",
+      "say": "It's green day! Can you dress her in green?",
+      "goals": [
+        {
+          "slots": ["dress", "top", "bottom"],
+          "colors": ["green", "emerald", "mint"],
+          "hint": "Something green to wear! Tap it to change its color."
+        },
+        {
+          "slots": ["shoes"],
+          "colors": ["green", "emerald", "mint"],
+          "hint": "Green shoes!"
+        }
+      ],
+      "cheer": "Green like fresh leaves! Awesome!"
+    },
+    {
+      "id": "pink-day",
+      "icon": "heart",
+      "weather": "hearts",
+      "say": "It's pink day! Let's wear pretty pink!",
+      "goals": [
+        {
+          "slots": ["dress", "top", "bottom"],
+          "colors": ["pink", "rose"],
+          "hint": "Something pink to wear!"
+        },
+        {
+          "slots": ["hat", "bag", "shoes"],
+          "colors": ["pink", "rose"],
+          "hint": "Pink shoes, a pink hat, or a pink bag!"
+        }
+      ],
+      "cheer": "Pretty in pink! Great job!"
+    },
+    {
+      "id": "purple-day",
+      "icon": "magic",
+      "weather": "sparkle",
+      "say": "It's purple day! Can you dress her in purple?",
+      "goals": [
+        {
+          "slots": ["dress", "top", "bottom"],
+          "colors": ["purple", "lilac"],
+          "hint": "Something purple or lilac to wear!"
+        },
+        {
+          "slots": ["shoes", "hat", "glasses"],
+          "colors": ["purple", "lilac"],
+          "hint": "Purple shoes, a purple hat, or purple glasses!"
+        }
+      ],
+      "cheer": "Magical purple! Superstar!"
+    },
+    {
+      "id": "little-chef",
+      "icon": "birthday",
+      "weather": "confetti",
+      "say": "Let's bake cupcakes! Dress her like a little chef!",
+      "goals": [
+        {
+          "items": ["little-chef-dress"],
+          "hint": "Put on the little chef dress!"
+        },
+        {
+          "items": ["little-chef-hat"],
+          "hint": "A puffy chef hat for baking!"
+        }
+      ],
+      "cheer": "Yummy cupcakes! Best chef ever!"
     }
   ],
   "habits": [
@@ -5580,6 +5721,54 @@
         }
       ],
       "cheer": "Yum! What good manners!"
+    },
+    {
+      "id": "pack-school-bag",
+      "icon": "school_bag",
+      "say": "Let's pack our school bag!",
+      "steps": [
+        { "icon": "book", "say": "Put your books inside." },
+        { "icon": "food", "say": "Pack your yummy lunch box." },
+        { "icon": "drink", "say": "Add your water bottle." },
+        { "icon": "school_bag", "say": "Zip up your school bag!" }
+      ],
+      "cheer": "All packed and ready for school!"
+    },
+    {
+      "id": "tidy-toys",
+      "icon": "toys",
+      "say": "Playtime is over! Let's tidy up!",
+      "steps": [
+        { "icon": "toys", "say": "Put your toys back in the box." },
+        { "icon": "book", "say": "Place your books on the shelf." },
+        { "icon": "clean_hands", "say": "Wash your hands." },
+        { "icon": "smile", "say": "Enjoy your neat room!" }
+      ],
+      "cheer": "What a tidy helper!"
+    },
+    {
+      "id": "sharing-friends",
+      "icon": "heart",
+      "say": "Let's play nicely with friends!",
+      "steps": [
+        { "icon": "wave", "say": "Say hello to your friend." },
+        { "icon": "toys", "say": "Share your toys and take turns." },
+        { "icon": "smile", "say": "Play happily together." },
+        { "icon": "heart", "say": "Say thank you!" }
+      ],
+      "cheer": "Sharing is caring! Best friend!"
+    },
+    {
+      "id": "doctor-visit",
+      "icon": "star",
+      "say": "Time for a friendly doctor checkup!",
+      "steps": [
+        { "icon": "wave", "say": "Say hello to the doctor." },
+        { "icon": "smile", "say": "Sit calmly and smile." },
+        { "icon": "heart", "say": "Let the doctor listen to your heart." },
+        { "icon": "star", "say": "Get your brave star sticker!" }
+      ],
+      "cheer": "So brave and healthy!"
     }
   ],
   "tracingWords": {
@@ -5755,6 +5944,21 @@
       "id": "school-building",
       "name": "School building",
       "file": "backgrounds/school-building.svg"
+    },
+    {
+      "id": "doctor-clinic",
+      "name": "Doctor clinic",
+      "file": "backgrounds/doctor-clinic.svg"
+    },
+    {
+      "id": "sunny-bakery",
+      "name": "Sunny bakery",
+      "file": "backgrounds/sunny-bakery.svg"
+    },
+    {
+      "id": "starry-space",
+      "name": "Starry space",
+      "file": "backgrounds/starry-space.svg"
     }
   ],
   "faceStickers": [
@@ -5990,5 +6194,35 @@
       "name": "Clock",
       "file": "decorations/wall-clock.svg"
     }
-  ]
+  ],
+  "whatsNew": {
+    "title": "New Play & Learn Pack!",
+    "say": "Hooray! New places, cute accessories, color days, and good habits arrived!",
+    "items": [
+      "floral-pastel-hijab",
+      "star-sparkle-glasses",
+      "butterfly-drop-earrings",
+      "little-chef-hat",
+      "doctor-teddy-patient",
+      "artist-paintbrush-palette"
+    ],
+    "backgrounds": [
+      "doctor-clinic",
+      "sunny-bakery",
+      "starry-space"
+    ],
+    "challenges": [
+      "blue-day",
+      "green-day",
+      "pink-day",
+      "purple-day",
+      "little-chef"
+    ],
+    "habits": [
+      "pack-school-bag",
+      "tidy-toys",
+      "sharing-friends",
+      "doctor-visit"
+    ]
+  }
 }
