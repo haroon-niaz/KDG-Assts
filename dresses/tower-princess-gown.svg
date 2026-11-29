@@ -1,32 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <!-- Fitted sheer 3/4 lower sleeves with white lace cuffs -->
-  <path d="M104,196 L82,276 L98,282 L116,204 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M196,196 L218,276 L202,282 L184,204 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M81,275 L99,281" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
-  <path d="M219,275 L201,281" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
-  <!-- Puffy striped upper sleeves -->
-  <ellipse cx="102" cy="188" rx="17" ry="18" fill="{{color}}" stroke="{{dark}}" stroke-width="2.2"/>
-  <path d="M96,172 Q94,188 96,204 M104,171 Q104,188 104,205" fill="none" stroke="{{light}}" stroke-width="3" stroke-linecap="round"/>
-  <ellipse cx="198" cy="188" rx="17" ry="18" fill="{{color}}" stroke="{{dark}}" stroke-width="2.2"/>
-  <path d="M196,171 Q196,188 196,205 M204,172 Q206,188 204,204" fill="none" stroke="{{light}}" stroke-width="3" stroke-linecap="round"/>
-  <!-- Flowing A-line floor-length lilac skirt -->
-  <path d="M114,270 L186,270 C216,336 244,442 252,532 Q202,546 150,536 Q98,546 48,532 C56,442 84,336 114,270 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
-  <!-- White lace ruffle trim along hem -->
-  <path d="M48,532 Q60,542 72,534 Q84,544 96,536 Q108,546 120,536 Q135,546 150,536 Q165,546 180,536 Q192,546 204,536 Q216,544 228,534 Q240,542 252,532" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
-  <!-- Center lighter satin panel & golden vine borders -->
-  <path d="M134,274 L166,274 L196,534 Q150,542 104,534 Z" fill="{{light}}" opacity="0.45"/>
-  <path d="M132,278 Q112,406 96,530" fill="none" stroke="#E8C27A" stroke-width="3" stroke-linecap="round"/>
-  <path d="M168,278 Q188,406 204,530" fill="none" stroke="#E8C27A" stroke-width="3" stroke-linecap="round"/>
-  <!-- Subtle gold floral dots along side panels -->
-  <circle cx="116" cy="360" r="3" fill="#F2D28B"/>
-  <circle cx="106" cy="436" r="3" fill="#F2D28B"/>
-  <circle cx="96" cy="506" r="3" fill="#F2D28B"/>
-  <circle cx="184" cy="360" r="3" fill="#F2D28B"/>
-  <circle cx="194" cy="436" r="3" fill="#F2D28B"/>
-  <circle cx="204" cy="506" r="3" fill="#F2D28B"/>
-  <!-- Pointed corset bodice -->
-  <path d="M114,172 Q134,184 150,188 Q166,184 186,172 L186,266 L150,286 L114,266 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
-  <!-- Pink criss-cross corset lacing & bow -->
-  <path d="M141,196 L159,208 M159,196 L141,208 M141,214 L159,226 M159,214 L141,226 M141,232 L159,244 M159,232 L141,244 M142,250 L158,262 M158,250 L142,262" fill="none" stroke="#E8577E" stroke-width="2" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="tpSkirt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{{dark}}"/>
+      <stop offset="22%" stop-color="{{color}}"/>
+      <stop offset="50%" stop-color="{{light}}"/>
+      <stop offset="78%" stop-color="{{color}}"/>
+      <stop offset="100%" stop-color="{{dark}}"/>
+    </linearGradient>
+    <linearGradient id="tpBodice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="{{light}}"/>
+      <stop offset="60%" stop-color="{{color}}"/>
+      <stop offset="100%" stop-color="{{dark}}"/>
+    </linearGradient>
+    <radialGradient id="tpPuff" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="{{light}}"/>
+      <stop offset="60%" stop-color="{{color}}"/>
+      <stop offset="100%" stop-color="{{dark}}"/>
+    </radialGradient>
+    <linearGradient id="tpWaistShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="{{dark}}" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="{{dark}}" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Sheer 3/4 sleeves with satin shading & lace cuffs -->
+  <path d="M104,196 L82,276 L98,282 L116,204 Z" fill="url(#tpBodice)" opacity="0.88" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M196,196 L218,276 L202,282 L184,204 Z" fill="url(#tpBodice)" opacity="0.88" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M81,275 L99,281 M219,275 L201,281" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- 3D shaded puff sleeves -->
+  <ellipse cx="102" cy="188" rx="17" ry="18" fill="url(#tpPuff)" stroke="{{dark}}" stroke-width="2.2"/>
+  <path d="M96,172 Q94,188 96,204 M104,171 Q104,188 104,205" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="198" cy="188" rx="17" ry="18" fill="url(#tpPuff)" stroke="{{dark}}" stroke-width="2.2"/>
+  <path d="M196,171 Q196,188 196,205 M204,172 Q206,188 204,204" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <!-- 2.5D satin A-line floor-length skirt -->
+  <path d="M114,270 L186,270 C216,336 244,442 252,532 Q202,546 150,536 Q98,546 48,532 C56,442 84,336 114,270 Z" fill="url(#tpSkirt)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Soft fabric pleat shadows & sheen folds -->
+  <path d="M118,276 C96,360 78,448 70,530" fill="none" stroke="{{dark}}" stroke-width="5" opacity="0.22" stroke-linecap="round"/>
+  <path d="M182,276 C204,360 222,448 230,530" fill="none" stroke="{{dark}}" stroke-width="5" opacity="0.22" stroke-linecap="round"/>
+  <path d="M150,286 L150,532" fill="none" stroke="#FFFFFF" stroke-width="8" opacity="0.22" stroke-linecap="round"/>
+  <!-- Under-bodice waist shadow -->
+  <path d="M112,270 L188,270 L194,308 Q150,322 106,308 Z" fill="url(#tpWaistShadow)"/>
+  <!-- Center satin panel & golden vine borders -->
+  <path d="M134,274 L166,274 L196,534 Q150,542 104,534 Z" fill="#FFFFFF" opacity="0.22"/>
+  <path d="M132,278 Q112,406 96,530 M168,278 Q188,406 204,530" fill="none" stroke="#F0C66B" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- White lace ruffle hem -->
+  <path d="M48,532 Q60,542 72,534 Q84,544 96,536 Q108,546 120,536 Q135,546 150,536 Q165,546 180,536 Q192,546 204,536 Q216,544 228,534 Q240,542 252,532" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Golden embroidery dots -->
+  <g fill="#FFE699">
+    <circle cx="116" cy="360" r="3.2"/><circle cx="106" cy="436" r="3.2"/><circle cx="96" cy="506" r="3.2"/>
+    <circle cx="184" cy="360" r="3.2"/><circle cx="194" cy="436" r="3.2"/><circle cx="204" cy="506" r="3.2"/>
+  </g>
+  <!-- 2.5D contoured corset bodice -->
+  <path d="M114,172 Q134,184 150,188 Q166,184 186,172 L186,266 L150,286 L114,266 Z" fill="url(#tpBodice)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M126,184 L132,262" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.35" stroke-linecap="round"/>
+  <!-- Criss-cross corset lacing & satin bow -->
+  <path d="M141,196 L159,208 M159,196 L141,208 M141,214 L159,226 M159,214 L141,226 M141,232 L159,244 M159,232 L141,244 M142,250 L158,262 M158,250 L142,262" fill="none" stroke="#E8577E" stroke-width="2.2" stroke-linecap="round"/>
   <path d="M150,192 L141,185 L142,197 Z M150,192 L159,185 L158,197 Z" fill="#FF8FC7" stroke="#B83E7A" stroke-width="1.2" stroke-linejoin="round"/>
 </svg>

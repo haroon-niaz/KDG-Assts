@@ -1,5 +1,5 @@
 {
-    "version":  33,
+    "version":  34,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -7336,14 +7336,15 @@
                         }
                     ],
     "whatsNew":  {
-                     "title":  "2.5D Doll House \u0026 Kitchen!",
-                     "say":  "Wow! Your Doll House rooms and Kitchen toys now shine with brand new 2.5D lighting and glossy colors!",
+                     "title":  "2.5D Satin Princesses!",
+                     "say":  "Sparkle time! Your Princess gowns, golden waves, and crystal tiaras now shine with silky 2.5D satin!",
                      "items":  [
                                    "tower-princess-gown",
+                                   "frost-palace-gown",
+                                   "midnight-carriage-gown",
+                                   "apple-cottage-gown",
                                    "golden-sun-tiara",
-                                   "glowing-sky-lantern",
-                                   "golden-sun-pendant",
-                                   "lavender-ribbon-flats"
+                                   "crystal-snowflake-tiara"
                                ],
                      "backgrounds":  [
                                          "dollhouse-kitchen",
@@ -7472,6 +7473,16 @@
                          "decorations/kitchen-pantry-shelf.svg",
                          "decorations/kitchen-sink-counter.svg",
                          "decorations/kitchen-teapot-set.svg",
-                         "decorations/kitchen-toaster.svg"
+                         "decorations/kitchen-toaster.svg",
+                         "dresses/apple-cottage-gown.svg",
+                         "dresses/frost-palace-gown.svg",
+                         "dresses/midnight-carriage-gown.svg",
+                         "dresses/tower-princess-gown.svg",
+                         "hair/flowing-golden-waves-back.svg",
+                         "hair/flowing-golden-waves-front.svg",
+                         "hats/crystal-snowflake-tiara.svg",
+                         "hats/golden-sun-tiara.svg",
+                         "hats/princess-satin-headband.svg",
+                         "hats/red-ribbon-bow-band.svg"
                      ]
 }
