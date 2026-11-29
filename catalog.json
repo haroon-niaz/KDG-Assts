@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -4610,6 +4610,46 @@
       "file": "wings/royal-velvet-short-cape.svg",
       "bounds": [54, 162, 246, 386],
       "colors": ["red", "maroon", "navy", "purple", "blue"]
+    },
+    {
+      "id": "tower-princess-gown",
+      "name": "tower princess gown",
+      "slot": "dress",
+      "file": "dresses/tower-princess-gown.svg",
+      "bounds": [48, 170, 252, 546],
+      "colors": ["purple", "lilac", "pink", "sky", "rose"]
+    },
+    {
+      "id": "golden-sun-tiara",
+      "name": "golden sun tiara",
+      "slot": "hat",
+      "file": "hats/golden-sun-tiara.svg",
+      "bounds": [98, 10, 202, 62],
+      "colors": ["gold", "silver", "pink", "purple"]
+    },
+    {
+      "id": "glowing-sky-lantern",
+      "name": "glowing lantern",
+      "slot": "bag",
+      "file": "bags/glowing-sky-lantern.svg",
+      "bounds": [202, 274, 258, 356],
+      "colors": ["yellow", "orange", "gold", "pink", "peach"]
+    },
+    {
+      "id": "golden-sun-pendant",
+      "name": "golden sun pendant",
+      "slot": "necklace",
+      "file": "jewels/golden-sun-pendant.svg",
+      "bounds": [124, 154, 176, 202],
+      "colors": ["gold", "silver", "pink", "purple"]
+    },
+    {
+      "id": "lavender-ribbon-flats",
+      "name": "lavender ribbon flats",
+      "slot": "shoes",
+      "file": "shoes/lavender-ribbon-flats.svg",
+      "bounds": [98, 532, 202, 560],
+      "colors": ["lilac", "purple", "pink", "gold", "white"]
     }
   ],
   "hairStyles": [
@@ -4690,6 +4730,12 @@
       "name": "half-up curls",
       "back": "hair/half-up-curls-back.svg",
       "front": "hair/half-up-curls-front.svg"
+    },
+    {
+      "id": "flowing-golden-waves",
+      "name": "flowing golden waves",
+      "back": "hair/flowing-golden-waves-back.svg",
+      "front": "hair/flowing-golden-waves-front.svg"
     }
   ],
   "lipStyles": [
@@ -6415,15 +6461,14 @@
     }
   ],
   "whatsNew": {
-    "title": "Fairytale Princess Pack!",
-    "say": "Sparkle time! New Ice Queen, Midnight Ball, and Apple Princess costumes and accessories arrived!",
+    "title": "Golden Hair Princess Pack!",
+    "say": "Yay! A new purple tower princess gown, long flowing wavy hair, golden tiara, and glowing lantern arrived!",
     "items": [
-      "frost-palace-gown",
-      "crystal-snowflake-tiara",
-      "midnight-carriage-gown",
-      "pumpkin-carriage-purse",
-      "apple-cottage-gown",
-      "red-ribbon-bow-band"
+      "tower-princess-gown",
+      "golden-sun-tiara",
+      "glowing-sky-lantern",
+      "golden-sun-pendant",
+      "lavender-ribbon-flats"
     ],
     "backgrounds": [
       "doctor-clinic",

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Super long voluminous wavy golden hair flowing past hips/knees -->
+  <path d="M90,98 C72,150 62,216 74,274 C82,314 60,366 76,420 C88,460 110,486 150,482 C190,486 216,464 228,424 C244,370 220,318 228,274 C240,216 228,150 210,98 C200,50 180,36 150,36 C120,36 100,50 90,98 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Soft golden wave highlights -->
+  <path d="M92,168 Q78,224 92,282 Q78,348 96,412" fill="none" stroke="{{light}}" stroke-width="4" stroke-linecap="round"/>
+  <path d="M208,168 Q222,224 208,282 Q222,348 204,412" fill="none" stroke="{{light}}" stroke-width="4" stroke-linecap="round"/>
+  <!-- Curled tips at bottom right like reference -->
+  <path d="M214,442 Q232,456 238,438" fill="none" stroke="{{dark}}" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
