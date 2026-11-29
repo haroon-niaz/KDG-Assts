@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "palette": {
     "red": "#EF4B5B",
     "pink": "#FF8FC7",
@@ -5379,6 +5379,69 @@
         }
       ],
       "cheer": "Yellow like the sunshine! Great job!"
+    },
+    {
+      "id": "study-day",
+      "icon": "school",
+      "weather": "sun",
+      "say": "It's study day! Let's get ready for class!",
+      "goals": [
+        {
+          "items": ["varsity-cardigan", "school-blazer", "school-shirt", "school-tunic"],
+          "hint": "A varsity cardigan or school top!"
+        },
+        {
+          "items": ["checked-school-skirt", "pleated-school-skirt"],
+          "hint": "A checked or pleated school skirt!"
+        },
+        {
+          "items": ["study-notebook-set", "school-bag", "stack-of-books", "round-study-glasses"],
+          "hint": "A study notebook, school bag, or study glasses!"
+        }
+      ],
+      "cheer": "Smart and ready to learn! Gold star!"
+    },
+    {
+      "id": "doctor-checkup",
+      "icon": "heart",
+      "weather": "sparkle",
+      "say": "Time to help patients! Dress like a caring doctor!",
+      "goals": [
+        {
+          "items": ["lab-coat-blazer", "doctor-coat", "doctor-coat-dress", "scrub-top"],
+          "hint": "A doctor's lab coat or scrub top!"
+        },
+        {
+          "items": ["medical-scrub-pants", "scrubs", "hospital-clogs"],
+          "hint": "Scrub pants or hospital clogs!"
+        },
+        {
+          "items": ["doctor-medicine-kit", "doctor-head-mirror", "stethoscope", "medical-clipboard"],
+          "hint": "A medicine kit, head mirror, or stethoscope!"
+        }
+      ],
+      "cheer": "Dr. Sunshine is ready to help! Well done!"
+    },
+    {
+      "id": "royal-bridal",
+      "icon": "wedding",
+      "weather": "hearts",
+      "say": "It's a royal wedding! Dress the bride in her finest!",
+      "goals": [
+        {
+          "items": ["emerald-bridal-lehenga", "bridal-lehenga", "royal-zari-lehenga", "anarkali-bridal-gown", "velvet-bridal-maxi"],
+          "hint": "A bridal lehenga or wedding gown!"
+        },
+        {
+          "items": ["bridal-kundan-necklace", "bridal-choker", "bridal-kalire-bangles"],
+          "hint": "A bridal necklace or kalire bangles!"
+        },
+        {
+          "items": ["bridal-matha-patti", "bridal-flower-gajra", "maang-tikka", "bridal-tiara"],
+          "hint": "A matha patti, flower gajra, or tikka!"
+        }
+      ],
+      "cheer": "What a radiant bride! Happy wedding!"
     }
   ],
   "habits": [
