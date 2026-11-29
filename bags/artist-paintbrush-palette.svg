@@ -1,13 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u22_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u22_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F37682"/><stop offset="55%" stop-color="#EF4B5B"/><stop offset="100%" stop-color="#BF3C49"/></linearGradient>
+    <linearGradient id="u22_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u22_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#79B9F9"/><stop offset="55%" stop-color="#4FA3F7"/><stop offset="100%" stop-color="#3F82C6"/></linearGradient>
+    <linearGradient id="u22_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8FD785"/><stop offset="55%" stop-color="#6CCB5F"/><stop offset="100%" stop-color="#56A24C"/></linearGradient>
+    <linearGradient id="u22_g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#BB95EE"/><stop offset="55%" stop-color="#A674E8"/><stop offset="100%" stop-color="#855DBA"/></linearGradient>
+    <linearGradient id="u22_g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF85B8"/><stop offset="55%" stop-color="#FF5FA2"/><stop offset="100%" stop-color="#CC4C82"/></linearGradient>
+  </defs>
   <!-- Wooden artist palette -->
-  <path d="M202,312 C200,290 222,276 244,280 C264,284 268,308 258,324 C250,336 232,334 230,322 C228,314 218,326 208,324 C202,322 202,316 202,312 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M202,312 C200,290 222,276 244,280 C264,284 268,308 258,324 C250,336 232,334 230,322 C228,314 218,326 208,324 C202,322 202,316 202,312 Z" fill="url(#u22_g0)" stroke="{{dark}}" stroke-width="2.2" stroke-linejoin="round"/>
   <!-- Paint blobs -->
-  <circle cx="216" cy="298" r="5" fill="#EF4B5B"/>
-  <circle cx="230" cy="290" r="5" fill="#FFD84D"/>
-  <circle cx="246" cy="292" r="5" fill="#4FA3F7"/>
-  <circle cx="254" cy="306" r="5" fill="#6CCB5F"/>
-  <circle cx="246" cy="320" r="5" fill="#A674E8"/>
+  <circle cx="216" cy="298" r="5" fill="url(#u22_g1)"/>
+  <circle cx="230" cy="290" r="5" fill="url(#u22_g2)"/>
+  <circle cx="246" cy="292" r="5" fill="url(#u22_g3)"/>
+  <circle cx="254" cy="306" r="5" fill="url(#u22_g4)"/>
+  <circle cx="246" cy="320" r="5" fill="url(#u22_g5)"/>
   <!-- Paintbrush tucked across -->
   <line x1="210" y1="334" x2="254" y2="268" stroke="#9B6A43" stroke-width="4" stroke-linecap="round"/>
-  <path d="M252,271 L262,258 Q264,268 256,274 Z" fill="#FF5FA2" stroke="#B83E7A" stroke-width="1.2"/>
+  <path d="M252,271 L262,258 Q264,268 256,274 Z" fill="url(#u22_g6)" stroke="#B83E7A" stroke-width="1.2"/>
 </svg>

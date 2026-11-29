@@ -1,28 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <path d="M20,100 Q27,91 34,100 Q27,108 20,100 Z" fill="#E53958" transform="rotate(0 27 100)"/>
-  <path d="M57,153 Q64,144 71,153 Q64,161 57,153 Z" fill="#FF8FB7" transform="rotate(47 64 153)"/>
-  <path d="M94,116 Q101,107 108,116 Q101,124 94,116 Z" fill="#FF5FA2" transform="rotate(94 101 116)"/>
-  <path d="M131,169 Q138,160 145,169 Q138,177 131,169 Z" fill="#B5172F" transform="rotate(141 138 169)"/>
-  <path d="M168,132 Q175,123 182,132 Q175,140 168,132 Z" fill="#E53958" transform="rotate(8 175 132)"/>
-  <path d="M45,185 Q52,176 59,185 Q52,193 45,185 Z" fill="#FF8FB7" transform="rotate(55 52 185)"/>
-  <path d="M82,148 Q89,139 96,148 Q89,156 82,148 Z" fill="#FF5FA2" transform="rotate(102 89 148)"/>
-  <path d="M119,111 Q126,102 133,111 Q126,119 119,111 Z" fill="#B5172F" transform="rotate(149 126 111)"/>
-  <path d="M156,164 Q163,155 170,164 Q163,172 156,164 Z" fill="#E53958" transform="rotate(16 163 164)"/>
-  <path d="M33,127 Q40,118 47,127 Q40,135 33,127 Z" fill="#FF8FB7" transform="rotate(63 40 127)"/>
-  <path d="M70,180 Q77,171 84,180 Q77,188 70,180 Z" fill="#FF5FA2" transform="rotate(110 77 180)"/>
-  <path d="M107,143 Q114,134 121,143 Q114,151 107,143 Z" fill="#B5172F" transform="rotate(157 114 143)"/>
-  <path d="M144,106 Q151,97 158,106 Q151,114 144,106 Z" fill="#E53958" transform="rotate(24 151 106)"/>
-  <path d="M21,159 Q28,150 35,159 Q28,167 21,159 Z" fill="#FF8FB7" transform="rotate(71 28 159)"/>
-  <path d="M58,122 Q65,113 72,122 Q65,130 58,122 Z" fill="#FF5FA2" transform="rotate(118 65 122)"/>
-  <path d="M95,175 Q102,166 109,175 Q102,183 95,175 Z" fill="#B5172F" transform="rotate(165 102 175)"/>
-  <path d="M132,138 Q139,129 146,138 Q139,146 132,138 Z" fill="#E53958" transform="rotate(32 139 138)"/>
-  <path d="M169,101 Q176,92 183,101 Q176,109 169,101 Z" fill="#FF8FB7" transform="rotate(79 176 101)"/>
-  <path d="M46,154 Q53,145 60,154 Q53,162 46,154 Z" fill="#FF5FA2" transform="rotate(126 53 154)"/>
-  <path d="M83,117 Q90,108 97,117 Q90,125 83,117 Z" fill="#B5172F" transform="rotate(173 90 117)"/>
-  <path d="M120,170 Q127,161 134,170 Q127,178 120,170 Z" fill="#E53958" transform="rotate(40 127 170)"/>
-  <path d="M157,133 Q164,124 171,133 Q164,141 157,133 Z" fill="#FF8FB7" transform="rotate(87 164 133)"/>
-  <path d="M34,186 Q41,177 48,186 Q41,194 34,186 Z" fill="#FF5FA2" transform="rotate(134 41 186)"/>
-  <path d="M71,149 Q78,140 85,149 Q78,157 71,149 Z" fill="#B5172F" transform="rotate(1 78 149)"/>
-  <path d="M108,112 Q115,103 122,112 Q115,120 108,112 Z" fill="#E53958" transform="rotate(48 115 112)"/>
-  <path d="M145,165 Q152,156 159,165 Q152,173 145,165 Z" fill="#FF8FB7" transform="rotate(95 152 165)"/>
+  <defs>
+    <linearGradient id="u166_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EB6980"/><stop offset="55%" stop-color="#E53958"/><stop offset="100%" stop-color="#B72E46"/></linearGradient>
+    <linearGradient id="u166_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFAAC8"/><stop offset="55%" stop-color="#FF8FB7"/><stop offset="100%" stop-color="#CC7292"/></linearGradient>
+    <linearGradient id="u166_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF85B8"/><stop offset="55%" stop-color="#FF5FA2"/><stop offset="100%" stop-color="#CC4C82"/></linearGradient>
+    <linearGradient id="u166_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#C74F61"/><stop offset="55%" stop-color="#B5172F"/><stop offset="100%" stop-color="#911226"/></linearGradient>
+  </defs>
+  <path d="M20,100 Q27,91 34,100 Q27,108 20,100 Z" fill="url(#u166_g0)" transform="rotate(0 27 100)"/>
+  <path d="M57,153 Q64,144 71,153 Q64,161 57,153 Z" fill="url(#u166_g1)" transform="rotate(47 64 153)"/>
+  <path d="M94,116 Q101,107 108,116 Q101,124 94,116 Z" fill="url(#u166_g2)" transform="rotate(94 101 116)"/>
+  <path d="M131,169 Q138,160 145,169 Q138,177 131,169 Z" fill="url(#u166_g3)" transform="rotate(141 138 169)"/>
+  <path d="M168,132 Q175,123 182,132 Q175,140 168,132 Z" fill="url(#u166_g0)" transform="rotate(8 175 132)"/>
+  <path d="M45,185 Q52,176 59,185 Q52,193 45,185 Z" fill="url(#u166_g1)" transform="rotate(55 52 185)"/>
+  <path d="M82,148 Q89,139 96,148 Q89,156 82,148 Z" fill="url(#u166_g2)" transform="rotate(102 89 148)"/>
+  <path d="M119,111 Q126,102 133,111 Q126,119 119,111 Z" fill="url(#u166_g3)" transform="rotate(149 126 111)"/>
+  <path d="M156,164 Q163,155 170,164 Q163,172 156,164 Z" fill="url(#u166_g0)" transform="rotate(16 163 164)"/>
+  <path d="M33,127 Q40,118 47,127 Q40,135 33,127 Z" fill="url(#u166_g1)" transform="rotate(63 40 127)"/>
+  <path d="M70,180 Q77,171 84,180 Q77,188 70,180 Z" fill="url(#u166_g2)" transform="rotate(110 77 180)"/>
+  <path d="M107,143 Q114,134 121,143 Q114,151 107,143 Z" fill="url(#u166_g3)" transform="rotate(157 114 143)"/>
+  <path d="M144,106 Q151,97 158,106 Q151,114 144,106 Z" fill="url(#u166_g0)" transform="rotate(24 151 106)"/>
+  <path d="M21,159 Q28,150 35,159 Q28,167 21,159 Z" fill="url(#u166_g1)" transform="rotate(71 28 159)"/>
+  <path d="M58,122 Q65,113 72,122 Q65,130 58,122 Z" fill="url(#u166_g2)" transform="rotate(118 65 122)"/>
+  <path d="M95,175 Q102,166 109,175 Q102,183 95,175 Z" fill="url(#u166_g3)" transform="rotate(165 102 175)"/>
+  <path d="M132,138 Q139,129 146,138 Q139,146 132,138 Z" fill="url(#u166_g0)" transform="rotate(32 139 138)"/>
+  <path d="M169,101 Q176,92 183,101 Q176,109 169,101 Z" fill="url(#u166_g1)" transform="rotate(79 176 101)"/>
+  <path d="M46,154 Q53,145 60,154 Q53,162 46,154 Z" fill="url(#u166_g2)" transform="rotate(126 53 154)"/>
+  <path d="M83,117 Q90,108 97,117 Q90,125 83,117 Z" fill="url(#u166_g3)" transform="rotate(173 90 117)"/>
+  <path d="M120,170 Q127,161 134,170 Q127,178 120,170 Z" fill="url(#u166_g0)" transform="rotate(40 127 170)"/>
+  <path d="M157,133 Q164,124 171,133 Q164,141 157,133 Z" fill="url(#u166_g1)" transform="rotate(87 164 133)"/>
+  <path d="M34,186 Q41,177 48,186 Q41,194 34,186 Z" fill="url(#u166_g2)" transform="rotate(134 41 186)"/>
+  <path d="M71,149 Q78,140 85,149 Q78,157 71,149 Z" fill="url(#u166_g3)" transform="rotate(1 78 149)"/>
+  <path d="M108,112 Q115,103 122,112 Q115,120 108,112 Z" fill="url(#u166_g0)" transform="rotate(48 115 112)"/>
+  <path d="M145,165 Q152,156 159,165 Q152,173 145,165 Z" fill="url(#u166_g1)" transform="rotate(95 152 165)"/>
 </svg>

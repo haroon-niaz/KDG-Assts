@@ -1,12 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u77_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF85B8"/><stop offset="55%" stop-color="#FF5FA2"/><stop offset="100%" stop-color="#CC4C82"/></linearGradient>
+    <linearGradient id="u77_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u77_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
   <!-- Left wrist rainbow stack -->
-  <rect x="75" y="294" width="22" height="5.5" rx="2.7" fill="#FF5FA2" stroke="{{dark}}" stroke-width="1" transform="rotate(14 86 297)"/>
-  <rect x="73" y="301" width="22" height="5.5" rx="2.7" fill="#FFD84D" stroke="{{dark}}" stroke-width="1" transform="rotate(14 84 304)"/>
-  <rect x="71" y="308" width="22" height="5.5" rx="2.7" fill="{{color}}" stroke="{{dark}}" stroke-width="1" transform="rotate(14 82 311)"/>
-  <circle cx="77" cy="319" r="3" fill="#FFD84D" stroke="#A87A10" stroke-width="0.9"/>
+  <rect x="75" y="294" width="22" height="5.5" rx="2.7" fill="url(#u77_g0)" stroke="{{dark}}" stroke-width="1" transform="rotate(14 86 297)"/>
+  <rect x="73" y="301" width="22" height="5.5" rx="2.7" fill="url(#u77_g1)" stroke="{{dark}}" stroke-width="1" transform="rotate(14 84 304)"/>
+  <rect x="71" y="308" width="22" height="5.5" rx="2.7" fill="url(#u77_g2)" stroke="{{dark}}" stroke-width="1" transform="rotate(14 82 311)"/>
+  <circle cx="77" cy="319" r="3" fill="url(#u77_g1)" stroke="#A87A10" stroke-width="0.9"/>
   <!-- Right wrist rainbow stack -->
-  <rect x="203" y="294" width="22" height="5.5" rx="2.7" fill="#FF5FA2" stroke="{{dark}}" stroke-width="1" transform="rotate(-14 214 297)"/>
-  <rect x="205" y="301" width="22" height="5.5" rx="2.7" fill="#FFD84D" stroke="{{dark}}" stroke-width="1" transform="rotate(-14 216 304)"/>
-  <rect x="207" y="308" width="22" height="5.5" rx="2.7" fill="{{color}}" stroke="{{dark}}" stroke-width="1" transform="rotate(-14 218 311)"/>
-  <circle cx="223" cy="319" r="3" fill="#FFD84D" stroke="#A87A10" stroke-width="0.9"/>
+  <rect x="203" y="294" width="22" height="5.5" rx="2.7" fill="url(#u77_g0)" stroke="{{dark}}" stroke-width="1" transform="rotate(-14 214 297)"/>
+  <rect x="205" y="301" width="22" height="5.5" rx="2.7" fill="url(#u77_g1)" stroke="{{dark}}" stroke-width="1" transform="rotate(-14 216 304)"/>
+  <rect x="207" y="308" width="22" height="5.5" rx="2.7" fill="url(#u77_g2)" stroke="{{dark}}" stroke-width="1" transform="rotate(-14 218 311)"/>
+  <circle cx="223" cy="319" r="3" fill="url(#u77_g1)" stroke="#A87A10" stroke-width="0.9"/>
 </svg>

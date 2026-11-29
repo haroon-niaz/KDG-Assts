@@ -1,7 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u34_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u34_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEC95C"/><stop offset="55%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+  </defs>
   <path d="M210,324 Q222,306 234,324" fill="none" stroke="#2E2630" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M196,330 Q196,322 204,322 L242,322 Q250,322 250,330 L252,372 L194,372 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M196,330 Q196,322 204,322 L242,322 Q250,322 250,330 L252,372 L194,372 Z" fill="url(#u34_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M196.0,336.0 L250.0,336.0" fill="none" stroke="{{dark}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="223" cy="336" r="3" fill="#E8B828" stroke="#A87A10" stroke-width="1"/>
+  <circle cx="223" cy="336" r="3" fill="url(#u34_g1)" stroke="#A87A10" stroke-width="1"/>
   <path d="M216,346 L230,346 L230,352 L236,352 L236,362 L230,362 L230,368 L216,368 L216,362 L210,362 L210,352 L216,352 Z" fill="#FFFFFF"/>
 </svg>

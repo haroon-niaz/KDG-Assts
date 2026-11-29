@@ -1,11 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M196,314 Q221,304 246,314 L246,346 L196,346 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M196,314 Q221,304 246,314 L246,322 L196,322 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="228.0" cy="334.0" r="4.8999999999999995" fill="{{color}}"/>
-  <circle cx="223.2" cy="340.7" r="4.8999999999999995" fill="{{color}}"/>
-  <circle cx="215.3" cy="338.1" r="4.8999999999999995" fill="{{color}}"/>
-  <circle cx="215.3" cy="329.9" r="4.8999999999999995" fill="{{color}}"/>
-  <circle cx="223.2" cy="327.3" r="4.8999999999999995" fill="{{color}}"/>
+  <defs>
+    <linearGradient id="u26_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEC95C"/><stop offset="55%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+    <linearGradient id="u26_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M196,314 Q221,304 246,314 L246,346 L196,346 Z" fill="url(#u26_g0)" stroke="#A87A10" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M196,314 Q221,304 246,314 L246,322 L196,322 Z" fill="url(#u26_g1)" stroke="{{dark}}" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="228.0" cy="334.0" r="4.8999999999999995" fill="url(#u26_g1)"/>
+  <circle cx="223.2" cy="340.7" r="4.8999999999999995" fill="url(#u26_g1)"/>
+  <circle cx="215.3" cy="338.1" r="4.8999999999999995" fill="url(#u26_g1)"/>
+  <circle cx="215.3" cy="329.9" r="4.8999999999999995" fill="url(#u26_g1)"/>
+  <circle cx="223.2" cy="327.3" r="4.8999999999999995" fill="url(#u26_g1)"/>
   <circle cx="221" cy="334" r="3.15" fill="#FFFFFF"/>
   <circle cx="204" cy="338" r="2" fill="#FFFFFF"/>
   <circle cx="238" cy="338" r="2" fill="#FFFFFF"/>

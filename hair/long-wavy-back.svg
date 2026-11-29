@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M96,80 C78,130 104,160 86,200 C70,240 96,268 84,300 Q150,318 216,300 C204,268 230,240 214,200 C196,160 222,130 204,80 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u289_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M96,80 C78,130 104,160 86,200 C70,240 96,268 84,300 Q150,318 216,300 C204,268 230,240 214,200 C196,160 222,130 204,80 Z" fill="url(#u289_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M104,150 C96,190 112,220 100,270" fill="none" stroke="{{dark}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M196,150 C204,190 188,220 200,270" fill="none" stroke="{{dark}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

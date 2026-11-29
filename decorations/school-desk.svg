@@ -1,13 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <rect x="20" y="70" width="160" height="16" rx="4" fill="#C98A4B" stroke="#8A5A2B" stroke-width="3"/>
-  <rect x="28" y="86" width="144" height="40" rx="0" fill="#D9A066" stroke="#8A5A2B" stroke-width="2"/>
-  <rect x="34" y="92" width="132" height="28" rx="0" fill="#B07438"/>
-  <rect x="30" y="126" width="12" height="66" rx="0" fill="#26335F"/>
-  <rect x="158" y="126" width="12" height="66" rx="0" fill="#26335F"/>
-  <rect x="28" y="186" width="18" height="6" rx="2" fill="#141C3A"/>
-  <rect x="154" y="186" width="18" height="6" rx="2" fill="#141C3A"/>
-  <rect x="60" y="52" width="40" height="18" rx="2" fill="#4FA3F7" stroke="#2A70C0" stroke-width="2"/>
-  <rect x="64" y="40" width="34" height="14" rx="2" fill="#E5484D" stroke="#A0202A" stroke-width="2"/>
+  <defs>
+    <linearGradient id="u169_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D6A676"/><stop offset="55%" stop-color="#C98A4B"/><stop offset="100%" stop-color="#A16E3C"/></linearGradient>
+    <linearGradient id="u169_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E2B78B"/><stop offset="55%" stop-color="#D9A066"/><stop offset="100%" stop-color="#AE8052"/></linearGradient>
+    <linearGradient id="u169_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#C39568"/><stop offset="55%" stop-color="#B07438"/><stop offset="100%" stop-color="#8D5D2D"/></linearGradient>
+    <linearGradient id="u169_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5A6485"/><stop offset="55%" stop-color="#26335F"/><stop offset="100%" stop-color="#1E294C"/></linearGradient>
+    <linearGradient id="u169_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4C5269"/><stop offset="55%" stop-color="#141C3A"/><stop offset="100%" stop-color="#10162E"/></linearGradient>
+    <linearGradient id="u169_g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#79B9F9"/><stop offset="55%" stop-color="#4FA3F7"/><stop offset="100%" stop-color="#3F82C6"/></linearGradient>
+    <linearGradient id="u169_g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EB7478"/><stop offset="55%" stop-color="#E5484D"/><stop offset="100%" stop-color="#B73A3E"/></linearGradient>
+  </defs>
+  <rect x="20" y="70" width="160" height="16" rx="4" fill="url(#u169_g0)" stroke="#8A5A2B" stroke-width="3"/>
+  <rect x="28" y="86" width="144" height="40" rx="0" fill="url(#u169_g1)" stroke="#8A5A2B" stroke-width="2"/>
+  <rect x="34" y="92" width="132" height="28" rx="0" fill="url(#u169_g2)"/>
+  <rect x="30" y="126" width="12" height="66" rx="0" fill="url(#u169_g3)"/>
+  <rect x="158" y="126" width="12" height="66" rx="0" fill="url(#u169_g3)"/>
+  <rect x="28" y="186" width="18" height="6" rx="2" fill="url(#u169_g4)"/>
+  <rect x="154" y="186" width="18" height="6" rx="2" fill="url(#u169_g4)"/>
+  <rect x="60" y="52" width="40" height="18" rx="2" fill="url(#u169_g5)" stroke="#2A70C0" stroke-width="2"/>
+  <rect x="64" y="40" width="34" height="14" rx="2" fill="url(#u169_g6)" stroke="#A0202A" stroke-width="2"/>
   <path d="M120.0,66.0 L150.0,58.0" fill="none" stroke="#FFD84D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M150.0,58.0 L156.0,56.0" fill="none" stroke="#3A2A30" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

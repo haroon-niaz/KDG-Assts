@@ -1,9 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
-  <ellipse cx="30" cy="36" rx="22" ry="24" fill="{{color}}" stroke="{{dark}}" stroke-width="3"/>
-  <ellipse cx="70" cy="36" rx="22" ry="24" fill="{{color}}" stroke="{{dark}}" stroke-width="3"/>
-  <ellipse cx="34" cy="70" rx="15" ry="16" fill="{{light}}" stroke="{{dark}}" stroke-width="3"/>
-  <ellipse cx="66" cy="70" rx="15" ry="16" fill="{{light}}" stroke="{{dark}}" stroke-width="3"/>
-  <ellipse cx="50" cy="52" rx="5" ry="28" fill="#3A2A30"/>
+  <defs>
+    <linearGradient id="u256_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u256_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u256_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#695D62"/><stop offset="55%" stop-color="#3A2A30"/><stop offset="100%" stop-color="#2E2226"/></linearGradient>
+  </defs>
+  <ellipse cx="30" cy="36" rx="22" ry="24" fill="url(#u256_g0)" stroke="{{dark}}" stroke-width="3"/>
+  <ellipse cx="70" cy="36" rx="22" ry="24" fill="url(#u256_g0)" stroke="{{dark}}" stroke-width="3"/>
+  <ellipse cx="34" cy="70" rx="15" ry="16" fill="url(#u256_g1)" stroke="{{dark}}" stroke-width="3"/>
+  <ellipse cx="66" cy="70" rx="15" ry="16" fill="url(#u256_g1)" stroke="{{dark}}" stroke-width="3"/>
+  <ellipse cx="50" cy="52" rx="5" ry="28" fill="url(#u256_g2)"/>
   <path d="M48,26 Q40,10 32,10" fill="none" stroke="#3A2A30" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M52,26 Q60,10 68,10" fill="none" stroke="#3A2A30" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="30" cy="34" r="6" fill="#FFFFFF"/>

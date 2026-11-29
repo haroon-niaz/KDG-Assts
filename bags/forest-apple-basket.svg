@@ -1,14 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u44_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F37682"/><stop offset="55%" stop-color="#EF4B5B"/><stop offset="100%" stop-color="#BF3C49"/></linearGradient>
+    <linearGradient id="u44_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8FD785"/><stop offset="55%" stop-color="#6CCB5F"/><stop offset="100%" stop-color="#56A24C"/></linearGradient>
+    <linearGradient id="u44_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
   <!-- Basket handle -->
   <path d="M204,312 Q230,270 256,312" fill="none" stroke="{{dark}}" stroke-width="5" stroke-linecap="round"/>
   <path d="M204,312 Q230,270 256,312" fill="none" stroke="{{color}}" stroke-width="2.5" stroke-linecap="round"/>
   <!-- Shiny red apples peeking out -->
-  <circle cx="218" cy="306" r="10" fill="#EF4B5B" stroke="#9E2330" stroke-width="1.6"/>
-  <circle cx="240" cy="306" r="10" fill="#EF4B5B" stroke="#9E2330" stroke-width="1.6"/>
-  <circle cx="229" cy="298" r="10.5" fill="#EF4B5B" stroke="#9E2330" stroke-width="1.6"/>
-  <ellipse cx="235" cy="288" rx="6" ry="3.5" fill="#6CCB5F" transform="rotate(-25 235 288)"/>
+  <circle cx="218" cy="306" r="10" fill="url(#u44_g0)" stroke="#9E2330" stroke-width="1.6"/>
+  <circle cx="240" cy="306" r="10" fill="url(#u44_g0)" stroke="#9E2330" stroke-width="1.6"/>
+  <circle cx="229" cy="298" r="10.5" fill="url(#u44_g0)" stroke="#9E2330" stroke-width="1.6"/>
+  <ellipse cx="235" cy="288" rx="6" ry="3.5" fill="url(#u44_g1)" transform="rotate(-25 235 288)"/>
   <!-- Woven woodland basket -->
-  <path d="M198,312 L262,312 L252,348 Q230,354 208,348 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M198,312 L262,312 L252,348 Q230,354 208,348 Z" fill="url(#u44_g2)" stroke="{{dark}}" stroke-width="2.2" stroke-linejoin="round"/>
   <line x1="204" y1="324" x2="256" y2="324" stroke="{{dark}}" stroke-width="1.5"/>
   <line x1="208" y1="336" x2="252" y2="336" stroke="{{dark}}" stroke-width="1.5"/>
 </svg>

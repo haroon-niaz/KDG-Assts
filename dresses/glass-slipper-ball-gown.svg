@@ -1,13 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M114,262 L186,262 C228,330 262,450 264,528 Q251.3,542 238.7,528 Q226.0,542 213.3,528 Q200.7,542 188.0,528 Q175.3,542 162.7,528 Q150.0,542 137.3,528 Q124.7,542 112.0,528 Q99.3,542 86.7,528 Q74.0,542 61.3,528 Q48.7,542 36.0,528 C38,450 72,330 114,262 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M114,264 C96,300 70,330 58,372 Q80,390 100,372 Q120,392 140,370 Q150,330 150,264 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u199_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u199_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u199_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{color}}"/><stop offset="60%" stop-color="{{dark}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M114,262 L186,262 C228,330 262,450 264,528 Q251.3,542 238.7,528 Q226.0,542 213.3,528 Q200.7,542 188.0,528 Q175.3,542 162.7,528 Q150.0,542 137.3,528 Q124.7,542 112.0,528 Q99.3,542 86.7,528 Q74.0,542 61.3,528 Q48.7,542 36.0,528 C38,450 72,330 114,262 Z" fill="url(#u199_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M114,264 C96,300 70,330 58,372 Q80,390 100,372 Q120,392 140,370 Q150,330 150,264 Z" fill="url(#u199_g1)" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <path d="M114,264 C96,300 70,330 58,372 Q80,390 100,372 Q120,392 140,370 Q150,330 150,264 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M114,264 C96,300 70,330 58,372 Q80,390 100,372 Q120,392 140,370 Q150,330 150,264 Z" fill="url(#u199_g1)" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <path d="M114,196 Q150,210 186,196 L186,272 L114,272 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <ellipse cx="100" cy="202" rx="15" ry="11" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
-  <ellipse cx="200" cy="202" rx="15" ry="11" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
-  <path d="M114,266 L186,266 L186,274 L114,274 Z" fill="{{dark}}"/>
+  <path d="M114,196 Q150,210 186,196 L186,272 L114,272 Z" fill="url(#u199_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="100" cy="202" rx="15" ry="11" fill="url(#u199_g1)" stroke="{{dark}}" stroke-width="2"/>
+  <ellipse cx="200" cy="202" rx="15" ry="11" fill="url(#u199_g1)" stroke="{{dark}}" stroke-width="2"/>
+  <path d="M114,266 L186,266 L186,274 L114,274 Z" fill="url(#u199_g2)"/>
   <path d="M90.0,434.0 L91.3,438.7 L96.0,440.0 L91.3,441.3 L90.0,446.0 L88.7,441.3 L84.0,440.0 L88.7,438.7 Z" fill="#FFFFFF"/>
   <path d="M130.0,465.0 L131.1,468.9 L135.0,470.0 L131.1,471.1 L130.0,475.0 L128.9,471.1 L125.0,470.0 L128.9,468.9 Z" fill="#FFFFFF"/>
   <path d="M180.0,444.0 L181.3,448.7 L186.0,450.0 L181.3,451.3 L180.0,456.0 L178.7,451.3 L174.0,450.0 L178.7,448.7 Z" fill="#FFFFFF"/>

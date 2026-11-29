@@ -1,10 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="u142_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF6C3"/><stop offset="55%" stop-color="#FFF3B0"/><stop offset="100%" stop-color="#CCC28D"/></linearGradient>
+    <linearGradient id="u142_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5D162"/><stop offset="55%" stop-color="#F2C230"/><stop offset="100%" stop-color="#C29B26"/></linearGradient>
+    <linearGradient id="u142_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFAAD4"/><stop offset="55%" stop-color="#FF8FC7"/><stop offset="100%" stop-color="#CC729F"/></linearGradient>
+  </defs>
   <!-- Soft glow behind lampshade -->
-  <circle cx="100" cy="62" r="48" fill="#FFF3B0" opacity="0.55"/>
+  <circle cx="100" cy="62" r="48" fill="url(#u142_g0)" opacity="0.55"/>
   <!-- Lamp stand & base -->
-  <rect x="95" y="76" width="10" height="96" rx="4" fill="#F2C230" stroke="#A87A10" stroke-width="2.5"/>
-  <ellipse cx="100" cy="174" rx="30" ry="10" fill="#F2C230" stroke="#A87A10" stroke-width="3"/>
+  <rect x="95" y="76" width="10" height="96" rx="4" fill="url(#u142_g1)" stroke="#A87A10" stroke-width="2.5"/>
+  <ellipse cx="100" cy="174" rx="30" ry="10" fill="url(#u142_g1)" stroke="#A87A10" stroke-width="3"/>
   <!-- Pastel lampshade -->
-  <path d="M68,30 L132,30 L148,84 L52,84 Z" fill="#FF8FC7" stroke="#C44D87" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M68,30 L132,30 L148,84 L52,84 Z" fill="url(#u142_g2)" stroke="#C44D87" stroke-width="3.5" stroke-linejoin="round"/>
   <path d="M54,84 Q70,92 86,84 Q100,92 114,84 Q130,92 146,84" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
 </svg>

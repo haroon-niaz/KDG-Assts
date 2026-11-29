@@ -1,17 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="103" cy="190" rx="17" ry="18" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
-  <ellipse cx="197" cy="190" rx="17" ry="18" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
-  <path d="M116,272 L184,272 L214,420 Q203.3,430 192.7,420 Q182.0,430 171.3,420 Q160.7,430 150.0,420 Q139.3,430 128.7,420 Q118.0,430 107.3,420 Q96.7,430 86.0,420 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M95,404 Q95,395 105,395 Q105,404 95,404 Z" fill="{{light}}"/>
-  <path d="M195,404 Q195,395 205,395 Q205,404 195,404 Z" fill="{{light}}"/>
-  <path d="M111,354 Q111,345 121,345 Q121,354 111,354 Z" fill="{{light}}"/>
-  <path d="M179,354 Q179,345 189,345 Q189,354 179,354 Z" fill="{{light}}"/>
-  <path d="M145,414 Q145,405 155,405 Q155,414 145,414 Z" fill="{{light}}"/>
-  <path d="M127,384 Q127,375 137,375 Q137,384 127,384 Z" fill="{{light}}"/>
-  <path d="M163,384 Q163,375 173,375 Q173,384 163,384 Z" fill="{{light}}"/>
-  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L193,202 L186,280 L114,280 L107,202 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u194_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u194_g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <ellipse cx="103" cy="190" rx="17" ry="18" fill="url(#u194_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <ellipse cx="197" cy="190" rx="17" ry="18" fill="url(#u194_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <path d="M116,272 L184,272 L214,420 Q203.3,430 192.7,420 Q182.0,430 171.3,420 Q160.7,430 150.0,420 Q139.3,430 128.7,420 Q118.0,430 107.3,420 Q96.7,430 86.0,420 Z" fill="url(#u194_g1)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M95,404 Q95,395 105,395 Q105,404 95,404 Z" fill="url(#u194_g0)"/>
+  <path d="M195,404 Q195,395 205,395 Q205,404 195,404 Z" fill="url(#u194_g0)"/>
+  <path d="M111,354 Q111,345 121,345 Q121,354 111,354 Z" fill="url(#u194_g0)"/>
+  <path d="M179,354 Q179,345 189,345 Q189,354 179,354 Z" fill="url(#u194_g0)"/>
+  <path d="M145,414 Q145,405 155,405 Q155,414 145,414 Z" fill="url(#u194_g0)"/>
+  <path d="M127,384 Q127,375 137,375 Q137,384 127,384 Z" fill="url(#u194_g0)"/>
+  <path d="M163,384 Q163,375 173,375 Q173,384 163,384 Z" fill="url(#u194_g0)"/>
+  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L193,202 L186,280 L114,280 L107,202 Z" fill="url(#u194_g1)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M128,276 L172,276 L182,396 Q150,406 118,396 Z" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M150,348.4 C136.4,339.6 141.6,326.8 150,335.2 C158.4,326.8 163.6,339.6 150,348.4 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150,348.4 C136.4,339.6 141.6,326.8 150,335.2 C158.4,326.8 163.6,339.6 150,348.4 Z" fill="url(#u194_g0)" stroke="{{dark}}" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M140.0,200.0 L160.0,214.0 L140.0,228.0 L160.0,242.0 L140.0,256.0" fill="none" stroke="{{light}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M160.0,200.0 L140.0,214.0 L160.0,228.0 L140.0,242.0 L160.0,256.0" fill="none" stroke="{{light}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M114,270 L186,270 L186,280 L114,280 Z" fill="#FFFFFF"/>

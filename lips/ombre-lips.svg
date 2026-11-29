@@ -1,6 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M135,134 Q141,125 147,128 Q150,130 153,128 Q159,125 165,134 Z" fill="{{dark}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M135,134 Q150,148 165,134 Z" fill="{{dark}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <ellipse cx="150" cy="134" rx="10" ry="4.5" fill="{{color}}"/>
-  <ellipse cx="150" cy="134" rx="5" ry="2.4" fill="{{light}}"/>
+  <defs>
+    <linearGradient id="u357_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{color}}"/><stop offset="60%" stop-color="{{dark}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u357_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u357_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
+  <path d="M135,134 Q141,125 147,128 Q150,130 153,128 Q159,125 165,134 Z" fill="url(#u357_g0)" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M135,134 Q150,148 165,134 Z" fill="url(#u357_g0)" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="150" cy="134" rx="10" ry="4.5" fill="url(#u357_g1)"/>
+  <ellipse cx="150" cy="134" rx="5" ry="2.4" fill="url(#u357_g2)"/>
 </svg>

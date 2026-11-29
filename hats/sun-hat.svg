@@ -1,17 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="150" cy="66" rx="84" ry="16" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <path d="M108,66 Q106,24 150,22 Q194,24 192,66 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M107,54 Q150,64 193,54 L193,64 Q150,74 107,64 Z" fill="{{light}}"/>
+  <defs>
+    <linearGradient id="u336_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u336_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u336_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEC95C"/><stop offset="55%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+    <linearGradient id="u336_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u336_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E79A60"/><stop offset="55%" stop-color="#E07A2E"/><stop offset="100%" stop-color="#B36225"/></linearGradient>
+  </defs>
+  <ellipse cx="150" cy="66" rx="84" ry="16" fill="url(#u336_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <path d="M108,66 Q106,24 150,22 Q194,24 192,66 Z" fill="url(#u336_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M107,54 Q150,64 193,54 L193,64 Q150,74 107,64 Z" fill="url(#u336_g1)"/>
   <circle cx="194.0" cy="56.0" r="5.6" fill="#FFFFFF"/>
   <circle cx="188.5" cy="63.6" r="5.6" fill="#FFFFFF"/>
   <circle cx="179.5" cy="60.7" r="5.6" fill="#FFFFFF"/>
   <circle cx="179.5" cy="51.3" r="5.6" fill="#FFFFFF"/>
   <circle cx="188.5" cy="48.4" r="5.6" fill="#FFFFFF"/>
-  <circle cx="186" cy="56" r="3.6" fill="#E8B828"/>
-  <circle cx="177.0" cy="60.0" r="3.5" fill="#FFD84D"/>
-  <circle cx="173.5" cy="64.8" r="3.5" fill="#FFD84D"/>
-  <circle cx="168.0" cy="62.9" r="3.5" fill="#FFD84D"/>
-  <circle cx="168.0" cy="57.1" r="3.5" fill="#FFD84D"/>
-  <circle cx="173.5" cy="55.2" r="3.5" fill="#FFD84D"/>
-  <circle cx="172" cy="60" r="2.25" fill="#E07A2E"/>
+  <circle cx="186" cy="56" r="3.6" fill="url(#u336_g2)"/>
+  <circle cx="177.0" cy="60.0" r="3.5" fill="url(#u336_g3)"/>
+  <circle cx="173.5" cy="64.8" r="3.5" fill="url(#u336_g3)"/>
+  <circle cx="168.0" cy="62.9" r="3.5" fill="url(#u336_g3)"/>
+  <circle cx="168.0" cy="57.1" r="3.5" fill="url(#u336_g3)"/>
+  <circle cx="173.5" cy="55.2" r="3.5" fill="url(#u336_g3)"/>
+  <circle cx="172" cy="60" r="2.25" fill="url(#u336_g4)"/>
 </svg>

@@ -1,12 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <rect x="88" y="120" width="24" height="74" rx="6" fill="#8A5A2B" stroke="#6A4020" stroke-width="3"/>
-  <circle cx="100" cy="80" r="56" fill="#5DB64E" stroke="#3F8F3A" stroke-width="4"/>
-  <circle cx="64" cy="100" r="34" fill="#6CCB5F"/>
-  <circle cx="136" cy="100" r="34" fill="#6CCB5F"/>
-  <circle cx="100" cy="60" r="34" fill="#7DD86E"/>
-  <circle cx="70" cy="80" r="7" fill="#E5484D" stroke="#A0202A" stroke-width="1.5"/>
-  <circle cx="120" cy="60" r="7" fill="#E5484D" stroke="#A0202A" stroke-width="1.5"/>
-  <circle cx="130" cy="110" r="7" fill="#E5484D" stroke="#A0202A" stroke-width="1.5"/>
-  <circle cx="84" cy="120" r="7" fill="#E5484D" stroke="#A0202A" stroke-width="1.5"/>
-  <circle cx="104" cy="92" r="7" fill="#E5484D" stroke="#A0202A" stroke-width="1.5"/>
+  <defs>
+    <linearGradient id="u177_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A6825E"/><stop offset="55%" stop-color="#8A5A2B"/><stop offset="100%" stop-color="#6E4822"/></linearGradient>
+    <linearGradient id="u177_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#84C878"/><stop offset="55%" stop-color="#5DB64E"/><stop offset="100%" stop-color="#4A923E"/></linearGradient>
+    <linearGradient id="u177_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8FD785"/><stop offset="55%" stop-color="#6CCB5F"/><stop offset="100%" stop-color="#56A24C"/></linearGradient>
+    <linearGradient id="u177_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9CE191"/><stop offset="55%" stop-color="#7DD86E"/><stop offset="100%" stop-color="#64AD58"/></linearGradient>
+    <linearGradient id="u177_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EB7478"/><stop offset="55%" stop-color="#E5484D"/><stop offset="100%" stop-color="#B73A3E"/></linearGradient>
+  </defs>
+  <rect x="88" y="120" width="24" height="74" rx="6" fill="url(#u177_g0)" stroke="#6A4020" stroke-width="3"/>
+  <circle cx="100" cy="80" r="56" fill="url(#u177_g1)" stroke="#3F8F3A" stroke-width="4"/>
+  <circle cx="64" cy="100" r="34" fill="url(#u177_g2)"/>
+  <circle cx="136" cy="100" r="34" fill="url(#u177_g2)"/>
+  <circle cx="100" cy="60" r="34" fill="url(#u177_g3)"/>
+  <circle cx="70" cy="80" r="7" fill="url(#u177_g4)" stroke="#A0202A" stroke-width="1.5"/>
+  <circle cx="120" cy="60" r="7" fill="url(#u177_g4)" stroke="#A0202A" stroke-width="1.5"/>
+  <circle cx="130" cy="110" r="7" fill="url(#u177_g4)" stroke="#A0202A" stroke-width="1.5"/>
+  <circle cx="84" cy="120" r="7" fill="url(#u177_g4)" stroke="#A0202A" stroke-width="1.5"/>
+  <circle cx="104" cy="92" r="7" fill="url(#u177_g4)" stroke="#A0202A" stroke-width="1.5"/>
 </svg>

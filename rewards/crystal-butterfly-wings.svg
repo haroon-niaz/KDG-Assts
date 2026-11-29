@@ -1,15 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u363_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u363_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
   <!-- Upper left & right crystal wings -->
-  <path d="M144,224 C96,144 26,136 16,184 C10,214 54,254 114,256 Z" fill="{{color}}" stroke="#F2C230" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M156,224 C204,144 274,136 284,184 C290,214 246,254 186,256 Z" fill="{{color}}" stroke="#F2C230" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M144,224 C96,144 26,136 16,184 C10,214 54,254 114,256 Z" fill="url(#u363_g0)" stroke="#F2C230" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M156,224 C204,144 274,136 284,184 C290,214 246,254 186,256 Z" fill="url(#u363_g0)" stroke="#F2C230" stroke-width="3" stroke-linejoin="round"/>
   <!-- Lower left & right crystal wings -->
-  <path d="M138,248 C78,246 44,284 60,316 C76,342 124,322 142,272 Z" fill="{{light}}" stroke="#F2C230" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M162,248 C222,246 256,284 240,316 C224,342 176,322 158,272 Z" fill="{{light}}" stroke="#F2C230" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M138,248 C78,246 44,284 60,316 C76,342 124,322 142,272 Z" fill="url(#u363_g1)" stroke="#F2C230" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M162,248 C222,246 256,284 240,316 C224,342 176,322 158,272 Z" fill="url(#u363_g1)" stroke="#F2C230" stroke-width="3" stroke-linejoin="round"/>
   <!-- Glowing crystal spots -->
   <circle cx="58" cy="192" r="14" fill="#FFFFFF" opacity="0.7" stroke="#F2C230" stroke-width="1.5"/>
   <circle cx="242" cy="192" r="14" fill="#FFFFFF" opacity="0.7" stroke="#F2C230" stroke-width="1.5"/>
-  <circle cx="88" cy="296" r="10" fill="{{color}}" stroke="#F2C230" stroke-width="1.5"/>
-  <circle cx="212" cy="296" r="10" fill="{{color}}" stroke="#F2C230" stroke-width="1.5"/>
+  <circle cx="88" cy="296" r="10" fill="url(#u363_g0)" stroke="#F2C230" stroke-width="1.5"/>
+  <circle cx="212" cy="296" r="10" fill="url(#u363_g0)" stroke="#F2C230" stroke-width="1.5"/>
   <!-- Twinkle sparkles -->
   <path d="M36,160 L37.5,164.5 L42,166 L37.5,167.5 L36,172 L34.5,167.5 L30,166 L34.5,164.5 Z" fill="#FFFFFF"/>
   <path d="M264,160 L265.5,164.5 L270,166 L265.5,167.5 L264,172 L262.5,167.5 L258,166 L262.5,164.5 Z" fill="#FFFFFF"/>

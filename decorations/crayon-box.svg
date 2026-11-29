@@ -1,11 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <rect x="40" y="90" width="120" height="100" rx="6" fill="#FFD84D" stroke="#C9A020" stroke-width="3"/>
-  <rect x="40" y="130" width="120" height="30" rx="0" fill="#4FA3F7"/>
-  <path d="M48,90 L48,50 L55,36 L62,50 L62,90 Z" fill="#E5484D" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M65,90 L65,50 L72,36 L79,50 L79,90 Z" fill="#FF9F1C" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M82,90 L82,50 L89,36 L96,50 L96,90 Z" fill="#FFD84D" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M99,90 L99,50 L106,36 L113,50 L113,90 Z" fill="#6CCB5F" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M116,90 L116,50 L123,36 L130,50 L130,90 Z" fill="#4FA3F7" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M133,90 L133,50 L140,36 L147,50 L147,90 Z" fill="#A674E8" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u128_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u128_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#79B9F9"/><stop offset="55%" stop-color="#4FA3F7"/><stop offset="100%" stop-color="#3F82C6"/></linearGradient>
+    <linearGradient id="u128_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EB7478"/><stop offset="55%" stop-color="#E5484D"/><stop offset="100%" stop-color="#B73A3E"/></linearGradient>
+    <linearGradient id="u128_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFB652"/><stop offset="55%" stop-color="#FF9F1C"/><stop offset="100%" stop-color="#CC7F16"/></linearGradient>
+    <linearGradient id="u128_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8FD785"/><stop offset="55%" stop-color="#6CCB5F"/><stop offset="100%" stop-color="#56A24C"/></linearGradient>
+    <linearGradient id="u128_g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#BB95EE"/><stop offset="55%" stop-color="#A674E8"/><stop offset="100%" stop-color="#855DBA"/></linearGradient>
+  </defs>
+  <rect x="40" y="90" width="120" height="100" rx="6" fill="url(#u128_g0)" stroke="#C9A020" stroke-width="3"/>
+  <rect x="40" y="130" width="120" height="30" rx="0" fill="url(#u128_g1)"/>
+  <path d="M48,90 L48,50 L55,36 L62,50 L62,90 Z" fill="url(#u128_g2)" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M65,90 L65,50 L72,36 L79,50 L79,90 Z" fill="url(#u128_g3)" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M82,90 L82,50 L89,36 L96,50 L96,90 Z" fill="url(#u128_g0)" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M99,90 L99,50 L106,36 L113,50 L113,90 Z" fill="url(#u128_g4)" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M116,90 L116,50 L123,36 L130,50 L130,90 Z" fill="url(#u128_g1)" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M133,90 L133,50 L140,36 L147,50 L147,90 Z" fill="url(#u128_g5)" stroke="#00000040" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M100.0,133.0 L103.2,140.6 L111.4,141.3 L105.1,146.7 L107.1,154.7 L100.0,150.4 L92.9,154.7 L94.9,146.7 L88.6,141.3 L96.8,140.6 Z" fill="#FFFFFF"/>
 </svg>

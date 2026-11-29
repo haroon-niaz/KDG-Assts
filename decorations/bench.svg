@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <rect x="24" y="80" width="152" height="18" rx="4" fill="#C98A4B" stroke="#8A5A2B" stroke-width="3"/>
-  <rect x="24" y="104" width="152" height="18" rx="4" fill="#C98A4B" stroke="#8A5A2B" stroke-width="3"/>
-  <rect x="20" y="128" width="160" height="20" rx="4" fill="#C98A4B" stroke="#8A5A2B" stroke-width="3"/>
-  <rect x="32" y="148" width="12" height="40" rx="0" fill="#3A3340"/>
-  <rect x="156" y="148" width="12" height="40" rx="0" fill="#3A3340"/>
-  <rect x="32" y="80" width="10" height="68" rx="0" fill="#3A3340"/>
-  <rect x="158" y="80" width="10" height="68" rx="0" fill="#3A3340"/>
+  <defs>
+    <linearGradient id="u122_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D6A676"/><stop offset="55%" stop-color="#C98A4B"/><stop offset="100%" stop-color="#A16E3C"/></linearGradient>
+    <linearGradient id="u122_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#69646E"/><stop offset="55%" stop-color="#3A3340"/><stop offset="100%" stop-color="#2E2933"/></linearGradient>
+  </defs>
+  <rect x="24" y="80" width="152" height="18" rx="4" fill="url(#u122_g0)" stroke="#8A5A2B" stroke-width="3"/>
+  <rect x="24" y="104" width="152" height="18" rx="4" fill="url(#u122_g0)" stroke="#8A5A2B" stroke-width="3"/>
+  <rect x="20" y="128" width="160" height="20" rx="4" fill="url(#u122_g0)" stroke="#8A5A2B" stroke-width="3"/>
+  <rect x="32" y="148" width="12" height="40" rx="0" fill="url(#u122_g1)"/>
+  <rect x="156" y="148" width="12" height="40" rx="0" fill="url(#u122_g1)"/>
+  <rect x="32" y="80" width="10" height="68" rx="0" fill="url(#u122_g1)"/>
+  <rect x="158" y="80" width="10" height="68" rx="0" fill="url(#u122_g1)"/>
 </svg>

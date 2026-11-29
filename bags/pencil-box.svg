@@ -1,15 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M52,314 L112,314 L112,342 L52,342 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M52,314 L112,314 L112,322 L52,322 Z" fill="{{dark}}"/>
-  <path d="M60,300 L66,300 L66,316 L60,316 Z" fill="#FF6B6B"/>
-  <path d="M60,300 L63,292 L66,300 Z" fill="#F2D6A2"/>
-  <path d="M70,300 L76,300 L76,316 L70,316 Z" fill="#FFD84D"/>
-  <path d="M70,300 L73,292 L76,300 Z" fill="#F2D6A2"/>
-  <path d="M80,300 L86,300 L86,316 L80,316 Z" fill="#6CCB5F"/>
-  <path d="M80,300 L83,292 L86,300 Z" fill="#F2D6A2"/>
-  <path d="M90,300 L96,300 L96,316 L90,316 Z" fill="#5DB4F5"/>
-  <path d="M90,300 L93,292 L96,300 Z" fill="#F2D6A2"/>
-  <path d="M100.0,327.0 L101.3,330.2 L104.8,330.5 L102.1,332.7 L102.9,336.0 L100.0,334.2 L97.1,336.0 L97.9,332.7 L95.2,330.5 L98.7,330.2 Z" fill="#E8B828"/>
-  <circle cx="66" cy="332" r="3" fill="{{light}}"/>
-  <circle cx="78" cy="332" r="3" fill="{{light}}"/>
+  <defs>
+    <linearGradient id="u72_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u72_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{color}}"/><stop offset="60%" stop-color="{{dark}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u72_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF8F8F"/><stop offset="55%" stop-color="#FF6B6B"/><stop offset="100%" stop-color="#CC5656"/></linearGradient>
+    <linearGradient id="u72_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5E0B8"/><stop offset="55%" stop-color="#F2D6A2"/><stop offset="100%" stop-color="#C2AB82"/></linearGradient>
+    <linearGradient id="u72_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u72_g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8FD785"/><stop offset="55%" stop-color="#6CCB5F"/><stop offset="100%" stop-color="#56A24C"/></linearGradient>
+    <linearGradient id="u72_g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#84C6F7"/><stop offset="55%" stop-color="#5DB4F5"/><stop offset="100%" stop-color="#4A90C4"/></linearGradient>
+    <linearGradient id="u72_g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEC95C"/><stop offset="55%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+    <linearGradient id="u72_g8" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
+  <path d="M52,314 L112,314 L112,342 L52,342 Z" fill="url(#u72_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M52,314 L112,314 L112,322 L52,322 Z" fill="url(#u72_g1)"/>
+  <path d="M60,300 L66,300 L66,316 L60,316 Z" fill="url(#u72_g2)"/>
+  <path d="M60,300 L63,292 L66,300 Z" fill="url(#u72_g3)"/>
+  <path d="M70,300 L76,300 L76,316 L70,316 Z" fill="url(#u72_g4)"/>
+  <path d="M70,300 L73,292 L76,300 Z" fill="url(#u72_g3)"/>
+  <path d="M80,300 L86,300 L86,316 L80,316 Z" fill="url(#u72_g5)"/>
+  <path d="M80,300 L83,292 L86,300 Z" fill="url(#u72_g3)"/>
+  <path d="M90,300 L96,300 L96,316 L90,316 Z" fill="url(#u72_g6)"/>
+  <path d="M90,300 L93,292 L96,300 Z" fill="url(#u72_g3)"/>
+  <path d="M100.0,327.0 L101.3,330.2 L104.8,330.5 L102.1,332.7 L102.9,336.0 L100.0,334.2 L97.1,336.0 L97.9,332.7 L95.2,330.5 L98.7,330.2 Z" fill="url(#u72_g7)"/>
+  <circle cx="66" cy="332" r="3" fill="url(#u72_g8)"/>
+  <circle cx="78" cy="332" r="3" fill="url(#u72_g8)"/>
 </svg>

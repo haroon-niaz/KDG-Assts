@@ -1,24 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
-  <path d="M74.5,335.6 L74.8,336.3 L75.5,336.4 L75.0,336.9 L75.1,337.6 L74.5,337.2 L73.9,337.6 L74.0,336.9 L73.5,336.4 L74.2,336.3 Z" fill="#F2C230"/>
+  <defs>
+    <linearGradient id="u67_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5A6485"/><stop offset="55%" stop-color="#26335F"/><stop offset="100%" stop-color="#1E294C"/></linearGradient>
+    <linearGradient id="u67_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5D162"/><stop offset="55%" stop-color="#F2C230"/><stop offset="100%" stop-color="#C29B26"/></linearGradient>
+  </defs>
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u67_g0)" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M74.5,335.6 L74.8,336.3 L75.5,336.4 L75.0,336.9 L75.1,337.6 L74.5,337.2 L73.9,337.6 L74.0,336.9 L73.5,336.4 L74.2,336.3 Z" fill="url(#u67_g1)"/>
   <circle cx="74.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="#F2C230" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u67_g1)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="79.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
-  <path d="M84.5,338.6 L84.8,339.3 L85.5,339.4 L85.0,339.9 L85.1,340.6 L84.5,340.2 L83.9,340.6 L84.0,339.9 L83.5,339.4 L84.2,339.3 Z" fill="#F2C230"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u67_g0)" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M84.5,338.6 L84.8,339.3 L85.5,339.4 L85.0,339.9 L85.1,340.6 L84.5,340.2 L83.9,340.6 L84.0,339.9 L83.5,339.4 L84.2,339.3 Z" fill="url(#u67_g1)"/>
   <circle cx="84.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="#F2C230" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u67_g1)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="89.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
-  <path d="M74.5,335.6 L74.8,336.3 L75.5,336.4 L75.0,336.9 L75.1,337.6 L74.5,337.2 L73.9,337.6 L74.0,336.9 L73.5,336.4 L74.2,336.3 Z" fill="#F2C230"/>
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u67_g0)" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M74.5,335.6 L74.8,336.3 L75.5,336.4 L75.0,336.9 L75.1,337.6 L74.5,337.2 L73.9,337.6 L74.0,336.9 L73.5,336.4 L74.2,336.3 Z" fill="url(#u67_g1)"/>
   <circle cx="74.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="#F2C230" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u67_g1)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="79.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="#26335F" stroke="{{dark}}" stroke-width="0.45"/>
-  <path d="M84.5,338.6 L84.8,339.3 L85.5,339.4 L85.0,339.9 L85.1,340.6 L84.5,340.2 L83.9,340.6 L84.0,339.9 L83.5,339.4 L84.2,339.3 Z" fill="#F2C230"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u67_g0)" stroke="{{dark}}" stroke-width="0.45"/>
+  <path d="M84.5,338.6 L84.8,339.3 L85.5,339.4 L85.0,339.9 L85.1,340.6 L84.5,340.2 L83.9,340.6 L84.0,339.9 L83.5,339.4 L84.2,339.3 Z" fill="url(#u67_g1)"/>
   <circle cx="84.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="#F2C230" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u67_g1)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="89.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
   </g>
 </svg>

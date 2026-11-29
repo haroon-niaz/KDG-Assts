@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M135,134 Q141,125 147,128 Q150,130 153,128 Q159,125 165,134 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M135,134 Q150,148 165,134 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u354_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M135,134 Q141,125 147,128 Q150,130 153,128 Q159,125 165,134 Z" fill="url(#u354_g0)" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M135,134 Q150,148 165,134 Z" fill="url(#u354_g0)" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M137,134 L163,134" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M141.0,129.2 L141.4,130.6 L142.8,131.0 L141.4,131.4 L141.0,132.8 L140.6,131.4 L139.2,131.0 L140.6,130.6 Z" fill="#FFFFFF"/>
   <path d="M150.0,138.2 L150.4,139.6 L151.8,140.0 L150.4,140.4 L150.0,141.8 L149.6,140.4 L148.2,140.0 L149.6,139.6 Z" fill="#FFFFFF"/>

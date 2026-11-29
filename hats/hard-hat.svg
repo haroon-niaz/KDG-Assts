@@ -1,5 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M98,72 Q98,22 150,20 Q202,22 202,72 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M86,70 L214,70 Q216,80 206,80 L94,80 Q84,80 86,70 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M140,22 L160,22 L162,70 L138,70 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u315_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u315_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
+  <path d="M98,72 Q98,22 150,20 Q202,22 202,72 Z" fill="url(#u315_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M86,70 L214,70 Q216,80 206,80 L94,80 Q84,80 86,70 Z" fill="url(#u315_g0)" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M140,22 L160,22 L162,70 L138,70 Z" fill="url(#u315_g1)" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

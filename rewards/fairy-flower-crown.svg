@@ -1,36 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u365_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#66AB62"/><stop offset="30%" stop-color="#7FD67A"/><stop offset="52%" stop-color="#9EE09A"/><stop offset="78%" stop-color="#7FD67A"/><stop offset="100%" stop-color="#66AB62"/></linearGradient>
+    <linearGradient id="u365_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u365_g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#CCAD3E"/><stop offset="30%" stop-color="#FFD84D"/><stop offset="52%" stop-color="#FFE178"/><stop offset="78%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u365_g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
   <!-- Leafy vine base -->
   <path d="M98,62 Q150,38 202,62" fill="none" stroke="#4E9A3A" stroke-width="5" stroke-linecap="round"/>
-  <ellipse cx="104" cy="54" rx="10" ry="5" fill="#7FD67A" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(-25 104 54)"/>
-  <ellipse cx="196" cy="54" rx="10" ry="5" fill="#7FD67A" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(25 196 54)"/>
-  <ellipse cx="130" cy="40" rx="10" ry="5" fill="#7FD67A" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(-12 130 40)"/>
-  <ellipse cx="170" cy="40" rx="10" ry="5" fill="#7FD67A" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(12 170 40)"/>
+  <ellipse cx="104" cy="54" rx="10" ry="5" fill="url(#u365_g0)" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(-25 104 54)"/>
+  <ellipse cx="196" cy="54" rx="10" ry="5" fill="url(#u365_g0)" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(25 196 54)"/>
+  <ellipse cx="130" cy="40" rx="10" ry="5" fill="url(#u365_g0)" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(-12 130 40)"/>
+  <ellipse cx="170" cy="40" rx="10" ry="5" fill="url(#u365_g0)" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(12 170 40)"/>
   <!-- Left flower -->
   <g transform="translate(116 44)">
-    <circle cx="0" cy="-8" r="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4"/>
-    <circle cx="8" cy="-2" r="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4"/>
-    <circle cx="5" cy="7" r="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4"/>
-    <circle cx="-5" cy="7" r="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4"/>
-    <circle cx="-8" cy="-2" r="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4"/>
-    <circle cx="0" cy="0" r="5" fill="#FFD84D" stroke="#B87A14" stroke-width="1.2"/>
+    <circle cx="0" cy="-8" r="6" fill="url(#u365_g1)" stroke="{{dark}}" stroke-width="1.4"/>
+    <circle cx="8" cy="-2" r="6" fill="url(#u365_g1)" stroke="{{dark}}" stroke-width="1.4"/>
+    <circle cx="5" cy="7" r="6" fill="url(#u365_g1)" stroke="{{dark}}" stroke-width="1.4"/>
+    <circle cx="-5" cy="7" r="6" fill="url(#u365_g1)" stroke="{{dark}}" stroke-width="1.4"/>
+    <circle cx="-8" cy="-2" r="6" fill="url(#u365_g1)" stroke="{{dark}}" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="5" fill="url(#u365_g2)" stroke="#B87A14" stroke-width="1.2"/>
   </g>
   <!-- Right flower -->
   <g transform="translate(184 44)">
-    <circle cx="0" cy="-8" r="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4"/>
-    <circle cx="8" cy="-2" r="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4"/>
-    <circle cx="5" cy="7" r="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4"/>
-    <circle cx="-5" cy="7" r="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4"/>
-    <circle cx="-8" cy="-2" r="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4"/>
-    <circle cx="0" cy="0" r="5" fill="#FFD84D" stroke="#B87A14" stroke-width="1.2"/>
+    <circle cx="0" cy="-8" r="6" fill="url(#u365_g1)" stroke="{{dark}}" stroke-width="1.4"/>
+    <circle cx="8" cy="-2" r="6" fill="url(#u365_g1)" stroke="{{dark}}" stroke-width="1.4"/>
+    <circle cx="5" cy="7" r="6" fill="url(#u365_g1)" stroke="{{dark}}" stroke-width="1.4"/>
+    <circle cx="-5" cy="7" r="6" fill="url(#u365_g1)" stroke="{{dark}}" stroke-width="1.4"/>
+    <circle cx="-8" cy="-2" r="6" fill="url(#u365_g1)" stroke="{{dark}}" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="5" fill="url(#u365_g2)" stroke="#B87A14" stroke-width="1.2"/>
   </g>
   <!-- Center hero flower -->
   <g transform="translate(150 32)">
-    <circle cx="0" cy="-10" r="7.5" fill="{{color}}" stroke="{{dark}}" stroke-width="1.6"/>
-    <circle cx="9.5" cy="-3" r="7.5" fill="{{color}}" stroke="{{dark}}" stroke-width="1.6"/>
-    <circle cx="6" cy="8" r="7.5" fill="{{color}}" stroke="{{dark}}" stroke-width="1.6"/>
-    <circle cx="-6" cy="8" r="7.5" fill="{{color}}" stroke="{{dark}}" stroke-width="1.6"/>
-    <circle cx="-9.5" cy="-3" r="7.5" fill="{{color}}" stroke="{{dark}}" stroke-width="1.6"/>
-    <circle cx="0" cy="0" r="6" fill="#FFD84D" stroke="#B87A14" stroke-width="1.4"/>
+    <circle cx="0" cy="-10" r="7.5" fill="url(#u365_g3)" stroke="{{dark}}" stroke-width="1.6"/>
+    <circle cx="9.5" cy="-3" r="7.5" fill="url(#u365_g3)" stroke="{{dark}}" stroke-width="1.6"/>
+    <circle cx="6" cy="8" r="7.5" fill="url(#u365_g3)" stroke="{{dark}}" stroke-width="1.6"/>
+    <circle cx="-6" cy="8" r="7.5" fill="url(#u365_g3)" stroke="{{dark}}" stroke-width="1.6"/>
+    <circle cx="-9.5" cy="-3" r="7.5" fill="url(#u365_g3)" stroke="{{dark}}" stroke-width="1.6"/>
+    <circle cx="0" cy="0" r="6" fill="url(#u365_g2)" stroke="#B87A14" stroke-width="1.4"/>
   </g>
   <!-- Sparkles -->
   <path d="M150,8 L151.2,11.8 L155,13 L151.2,14.2 L150,18 L148.8,14.2 L145,13 L148.8,11.8 Z" fill="#FFFFFF"/>

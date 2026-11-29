@@ -1,18 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u90_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u90_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D6DAE0"/><stop offset="55%" stop-color="#C9CED6"/><stop offset="100%" stop-color="#A1A5AB"/></linearGradient>
+    <linearGradient id="u90_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u90_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE7D4"/><stop offset="55%" stop-color="#FFE0C7"/><stop offset="100%" stop-color="#CCB39F"/></linearGradient>
+    <linearGradient id="u90_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#69646E"/><stop offset="55%" stop-color="#3A3340"/><stop offset="100%" stop-color="#2E2933"/></linearGradient>
+    <linearGradient id="u90_g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFAAD4"/><stop offset="55%" stop-color="#FF8FC7"/><stop offset="100%" stop-color="#CC729F"/></linearGradient>
+  </defs>
   <!-- Spiral notebook -->
-  <rect x="204" y="274" width="50" height="66" rx="5" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5"/>
+  <rect x="204" y="274" width="50" height="66" rx="5" fill="url(#u90_g0)" stroke="{{dark}}" stroke-width="2.5"/>
   <rect x="212" y="284" width="34" height="16" rx="3" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.2"/>
   <!-- Spiral rings -->
-  <circle cx="204" cy="284" r="3" fill="#C9CED6" stroke="#5A6370" stroke-width="1"/>
-  <circle cx="204" cy="296" r="3" fill="#C9CED6" stroke="#5A6370" stroke-width="1"/>
-  <circle cx="204" cy="308" r="3" fill="#C9CED6" stroke="#5A6370" stroke-width="1"/>
-  <circle cx="204" cy="320" r="3" fill="#C9CED6" stroke="#5A6370" stroke-width="1"/>
-  <circle cx="204" cy="332" r="3" fill="#C9CED6" stroke="#5A6370" stroke-width="1"/>
+  <circle cx="204" cy="284" r="3" fill="url(#u90_g1)" stroke="#5A6370" stroke-width="1"/>
+  <circle cx="204" cy="296" r="3" fill="url(#u90_g1)" stroke="#5A6370" stroke-width="1"/>
+  <circle cx="204" cy="308" r="3" fill="url(#u90_g1)" stroke="#5A6370" stroke-width="1"/>
+  <circle cx="204" cy="320" r="3" fill="url(#u90_g1)" stroke="#5A6370" stroke-width="1"/>
+  <circle cx="204" cy="332" r="3" fill="url(#u90_g1)" stroke="#5A6370" stroke-width="1"/>
   <!-- Tucked yellow pencil -->
   <g transform="translate(248 290) rotate(12)">
-    <rect x="-3.5" y="-22" width="7" height="36" rx="1" fill="#FFD84D" stroke="#B88E14" stroke-width="1.4"/>
-    <polygon points="-3.5,-22 3.5,-22 0,-30" fill="#FFE0C7" stroke="#B88E14" stroke-width="1.2"/>
-    <polygon points="-1.2,-27 1.2,-27 0,-30" fill="#3A3340"/>
-    <rect x="-3.5" y="14" width="7" height="5" rx="1" fill="#FF8FC7" stroke="#B83E7A" stroke-width="1.2"/>
+    <rect x="-3.5" y="-22" width="7" height="36" rx="1" fill="url(#u90_g2)" stroke="#B88E14" stroke-width="1.4"/>
+    <polygon points="-3.5,-22 3.5,-22 0,-30" fill="url(#u90_g3)" stroke="#B88E14" stroke-width="1.2"/>
+    <polygon points="-1.2,-27 1.2,-27 0,-30" fill="url(#u90_g4)"/>
+    <rect x="-3.5" y="14" width="7" height="5" rx="1" fill="url(#u90_g5)" stroke="#B83E7A" stroke-width="1.2"/>
   </g>
 </svg>

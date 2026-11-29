@@ -1,36 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u61_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B77C5F"/><stop offset="55%" stop-color="#A0522D"/><stop offset="100%" stop-color="#804224"/></linearGradient>
+  </defs>
   <circle cx="82" cy="326" r="12.5" fill="none"/>
   <circle cx="82" cy="328" r="4" fill="none" stroke="#A0522D" stroke-width="1.2"/>
-  <circle cx="82" cy="328" r="1.2" fill="#A0522D"/>
-  <circle cx="89.0" cy="328.0" r="1.4" fill="#A0522D"/>
-  <circle cx="85.5" cy="334.1" r="1.4" fill="#A0522D"/>
-  <circle cx="78.5" cy="334.1" r="1.4" fill="#A0522D"/>
-  <circle cx="75.0" cy="328.0" r="1.4" fill="#A0522D"/>
-  <circle cx="78.5" cy="321.9" r="1.4" fill="#A0522D"/>
-  <circle cx="85.5" cy="321.9" r="1.4" fill="#A0522D"/>
+  <circle cx="82" cy="328" r="1.2" fill="url(#u61_g0)"/>
+  <circle cx="89.0" cy="328.0" r="1.4" fill="url(#u61_g0)"/>
+  <circle cx="85.5" cy="334.1" r="1.4" fill="url(#u61_g0)"/>
+  <circle cx="78.5" cy="334.1" r="1.4" fill="url(#u61_g0)"/>
+  <circle cx="75.0" cy="328.0" r="1.4" fill="url(#u61_g0)"/>
+  <circle cx="78.5" cy="321.9" r="1.4" fill="url(#u61_g0)"/>
+  <circle cx="85.5" cy="321.9" r="1.4" fill="url(#u61_g0)"/>
   <path d="M74,318 Q82,314 90,318" fill="none" stroke="#A0522D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="78" cy="320" r="0.9" fill="#A0522D"/>
-  <circle cx="86" cy="320" r="0.9" fill="#A0522D"/>
+  <circle cx="78" cy="320" r="0.9" fill="url(#u61_g0)"/>
+  <circle cx="86" cy="320" r="0.9" fill="url(#u61_g0)"/>
   <path d="M76,306 Q84,302 92,306" fill="none" stroke="#A0522D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M78,300 Q85,296 92,300" fill="none" stroke="#A0522D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="80" cy="294" r="1" fill="#A0522D"/>
-  <circle cx="88" cy="293" r="1" fill="#A0522D"/>
+  <circle cx="80" cy="294" r="1" fill="url(#u61_g0)"/>
+  <circle cx="88" cy="293" r="1" fill="url(#u61_g0)"/>
   <g transform="matrix(-1 0 0 1 300 0)">
   <circle cx="82" cy="326" r="12.5" fill="none"/>
   <circle cx="82" cy="328" r="4" fill="none" stroke="#A0522D" stroke-width="1.2"/>
-  <circle cx="82" cy="328" r="1.2" fill="#A0522D"/>
-  <circle cx="89.0" cy="328.0" r="1.4" fill="#A0522D"/>
-  <circle cx="85.5" cy="334.1" r="1.4" fill="#A0522D"/>
-  <circle cx="78.5" cy="334.1" r="1.4" fill="#A0522D"/>
-  <circle cx="75.0" cy="328.0" r="1.4" fill="#A0522D"/>
-  <circle cx="78.5" cy="321.9" r="1.4" fill="#A0522D"/>
-  <circle cx="85.5" cy="321.9" r="1.4" fill="#A0522D"/>
+  <circle cx="82" cy="328" r="1.2" fill="url(#u61_g0)"/>
+  <circle cx="89.0" cy="328.0" r="1.4" fill="url(#u61_g0)"/>
+  <circle cx="85.5" cy="334.1" r="1.4" fill="url(#u61_g0)"/>
+  <circle cx="78.5" cy="334.1" r="1.4" fill="url(#u61_g0)"/>
+  <circle cx="75.0" cy="328.0" r="1.4" fill="url(#u61_g0)"/>
+  <circle cx="78.5" cy="321.9" r="1.4" fill="url(#u61_g0)"/>
+  <circle cx="85.5" cy="321.9" r="1.4" fill="url(#u61_g0)"/>
   <path d="M74,318 Q82,314 90,318" fill="none" stroke="#A0522D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="78" cy="320" r="0.9" fill="#A0522D"/>
-  <circle cx="86" cy="320" r="0.9" fill="#A0522D"/>
+  <circle cx="78" cy="320" r="0.9" fill="url(#u61_g0)"/>
+  <circle cx="86" cy="320" r="0.9" fill="url(#u61_g0)"/>
   <path d="M76,306 Q84,302 92,306" fill="none" stroke="#A0522D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M78,300 Q85,296 92,300" fill="none" stroke="#A0522D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="80" cy="294" r="1" fill="#A0522D"/>
-  <circle cx="88" cy="293" r="1" fill="#A0522D"/>
+  <circle cx="80" cy="294" r="1" fill="url(#u61_g0)"/>
+  <circle cx="88" cy="293" r="1" fill="url(#u61_g0)"/>
   </g>
 </svg>

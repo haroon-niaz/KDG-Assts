@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u368_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u368_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{color}}"/><stop offset="60%" stop-color="{{dark}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
   <line x1="219" y1="330" x2="229" y2="258" stroke="#C9CED6" stroke-width="7" stroke-linecap="round"/>
   <line x1="219" y1="330" x2="229" y2="258" stroke="#F7F4F0" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="230" cy="234" r="26" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="234" r="26" fill="url(#u368_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M226,234 A4,4 0 1,1 234,234 A8,8 0 1,1 218,234 A12,12 0 1,1 242,234 A16,16 0 1,1 210,234 A20,20 0 1,1 250,234" fill="none" stroke="{{light}}" stroke-width="4.5" stroke-linecap="round"/>
-  <path d="M228,262 L214,254 L216,270 Z M230,262 L244,254 L242,270 Z" fill="{{dark}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round"/>
-  <circle cx="229" cy="262" r="4" fill="{{dark}}"/>
+  <path d="M228,262 L214,254 L216,270 Z M230,262 L244,254 L242,270 Z" fill="url(#u368_g1)" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="229" cy="262" r="4" fill="url(#u368_g1)"/>
   <circle cx="218" cy="220" r="4" fill="#FFFFFF" fill-opacity="0.8"/>
 </svg>

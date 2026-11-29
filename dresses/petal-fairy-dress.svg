@@ -1,21 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="106" cy="330" rx="16" ry="34" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(28 106 330)"/>
-  <ellipse cx="194" cy="330" rx="16" ry="34" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(-28 194 330)"/>
-  <ellipse cx="124" cy="340" rx="16.8" ry="35.7" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(12 124 340)"/>
-  <ellipse cx="176" cy="340" rx="16.8" ry="35.7" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(-12 176 340)"/>
-  <ellipse cx="150" cy="340" rx="16.8" ry="35.7" fill="{{color}}" stroke="{{dark}}" stroke-width="2" transform="rotate(0 150 340)"/>
-  <ellipse cx="124" cy="352" rx="10" ry="22" fill="{{light}}" transform="rotate(12 124 340)"/>
-  <ellipse cx="176" cy="352" rx="10" ry="22" fill="{{light}}" transform="rotate(-12 176 340)"/>
-  <ellipse cx="150" cy="352" rx="10" ry="22" fill="{{light}}" transform="rotate(0 150 340)"/>
-  <path d="M114,170 Q150,186 186,170 L188,286 L112,286 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u217_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u217_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u217_g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#72A958"/><stop offset="30%" stop-color="#8ED36E"/><stop offset="52%" stop-color="#A9DE91"/><stop offset="78%" stop-color="#8ED36E"/><stop offset="100%" stop-color="#72A958"/></linearGradient>
+  </defs>
+  <ellipse cx="106" cy="330" rx="16" ry="34" fill="url(#u217_g0)" stroke="{{dark}}" stroke-width="2" transform="rotate(28 106 330)"/>
+  <ellipse cx="194" cy="330" rx="16" ry="34" fill="url(#u217_g0)" stroke="{{dark}}" stroke-width="2" transform="rotate(-28 194 330)"/>
+  <ellipse cx="124" cy="340" rx="16.8" ry="35.7" fill="url(#u217_g0)" stroke="{{dark}}" stroke-width="2" transform="rotate(12 124 340)"/>
+  <ellipse cx="176" cy="340" rx="16.8" ry="35.7" fill="url(#u217_g0)" stroke="{{dark}}" stroke-width="2" transform="rotate(-12 176 340)"/>
+  <ellipse cx="150" cy="340" rx="16.8" ry="35.7" fill="url(#u217_g0)" stroke="{{dark}}" stroke-width="2" transform="rotate(0 150 340)"/>
+  <ellipse cx="124" cy="352" rx="10" ry="22" fill="url(#u217_g1)" transform="rotate(12 124 340)"/>
+  <ellipse cx="176" cy="352" rx="10" ry="22" fill="url(#u217_g1)" transform="rotate(-12 176 340)"/>
+  <ellipse cx="150" cy="352" rx="10" ry="22" fill="url(#u217_g1)" transform="rotate(0 150 340)"/>
+  <path d="M114,170 Q150,186 186,170 L188,286 L112,286 Z" fill="url(#u217_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M150,186 L150,284" fill="none" stroke="{{dark}}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M150,214 Q130,206 116,218" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M150,214 Q170,206 184,218" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M150,248 Q130,240 116,252" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M150,248 Q170,240 184,252" fill="none" stroke="{{dark}}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="104" cy="176" rx="16" ry="9" fill="#8ED36E" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(-30 104 176)"/>
+  <ellipse cx="104" cy="176" rx="16" ry="9" fill="url(#u217_g2)" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(-30 104 176)"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <ellipse cx="104" cy="176" rx="16" ry="9" fill="#8ED36E" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(-30 104 176)"/>
+  <ellipse cx="104" cy="176" rx="16" ry="9" fill="url(#u217_g2)" stroke="#4E9A3A" stroke-width="1.5" transform="rotate(-30 104 176)"/>
   </g>
   <path d="M96.0,386.0 L96.8,389.2 L100.0,390.0 L96.8,390.8 L96.0,394.0 L95.2,390.8 L92.0,390.0 L95.2,389.2 Z" fill="#FFFFFF"/>
   <path d="M204.0,388.0 L204.8,391.2 L208.0,392.0 L204.8,392.8 L204.0,396.0 L203.2,392.8 L200.0,392.0 L203.2,391.2 Z" fill="#FFFFFF"/>

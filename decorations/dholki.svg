@@ -1,7 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <ellipse cx="48" cy="120" rx="22" ry="44" fill="#E8B26A" stroke="#8A5A2B" stroke-width="3"/>
-  <rect x="48" y="76" width="104" height="88" rx="0" fill="#D9442F" stroke="#8A2A1A" stroke-width="3"/>
-  <ellipse cx="152" cy="120" rx="22" ry="44" fill="#F2D09A" stroke="#8A5A2B" stroke-width="3"/>
+  <defs>
+    <linearGradient id="u130_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEC48E"/><stop offset="55%" stop-color="#E8B26A"/><stop offset="100%" stop-color="#BA8E55"/></linearGradient>
+    <linearGradient id="u130_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E27161"/><stop offset="55%" stop-color="#D9442F"/><stop offset="100%" stop-color="#AE3626"/></linearGradient>
+    <linearGradient id="u130_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5DBB2"/><stop offset="55%" stop-color="#F2D09A"/><stop offset="100%" stop-color="#C2A67B"/></linearGradient>
+    <linearGradient id="u130_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEC95C"/><stop offset="55%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+    <linearGradient id="u130_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFB652"/><stop offset="55%" stop-color="#FF9F1C"/><stop offset="100%" stop-color="#CC7F16"/></linearGradient>
+    <linearGradient id="u130_g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFDD78"/><stop offset="55%" stop-color="#FFD24D"/><stop offset="100%" stop-color="#CCA83E"/></linearGradient>
+  </defs>
+  <ellipse cx="48" cy="120" rx="22" ry="44" fill="url(#u130_g0)" stroke="#8A5A2B" stroke-width="3"/>
+  <rect x="48" y="76" width="104" height="88" rx="0" fill="url(#u130_g1)" stroke="#8A2A1A" stroke-width="3"/>
+  <ellipse cx="152" cy="120" rx="22" ry="44" fill="url(#u130_g2)" stroke="#8A5A2B" stroke-width="3"/>
   <path d="M48.0,76.0 L60.0,164.0" fill="none" stroke="#FFD24D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M61.0,76.0 L73.0,164.0" fill="none" stroke="#FFD24D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M74.0,76.0 L86.0,164.0" fill="none" stroke="#FFD24D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -18,22 +26,22 @@
   <path d="M125.0,76.0 L113.0,164.0" fill="none" stroke="#FFD24D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M138.0,76.0 L126.0,164.0" fill="none" stroke="#FFD24D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M151.0,76.0 L139.0,164.0" fill="none" stroke="#FFD24D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="48" y="76" width="104" height="8" rx="0" fill="#E8B828" stroke="#A87A10" stroke-width="1"/>
-  <rect x="48" y="156" width="104" height="8" rx="0" fill="#E8B828" stroke="#A87A10" stroke-width="1"/>
-  <circle cx="56" cy="70" r="6" fill="#FF9F1C" stroke="#E07A10" stroke-width="1"/>
-  <circle cx="56" cy="70" r="2.7" fill="#FFD24D"/>
-  <circle cx="69" cy="70" r="6" fill="#FFD24D" stroke="#E07A10" stroke-width="1"/>
-  <circle cx="69" cy="70" r="2.7" fill="#FFD24D"/>
-  <circle cx="82" cy="70" r="6" fill="#FF9F1C" stroke="#E07A10" stroke-width="1"/>
-  <circle cx="82" cy="70" r="2.7" fill="#FFD24D"/>
-  <circle cx="95" cy="70" r="6" fill="#FFD24D" stroke="#E07A10" stroke-width="1"/>
-  <circle cx="95" cy="70" r="2.7" fill="#FFD24D"/>
-  <circle cx="108" cy="70" r="6" fill="#FF9F1C" stroke="#E07A10" stroke-width="1"/>
-  <circle cx="108" cy="70" r="2.7" fill="#FFD24D"/>
-  <circle cx="121" cy="70" r="6" fill="#FFD24D" stroke="#E07A10" stroke-width="1"/>
-  <circle cx="121" cy="70" r="2.7" fill="#FFD24D"/>
-  <circle cx="134" cy="70" r="6" fill="#FF9F1C" stroke="#E07A10" stroke-width="1"/>
-  <circle cx="134" cy="70" r="2.7" fill="#FFD24D"/>
-  <circle cx="147" cy="70" r="6" fill="#FFD24D" stroke="#E07A10" stroke-width="1"/>
-  <circle cx="147" cy="70" r="2.7" fill="#FFD24D"/>
+  <rect x="48" y="76" width="104" height="8" rx="0" fill="url(#u130_g3)" stroke="#A87A10" stroke-width="1"/>
+  <rect x="48" y="156" width="104" height="8" rx="0" fill="url(#u130_g3)" stroke="#A87A10" stroke-width="1"/>
+  <circle cx="56" cy="70" r="6" fill="url(#u130_g4)" stroke="#E07A10" stroke-width="1"/>
+  <circle cx="56" cy="70" r="2.7" fill="url(#u130_g5)"/>
+  <circle cx="69" cy="70" r="6" fill="url(#u130_g5)" stroke="#E07A10" stroke-width="1"/>
+  <circle cx="69" cy="70" r="2.7" fill="url(#u130_g5)"/>
+  <circle cx="82" cy="70" r="6" fill="url(#u130_g4)" stroke="#E07A10" stroke-width="1"/>
+  <circle cx="82" cy="70" r="2.7" fill="url(#u130_g5)"/>
+  <circle cx="95" cy="70" r="6" fill="url(#u130_g5)" stroke="#E07A10" stroke-width="1"/>
+  <circle cx="95" cy="70" r="2.7" fill="url(#u130_g5)"/>
+  <circle cx="108" cy="70" r="6" fill="url(#u130_g4)" stroke="#E07A10" stroke-width="1"/>
+  <circle cx="108" cy="70" r="2.7" fill="url(#u130_g5)"/>
+  <circle cx="121" cy="70" r="6" fill="url(#u130_g5)" stroke="#E07A10" stroke-width="1"/>
+  <circle cx="121" cy="70" r="2.7" fill="url(#u130_g5)"/>
+  <circle cx="134" cy="70" r="6" fill="url(#u130_g4)" stroke="#E07A10" stroke-width="1"/>
+  <circle cx="134" cy="70" r="2.7" fill="url(#u130_g5)"/>
+  <circle cx="147" cy="70" r="6" fill="url(#u130_g5)" stroke="#E07A10" stroke-width="1"/>
+  <circle cx="147" cy="70" r="2.7" fill="url(#u130_g5)"/>
 </svg>

@@ -1,27 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <defs>
+    <linearGradient id="u32_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u32_g0)" stroke="{{dark}}" stroke-width="0.45"/>
   <path d="M73.00,337.70 L76.00,336.10" fill="none" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M73.50,338.70 L75.90,337.40" fill="none" stroke="#F2C230" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u32_g0)" stroke="{{dark}}" stroke-width="0.45"/>
   <path d="M78.00,340.70 L81.00,339.10" fill="none" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M78.50,341.70 L80.90,340.40" fill="none" stroke="#F2C230" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u32_g0)" stroke="{{dark}}" stroke-width="0.45"/>
   <path d="M83.00,340.70 L86.00,339.10" fill="none" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M83.50,341.70 L85.90,340.40" fill="none" stroke="#F2C230" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u32_g0)" stroke="{{dark}}" stroke-width="0.45"/>
   <path d="M88.00,337.70 L91.00,336.10" fill="none" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M88.50,338.70 L90.90,337.40" fill="none" stroke="#F2C230" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u32_g0)" stroke="{{dark}}" stroke-width="0.45"/>
   <path d="M73.00,337.70 L76.00,336.10" fill="none" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M73.50,338.70 L75.90,337.40" fill="none" stroke="#F2C230" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u32_g0)" stroke="{{dark}}" stroke-width="0.45"/>
   <path d="M78.00,340.70 L81.00,339.10" fill="none" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M78.50,341.70 L80.90,340.40" fill="none" stroke="#F2C230" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u32_g0)" stroke="{{dark}}" stroke-width="0.45"/>
   <path d="M83.00,340.70 L86.00,339.10" fill="none" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M83.50,341.70 L85.90,340.40" fill="none" stroke="#F2C230" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="{{color}}" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u32_g0)" stroke="{{dark}}" stroke-width="0.45"/>
   <path d="M88.00,337.70 L91.00,336.10" fill="none" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M88.50,338.70 L90.90,337.40" fill="none" stroke="#F2C230" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
   </g>

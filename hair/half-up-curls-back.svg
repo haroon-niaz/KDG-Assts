@@ -1,21 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="150" cy="116" rx="64" ry="44" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="82.0" cy="120.0" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="86.1" cy="140.8" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="97.9" cy="161.0" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="116.0" cy="180.0" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="138.2" cy="197.1" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="161.8" cy="211.9" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="184.0" cy="223.9" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="202.1" cy="232.8" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="213.9" cy="238.2" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="218.0" cy="240.0" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="84" cy="200" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="216" cy="200" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="90" cy="250" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="210" cy="250" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="98" cy="290" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <circle cx="202" cy="290" r="15" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
+  <defs>
+    <linearGradient id="u285_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <ellipse cx="150" cy="116" rx="64" ry="44" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="82.0" cy="120.0" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="86.1" cy="140.8" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="97.9" cy="161.0" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="116.0" cy="180.0" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="138.2" cy="197.1" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="161.8" cy="211.9" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="184.0" cy="223.9" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="202.1" cy="232.8" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="213.9" cy="238.2" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="218.0" cy="240.0" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="84" cy="200" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="216" cy="200" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="90" cy="250" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="210" cy="250" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="98" cy="290" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="202" cy="290" r="15" fill="url(#u285_g0)" stroke="{{dark}}" stroke-width="2"/>
   <path d="M78,200 Q84,208 90,200" fill="none" stroke="{{dark}}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M210,200 Q216,208 222,200" fill="none" stroke="{{dark}}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M84,250 Q90,258 96,250" fill="none" stroke="{{dark}}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>

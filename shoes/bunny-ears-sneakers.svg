@@ -1,14 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u384_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u384_g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
   <!-- Left bunny ears -->
-  <ellipse cx="116" cy="524" rx="4" ry="10" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5" transform="rotate(-12 116 524)"/>
-  <ellipse cx="128" cy="524" rx="4" ry="10" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5" transform="rotate(12 128 524)"/>
+  <ellipse cx="116" cy="524" rx="4" ry="10" fill="url(#u384_g0)" stroke="{{dark}}" stroke-width="1.5" transform="rotate(-12 116 524)"/>
+  <ellipse cx="128" cy="524" rx="4" ry="10" fill="url(#u384_g0)" stroke="{{dark}}" stroke-width="1.5" transform="rotate(12 128 524)"/>
   <!-- Left sneaker -->
-  <ellipse cx="122" cy="544" rx="22" ry="12" fill="{{color}}" stroke="{{dark}}" stroke-width="2.2"/>
+  <ellipse cx="122" cy="544" rx="22" ry="12" fill="url(#u384_g1)" stroke="{{dark}}" stroke-width="2.2"/>
   <path d="M102,549 L142,549" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
   <!-- Right bunny ears -->
-  <ellipse cx="172" cy="524" rx="4" ry="10" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5" transform="rotate(-12 172 524)"/>
-  <ellipse cx="184" cy="524" rx="4" ry="10" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5" transform="rotate(12 184 524)"/>
+  <ellipse cx="172" cy="524" rx="4" ry="10" fill="url(#u384_g0)" stroke="{{dark}}" stroke-width="1.5" transform="rotate(-12 172 524)"/>
+  <ellipse cx="184" cy="524" rx="4" ry="10" fill="url(#u384_g0)" stroke="{{dark}}" stroke-width="1.5" transform="rotate(12 184 524)"/>
   <!-- Right sneaker -->
-  <ellipse cx="178" cy="544" rx="22" ry="12" fill="{{color}}" stroke="{{dark}}" stroke-width="2.2"/>
+  <ellipse cx="178" cy="544" rx="22" ry="12" fill="url(#u384_g1)" stroke="{{dark}}" stroke-width="2.2"/>
   <path d="M158,549 L198,549" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
 </svg>

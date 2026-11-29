@@ -1,22 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <circle cx="96" cy="118" r="3" fill="#E8B828" stroke="#A87A10" stroke-width="1"/>
+  <defs>
+    <linearGradient id="u244_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEC95C"/><stop offset="55%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+    <linearGradient id="u244_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <circle cx="96" cy="118" r="3" fill="url(#u244_g0)" stroke="#A87A10" stroke-width="1"/>
   <path d="M96.0,121.0 L96.0,126.0" fill="none" stroke="#E8B828" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M88,138 Q88,126 96,126 Q104,126 104,138 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="96" cy="131" r="2.5" fill="{{color}}"/>
-  <circle cx="88" cy="141" r="1.6" fill="{{color}}"/>
-  <circle cx="92" cy="142" r="1.6" fill="{{color}}"/>
-  <circle cx="96" cy="143" r="1.6" fill="{{color}}"/>
-  <circle cx="100" cy="142" r="1.6" fill="{{color}}"/>
-  <circle cx="104" cy="141" r="1.6" fill="{{color}}"/>
+  <path d="M88,138 Q88,126 96,126 Q104,126 104,138 Z" fill="url(#u244_g0)" stroke="#A87A10" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="96" cy="131" r="2.5" fill="url(#u244_g1)"/>
+  <circle cx="88" cy="141" r="1.6" fill="url(#u244_g1)"/>
+  <circle cx="92" cy="142" r="1.6" fill="url(#u244_g1)"/>
+  <circle cx="96" cy="143" r="1.6" fill="url(#u244_g1)"/>
+  <circle cx="100" cy="142" r="1.6" fill="url(#u244_g1)"/>
+  <circle cx="104" cy="141" r="1.6" fill="url(#u244_g1)"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <circle cx="96" cy="118" r="3" fill="#E8B828" stroke="#A87A10" stroke-width="1"/>
+  <circle cx="96" cy="118" r="3" fill="url(#u244_g0)" stroke="#A87A10" stroke-width="1"/>
   <path d="M96.0,121.0 L96.0,126.0" fill="none" stroke="#E8B828" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M88,138 Q88,126 96,126 Q104,126 104,138 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="96" cy="131" r="2.5" fill="{{color}}"/>
-  <circle cx="88" cy="141" r="1.6" fill="{{color}}"/>
-  <circle cx="92" cy="142" r="1.6" fill="{{color}}"/>
-  <circle cx="96" cy="143" r="1.6" fill="{{color}}"/>
-  <circle cx="100" cy="142" r="1.6" fill="{{color}}"/>
-  <circle cx="104" cy="141" r="1.6" fill="{{color}}"/>
+  <path d="M88,138 Q88,126 96,126 Q104,126 104,138 Z" fill="url(#u244_g0)" stroke="#A87A10" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="96" cy="131" r="2.5" fill="url(#u244_g1)"/>
+  <circle cx="88" cy="141" r="1.6" fill="url(#u244_g1)"/>
+  <circle cx="92" cy="142" r="1.6" fill="url(#u244_g1)"/>
+  <circle cx="96" cy="143" r="1.6" fill="url(#u244_g1)"/>
+  <circle cx="100" cy="142" r="1.6" fill="url(#u244_g1)"/>
+  <circle cx="104" cy="141" r="1.6" fill="url(#u244_g1)"/>
   </g>
 </svg>

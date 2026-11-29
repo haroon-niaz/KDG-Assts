@@ -1,7 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u436_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u436_g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#C29B26"/><stop offset="30%" stop-color="#F2C230"/><stop offset="52%" stop-color="#F5D162"/><stop offset="78%" stop-color="#F2C230"/><stop offset="100%" stop-color="#C29B26"/></linearGradient>
+  </defs>
   <!-- Flowing velvet cape behind doll -->
-  <path d="M114,168 L186,168 C218,228 240,308 244,376 Q196,390 150,378 Q104,390 56,376 C60,308 82,228 114,168 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M114,168 L186,168 C218,228 240,308 244,376 Q196,390 150,378 Q104,390 56,376 C60,308 82,228 114,168 Z" fill="url(#u436_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
   <!-- Gold trim border & clasp -->
   <path d="M58,368 Q104,382 150,370 Q196,382 242,368" fill="none" stroke="#F2C230" stroke-width="3.5" stroke-linecap="round"/>
-  <circle cx="150" cy="172" r="6" fill="#F2C230" stroke="#A87A10" stroke-width="1.5"/>
+  <circle cx="150" cy="172" r="6" fill="url(#u436_g1)" stroke="#A87A10" stroke-width="1.5"/>
 </svg>

@@ -1,18 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="103" cy="190" rx="16" ry="16" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <ellipse cx="197" cy="190" rx="16" ry="16" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
-  <path d="M116,272 L184,272 L212,410 Q150,422 88,410 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u208_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <ellipse cx="103" cy="190" rx="16" ry="16" fill="url(#u208_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <ellipse cx="197" cy="190" rx="16" ry="16" fill="url(#u208_g0)" stroke="{{dark}}" stroke-width="2"/>
+  <path d="M116,272 L184,272 L212,410 Q150,422 88,410 Z" fill="url(#u208_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M128.0,282.0 L121.4,412.0" fill="none" stroke="{{dark}}" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M150.0,282.0 L150.0,412.0" fill="none" stroke="{{dark}}" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M172.0,282.0 L178.6,412.0" fill="none" stroke="{{dark}}" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L193,202 L186,280 L114,280 L107,202 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L193,202 L186,280 L114,280 L107,202 Z" fill="url(#u208_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M126,196 L174,196 L176,270 L182,380 Q150,390 118,380 L124,270 Z" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M126.0,196.0 L132.0,170.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M174.0,196.0 L168.0,170.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M136,318 L164,318 L164,346 L136,346 Z" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M136.0,326.0 L164.0,326.0" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="150" cy="214" r="3" fill="{{color}}"/>
-  <circle cx="150" cy="234" r="3" fill="{{color}}"/>
-  <circle cx="150" cy="254" r="3" fill="{{color}}"/>
+  <circle cx="150" cy="214" r="3" fill="url(#u208_g0)"/>
+  <circle cx="150" cy="234" r="3" fill="url(#u208_g0)"/>
+  <circle cx="150" cy="254" r="3" fill="url(#u208_g0)"/>
   <path d="M114,270 L186,270 L186,280 L114,280 Z" fill="#FFFFFF"/>
 </svg>

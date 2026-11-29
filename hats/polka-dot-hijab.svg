@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u325_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
   <!-- Hijab silhouette -->
-  <path d="M150,40 C102,40 84,82 86,128 C88,162 104,190 122,202 Q150,214 178,202 C196,190 212,162 214,128 C216,82 198,40 150,40 Z M150,56 C182,56 196,82 194,116 C192,146 174,160 150,160 C126,160 108,146 106,116 C104,82 118,56 150,56 Z" fill="{{color}}" fill-rule="evenodd" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M150,40 C102,40 84,82 86,128 C88,162 104,190 122,202 Q150,214 178,202 C196,190 212,162 214,128 C216,82 198,40 150,40 Z M150,56 C182,56 196,82 194,116 C192,146 174,160 150,160 C126,160 108,146 106,116 C104,82 118,56 150,56 Z" fill="url(#u325_g0)" fill-rule="evenodd" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
   <!-- Cheerful white polka dots -->
   <circle cx="110" cy="64" r="4" fill="#FFFFFF" opacity="0.9"/>
   <circle cx="190" cy="64" r="4" fill="#FFFFFF" opacity="0.9"/>

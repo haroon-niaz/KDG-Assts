@@ -1,33 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
-  <rect x="0" y="0.0" width="600" height="79.0" rx="0" fill="#BFE3FA"/>
-  <rect x="0" y="78.0" width="600" height="79.0" rx="0" fill="#C4E5FB"/>
-  <rect x="0" y="156.0" width="600" height="79.0" rx="0" fill="#C9E7FB"/>
-  <rect x="0" y="234.0" width="600" height="79.0" rx="0" fill="#CDE9FC"/>
-  <rect x="0" y="312.0" width="600" height="79.0" rx="0" fill="#D2EBFC"/>
-  <rect x="0" y="390.0" width="600" height="79.0" rx="0" fill="#D7EEFD"/>
-  <rect x="0" y="468.0" width="600" height="79.0" rx="0" fill="#DCF0FD"/>
-  <rect x="0" y="546.0" width="600" height="79.0" rx="0" fill="#E0F2FE"/>
-  <rect x="0" y="624.0" width="600" height="79.0" rx="0" fill="#E5F4FE"/>
-  <rect x="0" y="702.0" width="600" height="79.0" rx="0" fill="#EAF6FF"/>
+  <defs>
+    <linearGradient id="u17_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#CEEAFB"/><stop offset="55%" stop-color="#BFE3FA"/><stop offset="100%" stop-color="#99B6C8"/></linearGradient>
+    <linearGradient id="u17_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D2EBFC"/><stop offset="55%" stop-color="#C4E5FB"/><stop offset="100%" stop-color="#9DB7C9"/></linearGradient>
+    <linearGradient id="u17_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D6EDFC"/><stop offset="55%" stop-color="#C9E7FB"/><stop offset="100%" stop-color="#A1B9C9"/></linearGradient>
+    <linearGradient id="u17_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D9EEFD"/><stop offset="55%" stop-color="#CDE9FC"/><stop offset="100%" stop-color="#A4BACA"/></linearGradient>
+    <linearGradient id="u17_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#DDF0FD"/><stop offset="55%" stop-color="#D2EBFC"/><stop offset="100%" stop-color="#A8BCCA"/></linearGradient>
+    <linearGradient id="u17_g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E1F2FD"/><stop offset="55%" stop-color="#D7EEFD"/><stop offset="100%" stop-color="#ACBECA"/></linearGradient>
+    <linearGradient id="u17_g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E4F4FD"/><stop offset="55%" stop-color="#DCF0FD"/><stop offset="100%" stop-color="#B0C0CA"/></linearGradient>
+    <linearGradient id="u17_g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E7F5FE"/><stop offset="55%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#B3C2CB"/></linearGradient>
+    <linearGradient id="u17_g8" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EBF7FE"/><stop offset="55%" stop-color="#E5F4FE"/><stop offset="100%" stop-color="#B7C3CB"/></linearGradient>
+    <linearGradient id="u17_g9" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EFF8FF"/><stop offset="55%" stop-color="#EAF6FF"/><stop offset="100%" stop-color="#BBC5CC"/></linearGradient>
+    <linearGradient id="u17_g10" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F4FAFF"/><stop offset="55%" stop-color="#F0F8FF"/><stop offset="100%" stop-color="#C0C6CC"/></linearGradient>
+    <linearGradient id="u17_g11" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6DAA8E"/><stop offset="55%" stop-color="#3F8F6A"/><stop offset="100%" stop-color="#327255"/></linearGradient>
+    <linearGradient id="u17_g12" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#605A62"/><stop offset="55%" stop-color="#2E2630"/><stop offset="100%" stop-color="#251E26"/></linearGradient>
+    <linearGradient id="u17_g13" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFA65D"/><stop offset="55%" stop-color="#FF8A2A"/><stop offset="100%" stop-color="#CC6E22"/></linearGradient>
+  </defs>
+  <rect x="0" y="0.0" width="600" height="79.0" rx="0" fill="url(#u17_g0)"/>
+  <rect x="0" y="78.0" width="600" height="79.0" rx="0" fill="url(#u17_g1)"/>
+  <rect x="0" y="156.0" width="600" height="79.0" rx="0" fill="url(#u17_g2)"/>
+  <rect x="0" y="234.0" width="600" height="79.0" rx="0" fill="url(#u17_g3)"/>
+  <rect x="0" y="312.0" width="600" height="79.0" rx="0" fill="url(#u17_g4)"/>
+  <rect x="0" y="390.0" width="600" height="79.0" rx="0" fill="url(#u17_g5)"/>
+  <rect x="0" y="468.0" width="600" height="79.0" rx="0" fill="url(#u17_g6)"/>
+  <rect x="0" y="546.0" width="600" height="79.0" rx="0" fill="url(#u17_g7)"/>
+  <rect x="0" y="624.0" width="600" height="79.0" rx="0" fill="url(#u17_g8)"/>
+  <rect x="0" y="702.0" width="600" height="79.0" rx="0" fill="url(#u17_g9)"/>
   <rect x="0" y="780" width="600" height="220" rx="0" fill="#FFFFFF"/>
-  <path d="M0,780 Q150,740 300,780 Q450,820 600,770 L600,800 L0,800 Z" fill="#F0F8FF"/>
-  <path d="M60,420 L150.0,636.0 L-30.0,636.0 Z" fill="#3F8F6A" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M60,564.0 L175.2,780 L-55.2,780 Z" fill="#3F8F6A" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M0,780 Q150,740 300,780 Q450,820 600,770 L600,800 L0,800 Z" fill="url(#u17_g10)"/>
+  <path d="M60,420 L150.0,636.0 L-30.0,636.0 Z" fill="url(#u17_g11)" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M60,564.0 L175.2,780 L-55.2,780 Z" fill="url(#u17_g11)" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M60,420 L88.8,477.6 L31.2,477.6 Z" fill="#FFFFFF"/>
-  <path d="M540,380 L640.0,620.0 L440.0,620.0 Z" fill="#3F8F6A" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M540,540.0 L668.0,780 L412.0,780 Z" fill="#3F8F6A" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M540,380 L640.0,620.0 L440.0,620.0 Z" fill="url(#u17_g11)" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M540,540.0 L668.0,780 L412.0,780 Z" fill="url(#u17_g11)" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M540,380 L572.0,444.0 L508.0,444.0 Z" fill="#FFFFFF"/>
-  <path d="M150,520 L215.0,676.0 L85.0,676.0 Z" fill="#3F8F6A" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M150,624.0 L233.2,780 L66.8,780 Z" fill="#3F8F6A" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150,520 L215.0,676.0 L85.0,676.0 Z" fill="url(#u17_g11)" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150,624.0 L233.2,780 L66.8,780 Z" fill="url(#u17_g11)" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M150,520 L170.8,561.6 L129.2,561.6 Z" fill="#FFFFFF"/>
-  <path d="M460,500 L530.0,668.0 L390.0,668.0 Z" fill="#3F8F6A" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M460,612.0 L549.6,780 L370.4,780 Z" fill="#3F8F6A" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M460,500 L530.0,668.0 L390.0,668.0 Z" fill="url(#u17_g11)" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M460,612.0 L549.6,780 L370.4,780 Z" fill="url(#u17_g11)" stroke="#2A6A4A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M460,500 L482.4,544.8 L437.6,544.8 Z" fill="#FFFFFF"/>
   <circle cx="480" cy="870" r="34" fill="#FFFFFF" stroke="#C9D8E8" stroke-width="3"/>
   <circle cx="480" cy="820" r="24" fill="#FFFFFF" stroke="#C9D8E8" stroke-width="3"/>
-  <circle cx="472" cy="814" r="3" fill="#2E2630"/>
-  <circle cx="488" cy="814" r="3" fill="#2E2630"/>
-  <path d="M480,820 L496,824 L480,826 Z" fill="#FF8A2A"/>
+  <circle cx="472" cy="814" r="3" fill="url(#u17_g12)"/>
+  <circle cx="488" cy="814" r="3" fill="url(#u17_g12)"/>
+  <path d="M480,820 L496,824 L480,826 Z" fill="url(#u17_g13)"/>
   <path d="M458,836 Q480,846 502,836" fill="none" stroke="#E5484D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="40" cy="100" r="5" fill="#FFFFFF" fill-opacity="0.9"/>
   <circle cx="120" cy="220" r="4" fill="#FFFFFF" fill-opacity="0.9"/>

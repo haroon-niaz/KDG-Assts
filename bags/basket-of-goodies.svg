@@ -1,15 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u24_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D6A676"/><stop offset="55%" stop-color="#C98A4B"/><stop offset="100%" stop-color="#A16E3C"/></linearGradient>
+    <linearGradient id="u24_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u24_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E96969"/><stop offset="55%" stop-color="#E23A3A"/><stop offset="100%" stop-color="#B52E2E"/></linearGradient>
+  </defs>
   <path d="M60,334 Q82,286 104,334" fill="none" stroke="#8A5A2B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M54,334 L110,334 L102,372 L62,372 Z" fill="#C98A4B" stroke="#8A5A2B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M54,334 L110,334 L102,372 L62,372 Z" fill="url(#u24_g0)" stroke="#8A5A2B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M58.0,338.0 L64.0,370.0" fill="none" stroke="#8A5A2B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M68.0,338.0 L72.0,370.0" fill="none" stroke="#8A5A2B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M78.0,338.0 L80.0,370.0" fill="none" stroke="#8A5A2B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M88.0,338.0 L88.0,370.0" fill="none" stroke="#8A5A2B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M98.0,338.0 L96.0,370.0" fill="none" stroke="#8A5A2B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M54,330 Q70,318 82,328 Q96,318 110,330 L110,338 L54,338 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M54,330 Q70,318 82,328 Q96,318 110,330 L110,338 L54,338 Z" fill="url(#u24_g1)" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <rect x="60" y="328" width="6" height="6" fill="#FFFFFF"/>
   <rect x="72" y="328" width="6" height="6" fill="#FFFFFF"/>
   <rect x="84" y="328" width="6" height="6" fill="#FFFFFF"/>
   <rect x="96" y="328" width="6" height="6" fill="#FFFFFF"/>
-  <circle cx="70" cy="322" r="6" fill="#E23A3A" stroke="#9E1F2B" stroke-width="1"/>
+  <circle cx="70" cy="322" r="6" fill="url(#u24_g2)" stroke="#9E1F2B" stroke-width="1"/>
 </svg>

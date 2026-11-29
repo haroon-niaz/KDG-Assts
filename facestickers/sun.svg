@@ -1,4 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="u265_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u265_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#695D62"/><stop offset="55%" stop-color="#3A2A30"/><stop offset="100%" stop-color="#2E2226"/></linearGradient>
+  </defs>
   <path d="M80.0,50.0 L94.0,50.0" fill="none" stroke="{{dark}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M71.2,71.2 L81.1,81.1" fill="none" stroke="{{dark}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M50.0,80.0 L50.0,94.0" fill="none" stroke="{{dark}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -7,8 +11,8 @@
   <path d="M28.8,28.8 L18.9,18.9" fill="none" stroke="{{dark}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M50.0,20.0 L50.0,6.0" fill="none" stroke="{{dark}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M71.2,28.8 L81.1,18.9" fill="none" stroke="{{dark}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="50" cy="50" r="24" fill="{{color}}" stroke="{{dark}}" stroke-width="3"/>
-  <circle cx="42" cy="46" r="3" fill="#3A2A30"/>
-  <circle cx="58" cy="46" r="3" fill="#3A2A30"/>
+  <circle cx="50" cy="50" r="24" fill="url(#u265_g0)" stroke="{{dark}}" stroke-width="3"/>
+  <circle cx="42" cy="46" r="3" fill="url(#u265_g1)"/>
+  <circle cx="58" cy="46" r="3" fill="url(#u265_g1)"/>
   <path d="M42,58 Q50,64 58,58" fill="none" stroke="#3A2A30" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

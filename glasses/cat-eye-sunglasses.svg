@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u268_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#69646E"/><stop offset="55%" stop-color="#3A3340"/><stop offset="100%" stop-color="#2E2933"/></linearGradient>
+  </defs>
   <!-- Bridge -->
   <path d="M144,104 Q150,99 156,104" fill="none" stroke="{{color}}" stroke-width="3.5" stroke-linecap="round"/>
   <!-- Left winged cat-eye lens -->
-  <path d="M100,90 Q124,90 144,102 Q144,120 124,118 Q106,116 100,90 Z" fill="#3A3340" fill-opacity="0.72" stroke="{{color}}" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M100,90 Q124,90 144,102 Q144,120 124,118 Q106,116 100,90 Z" fill="url(#u268_g0)" fill-opacity="0.72" stroke="{{color}}" stroke-width="3.5" stroke-linejoin="round"/>
   <circle cx="106" cy="94" r="2.2" fill="#FFFFFF"/>
   <!-- Right winged cat-eye lens -->
-  <path d="M200,90 Q176,90 156,102 Q156,120 176,118 Q194,116 200,90 Z" fill="#3A3340" fill-opacity="0.72" stroke="{{color}}" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M200,90 Q176,90 156,102 Q156,120 176,118 Q194,116 200,90 Z" fill="url(#u268_g0)" fill-opacity="0.72" stroke="{{color}}" stroke-width="3.5" stroke-linejoin="round"/>
   <circle cx="194" cy="94" r="2.2" fill="#FFFFFF"/>
 </svg>

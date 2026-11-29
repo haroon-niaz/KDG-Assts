@@ -1,27 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="u18_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#585E83"/><stop offset="55%" stop-color="#232B5C"/><stop offset="100%" stop-color="#1C224A"/></linearGradient>
+    <linearGradient id="u18_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#606896"/><stop offset="55%" stop-color="#2E3875"/><stop offset="100%" stop-color="#252D5E"/></linearGradient>
+    <linearGradient id="u18_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D5C8F5"/><stop offset="55%" stop-color="#C8B6F2"/><stop offset="100%" stop-color="#A092C2"/></linearGradient>
+    <linearGradient id="u18_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E7DDFB"/><stop offset="55%" stop-color="#DFD2FA"/><stop offset="100%" stop-color="#B2A8C8"/></linearGradient>
+    <linearGradient id="u18_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEE7FD"/><stop offset="55%" stop-color="#E9E0FC"/><stop offset="100%" stop-color="#BAB3CA"/></linearGradient>
+    <linearGradient id="u18_g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE99A"/><stop offset="55%" stop-color="#FFE27A"/><stop offset="100%" stop-color="#CCB562"/></linearGradient>
+    <linearGradient id="u18_g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFAAD4"/><stop offset="55%" stop-color="#FF8FC7"/><stop offset="100%" stop-color="#CC729F"/></linearGradient>
+    <linearGradient id="u18_g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B4D7F7"/><stop offset="55%" stop-color="#9CCBF5"/><stop offset="100%" stop-color="#7DA2C4"/></linearGradient>
+  </defs>
   <!-- Deep dreamy night sky & glowing moonlit cloud floor -->
-  <rect x="0" y="0" width="600" height="1000" fill="#232B5C"/>
-  <rect x="0" y="420" width="600" height="380" fill="#2E3875"/>
+  <rect x="0" y="0" width="600" height="1000" fill="url(#u18_g0)"/>
+  <rect x="0" y="420" width="600" height="380" fill="url(#u18_g1)"/>
   <!-- Soft pastel clouds at bottom (y~780) -->
-  <circle cx="70" cy="830" r="95" fill="#C8B6F2"/>
-  <circle cx="195" cy="850" r="105" fill="#DFD2FA"/>
-  <circle cx="330" cy="840" r="110" fill="#E9E0FC"/>
-  <circle cx="465" cy="850" r="105" fill="#DFD2FA"/>
-  <circle cx="565" cy="825" r="90" fill="#C8B6F2"/>
-  <rect x="0" y="840" width="600" height="160" fill="#DFD2FA"/>
+  <circle cx="70" cy="830" r="95" fill="url(#u18_g2)"/>
+  <circle cx="195" cy="850" r="105" fill="url(#u18_g3)"/>
+  <circle cx="330" cy="840" r="110" fill="url(#u18_g4)"/>
+  <circle cx="465" cy="850" r="105" fill="url(#u18_g3)"/>
+  <circle cx="565" cy="825" r="90" fill="url(#u18_g2)"/>
+  <rect x="0" y="840" width="600" height="160" fill="url(#u18_g3)"/>
   <!-- Crescent moon (top-left) -->
-  <circle cx="110" cy="160" r="52" fill="#FFE27A"/>
-  <circle cx="132" cy="148" r="44" fill="#232B5C"/>
+  <circle cx="110" cy="160" r="52" fill="url(#u18_g5)"/>
+  <circle cx="132" cy="148" r="44" fill="url(#u18_g0)"/>
   <!-- Ringed pastel planet (top-right) -->
-  <circle cx="486" cy="180" r="46" fill="#FF8FC7"/>
+  <circle cx="486" cy="180" r="46" fill="url(#u18_g6)"/>
   <ellipse cx="486" cy="184" rx="78" ry="18" fill="none" stroke="#FFD84D" stroke-width="8" transform="rotate(-18 486 184)"/>
   <!-- Twinkling stars -->
-  <path d="M260,110 L264,122 L276,126 L264,130 L260,142 L256,130 L244,126 L256,122 Z" fill="#FFE27A"/>
+  <path d="M260,110 L264,122 L276,126 L264,130 L260,142 L256,130 L244,126 L256,122 Z" fill="url(#u18_g5)"/>
   <path d="M360,84 L363,92 L371,95 L363,98 L360,106 L357,98 L349,95 L357,92 Z" fill="#FFFFFF"/>
   <path d="M84,360 L87,369 L96,372 L87,375 L84,384 L81,375 L72,372 L81,369 Z" fill="#FFFFFF"/>
-  <path d="M518,390 L522,402 L534,406 L522,410 L518,422 L514,410 L502,406 L514,402 Z" fill="#FFE27A"/>
+  <path d="M518,390 L522,402 L534,406 L522,410 L518,422 L514,410 L502,406 L514,402 Z" fill="url(#u18_g5)"/>
   <circle cx="210" cy="250" r="4" fill="#FFFFFF"/>
-  <circle cx="390" cy="280" r="5" fill="#9CCBF5"/>
-  <circle cx="140" cy="510" r="4.5" fill="#FFE27A"/>
+  <circle cx="390" cy="280" r="5" fill="url(#u18_g7)"/>
+  <circle cx="140" cy="510" r="4.5" fill="url(#u18_g5)"/>
   <circle cx="470" cy="540" r="4" fill="#FFFFFF"/>
 </svg>

@@ -1,23 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <circle cx="142.0" cy="104.0" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="137.9" cy="113.9" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="128.0" cy="118.0" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="118.1" cy="113.9" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="114.0" cy="104.0" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="118.1" cy="94.1" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="128.0" cy="90.0" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="137.9" cy="94.1" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="128" cy="104" r="13" fill="#E8F4FC" stroke="{{dark}}" stroke-width="1.5" fill-opacity="0.6"/>
+  <defs>
+    <linearGradient id="u270_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u270_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEF7FD"/><stop offset="55%" stop-color="#E8F4FC"/><stop offset="100%" stop-color="#BAC3CA"/></linearGradient>
+  </defs>
+  <circle cx="142.0" cy="104.0" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="137.9" cy="113.9" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="128.0" cy="118.0" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="118.1" cy="113.9" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="114.0" cy="104.0" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="118.1" cy="94.1" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="128.0" cy="90.0" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="137.9" cy="94.1" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="128" cy="104" r="13" fill="url(#u270_g1)" stroke="{{dark}}" stroke-width="1.5" fill-opacity="0.6"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <circle cx="142.0" cy="104.0" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="137.9" cy="113.9" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="128.0" cy="118.0" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="118.1" cy="113.9" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="114.0" cy="104.0" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="118.1" cy="94.1" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="128.0" cy="90.0" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="137.9" cy="94.1" r="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="128" cy="104" r="13" fill="#E8F4FC" stroke="{{dark}}" stroke-width="1.5" fill-opacity="0.6"/>
+  <circle cx="142.0" cy="104.0" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="137.9" cy="113.9" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="128.0" cy="118.0" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="118.1" cy="113.9" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="114.0" cy="104.0" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="118.1" cy="94.1" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="128.0" cy="90.0" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="137.9" cy="94.1" r="6" fill="url(#u270_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="128" cy="104" r="13" fill="url(#u270_g1)" stroke="{{dark}}" stroke-width="1.5" fill-opacity="0.6"/>
   </g>
   <path d="M145,100 Q150,94 155,100" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

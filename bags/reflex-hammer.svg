@@ -1,5 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u80_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u80_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
   <path d="M82.0,330.0 L82.0,250.0" fill="none" stroke="#8E8698" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M64,236 L100,236 L82,258 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="82" cy="244" r="2.4" fill="{{light}}"/>
+  <path d="M64,236 L100,236 L82,258 Z" fill="url(#u80_g0)" stroke="{{dark}}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="82" cy="244" r="2.4" fill="url(#u80_g1)"/>
 </svg>

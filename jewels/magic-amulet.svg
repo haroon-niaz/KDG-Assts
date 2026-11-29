@@ -1,9 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u344_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEC95C"/><stop offset="55%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+    <linearGradient id="u344_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u344_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
   <path d="M128,166 Q150,200 172,166" fill="none" stroke="#E8B828" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="150" cy="202" rx="11" ry="13" fill="#E8B828" stroke="#A87A10" stroke-width="1.5"/>
-  <ellipse cx="150" cy="202" rx="7" ry="9" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2"/>
-  <ellipse cx="147" cy="198" rx="2.5" ry="3.5" fill="{{light}}"/>
-  <circle cx="150" cy="187" r="3" fill="#E8B828" stroke="#A87A10" stroke-width="1"/>
+  <ellipse cx="150" cy="202" rx="11" ry="13" fill="url(#u344_g0)" stroke="#A87A10" stroke-width="1.5"/>
+  <ellipse cx="150" cy="202" rx="7" ry="9" fill="url(#u344_g1)" stroke="{{dark}}" stroke-width="1.2"/>
+  <ellipse cx="147" cy="198" rx="2.5" ry="3.5" fill="url(#u344_g2)"/>
+  <circle cx="150" cy="187" r="3" fill="url(#u344_g0)" stroke="#A87A10" stroke-width="1"/>
   <path d="M164.0,193.0 L164.6,195.4 L167.0,196.0 L164.6,196.6 L164.0,199.0 L163.4,196.6 L161.0,196.0 L163.4,195.4 Z" fill="#FFFFFF"/>
   <path d="M138.0,207.5 L138.5,209.5 L140.5,210.0 L138.5,210.5 L138.0,212.5 L137.5,210.5 L135.5,210.0 L137.5,209.5 Z" fill="#FFFFFF"/>
 </svg>

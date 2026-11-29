@@ -1,52 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u96_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEC95C"/><stop offset="55%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+  </defs>
   <g transform="translate(88.03 298) rotate(11.4)">
   <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <circle cx="99.1" cy="302.27" r="0.9" fill="#E8B828"/>
-  <circle cx="93.96" cy="302.73" r="0.9" fill="#E8B828"/>
-  <circle cx="87.24" cy="301.92" r="0.9" fill="#E8B828"/>
-  <circle cx="80.73" cy="300.06" r="0.9" fill="#E8B828"/>
-  <circle cx="76.17" cy="297.65" r="0.9" fill="#E8B828"/>
+  <circle cx="99.1" cy="302.27" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="93.96" cy="302.73" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="87.24" cy="301.92" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="80.73" cy="300.06" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="76.17" cy="297.65" r="0.9" fill="url(#u96_g0)"/>
   <g transform="translate(86.72 304.5) rotate(11.4)">
   <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <circle cx="97.79" cy="308.77" r="0.9" fill="#E8B828"/>
-  <circle cx="92.65" cy="309.23" r="0.9" fill="#E8B828"/>
-  <circle cx="85.93" cy="308.42" r="0.9" fill="#E8B828"/>
-  <circle cx="79.42" cy="306.56" r="0.9" fill="#E8B828"/>
-  <circle cx="74.86" cy="304.15" r="0.9" fill="#E8B828"/>
+  <circle cx="97.79" cy="308.77" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="92.65" cy="309.23" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="85.93" cy="308.42" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="79.42" cy="306.56" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="74.86" cy="304.15" r="0.9" fill="url(#u96_g0)"/>
   <g transform="translate(85.41 311) rotate(11.4)">
   <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <circle cx="96.48" cy="315.27" r="0.9" fill="#E8B828"/>
-  <circle cx="91.34" cy="315.73" r="0.9" fill="#E8B828"/>
-  <circle cx="84.62" cy="314.92" r="0.9" fill="#E8B828"/>
-  <circle cx="78.11" cy="313.06" r="0.9" fill="#E8B828"/>
-  <circle cx="73.55" cy="310.65" r="0.9" fill="#E8B828"/>
+  <circle cx="96.48" cy="315.27" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="91.34" cy="315.73" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="84.62" cy="314.92" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="78.11" cy="313.06" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="73.55" cy="310.65" r="0.9" fill="url(#u96_g0)"/>
   <g transform="matrix(-1 0 0 1 300 0)">
   <g transform="translate(88.03 298) rotate(11.4)">
   <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <circle cx="99.1" cy="302.27" r="0.9" fill="#E8B828"/>
-  <circle cx="93.96" cy="302.73" r="0.9" fill="#E8B828"/>
-  <circle cx="87.24" cy="301.92" r="0.9" fill="#E8B828"/>
-  <circle cx="80.73" cy="300.06" r="0.9" fill="#E8B828"/>
-  <circle cx="76.17" cy="297.65" r="0.9" fill="#E8B828"/>
+  <circle cx="99.1" cy="302.27" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="93.96" cy="302.73" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="87.24" cy="301.92" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="80.73" cy="300.06" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="76.17" cy="297.65" r="0.9" fill="url(#u96_g0)"/>
   <g transform="translate(86.72 304.5) rotate(11.4)">
   <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <circle cx="97.79" cy="308.77" r="0.9" fill="#E8B828"/>
-  <circle cx="92.65" cy="309.23" r="0.9" fill="#E8B828"/>
-  <circle cx="85.93" cy="308.42" r="0.9" fill="#E8B828"/>
-  <circle cx="79.42" cy="306.56" r="0.9" fill="#E8B828"/>
-  <circle cx="74.86" cy="304.15" r="0.9" fill="#E8B828"/>
+  <circle cx="97.79" cy="308.77" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="92.65" cy="309.23" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="85.93" cy="308.42" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="79.42" cy="306.56" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="74.86" cy="304.15" r="0.9" fill="url(#u96_g0)"/>
   <g transform="translate(85.41 311) rotate(11.4)">
   <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <circle cx="96.48" cy="315.27" r="0.9" fill="#E8B828"/>
-  <circle cx="91.34" cy="315.73" r="0.9" fill="#E8B828"/>
-  <circle cx="84.62" cy="314.92" r="0.9" fill="#E8B828"/>
-  <circle cx="78.11" cy="313.06" r="0.9" fill="#E8B828"/>
-  <circle cx="73.55" cy="310.65" r="0.9" fill="#E8B828"/>
+  <circle cx="96.48" cy="315.27" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="91.34" cy="315.73" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="84.62" cy="314.92" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="78.11" cy="313.06" r="0.9" fill="url(#u96_g0)"/>
+  <circle cx="73.55" cy="310.65" r="0.9" fill="url(#u96_g0)"/>
   </g>
 </svg>

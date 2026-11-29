@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M210,300 L232,300 L232,310 L210,310 Z" fill="#C98A4B" stroke="#8A5A2B" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M206,310 L236,310 Q244,318 244,330 L244,358 Q244,368 234,368 L208,368 Q198,368 198,358 L198,330 Q198,318 206,310 Z" fill="#E8F4FC" stroke="#9AB8CC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.8"/>
-  <path d="M200,334 L242,334 L242,358 Q242,366 234,366 L208,366 Q200,366 200,358 Z" fill="{{color}}" fill-opacity="0.8"/>
+  <defs>
+    <linearGradient id="u38_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D6A676"/><stop offset="55%" stop-color="#C98A4B"/><stop offset="100%" stop-color="#A16E3C"/></linearGradient>
+    <linearGradient id="u38_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEF7FD"/><stop offset="55%" stop-color="#E8F4FC"/><stop offset="100%" stop-color="#BAC3CA"/></linearGradient>
+    <linearGradient id="u38_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M210,300 L232,300 L232,310 L210,310 Z" fill="url(#u38_g0)" stroke="#8A5A2B" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M206,310 L236,310 Q244,318 244,330 L244,358 Q244,368 234,368 L208,368 Q198,368 198,358 L198,330 Q198,318 206,310 Z" fill="url(#u38_g1)" stroke="#9AB8CC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.8"/>
+  <path d="M200,334 L242,334 L242,358 Q242,366 234,366 L208,366 Q200,366 200,358 Z" fill="url(#u38_g2)" fill-opacity="0.8"/>
   <circle cx="208" cy="342" r="2" fill="#FFFFFF"/>
   <circle cx="220" cy="350" r="2" fill="#FFFFFF"/>
   <circle cx="232" cy="340" r="2" fill="#FFFFFF"/>

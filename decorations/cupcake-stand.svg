@@ -1,18 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="u129_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5D162"/><stop offset="55%" stop-color="#F2C230"/><stop offset="100%" stop-color="#C29B26"/></linearGradient>
+    <linearGradient id="u129_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFAAD4"/><stop offset="55%" stop-color="#FF8FC7"/><stop offset="100%" stop-color="#CC729F"/></linearGradient>
+    <linearGradient id="u129_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFDFA"/><stop offset="55%" stop-color="#FFFDF9"/><stop offset="100%" stop-color="#CCCAC7"/></linearGradient>
+    <linearGradient id="u129_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F37682"/><stop offset="55%" stop-color="#EF4B5B"/><stop offset="100%" stop-color="#BF3C49"/></linearGradient>
+    <linearGradient id="u129_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9EE1CE"/><stop offset="55%" stop-color="#7FD8BE"/><stop offset="100%" stop-color="#66AD98"/></linearGradient>
+    <linearGradient id="u129_g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE99A"/><stop offset="55%" stop-color="#FFE27A"/><stop offset="100%" stop-color="#CCB562"/></linearGradient>
+    <linearGradient id="u129_g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D5BDF4"/><stop offset="55%" stop-color="#C8A8F0"/><stop offset="100%" stop-color="#A086C0"/></linearGradient>
+    <linearGradient id="u129_g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFC9E4"/><stop offset="55%" stop-color="#FFB8DB"/><stop offset="100%" stop-color="#CC93AF"/></linearGradient>
+  </defs>
   <!-- Stand pole & base -->
-  <rect x="95" y="42" width="10" height="126" rx="4" fill="#F2C230" stroke="#A87A10" stroke-width="2.5"/>
-  <ellipse cx="100" cy="172" rx="40" ry="10" fill="#F2C230" stroke="#A87A10" stroke-width="3"/>
+  <rect x="95" y="42" width="10" height="126" rx="4" fill="url(#u129_g0)" stroke="#A87A10" stroke-width="2.5"/>
+  <ellipse cx="100" cy="172" rx="40" ry="10" fill="url(#u129_g0)" stroke="#A87A10" stroke-width="3"/>
   <!-- Lower tier plate & 2 cupcakes -->
   <ellipse cx="100" cy="134" rx="68" ry="12" fill="#FFFFFF" stroke="#FF8FC7" stroke-width="4"/>
-  <rect x="50" y="108" width="24" height="22" rx="4" fill="#FF8FC7"/>
-  <circle cx="62" cy="104" r="14" fill="#FFFDF9" stroke="#F3C6DC" stroke-width="2"/>
-  <circle cx="62" cy="92" r="4.5" fill="#EF4B5B"/>
-  <rect x="126" y="108" width="24" height="22" rx="4" fill="#7FD8BE"/>
-  <circle cx="138" cy="104" r="14" fill="#FFE27A" stroke="#E8B828" stroke-width="2"/>
-  <circle cx="138" cy="92" r="4.5" fill="#EF4B5B"/>
+  <rect x="50" y="108" width="24" height="22" rx="4" fill="url(#u129_g1)"/>
+  <circle cx="62" cy="104" r="14" fill="url(#u129_g2)" stroke="#F3C6DC" stroke-width="2"/>
+  <circle cx="62" cy="92" r="4.5" fill="url(#u129_g3)"/>
+  <rect x="126" y="108" width="24" height="22" rx="4" fill="url(#u129_g4)"/>
+  <circle cx="138" cy="104" r="14" fill="url(#u129_g5)" stroke="#E8B828" stroke-width="2"/>
+  <circle cx="138" cy="92" r="4.5" fill="url(#u129_g3)"/>
   <!-- Upper tier plate & center cupcake -->
   <ellipse cx="100" cy="82" rx="46" ry="10" fill="#FFFFFF" stroke="#FF8FC7" stroke-width="4"/>
-  <rect x="88" y="56" width="24" height="22" rx="4" fill="#C8A8F0"/>
-  <circle cx="100" cy="52" r="14" fill="#FFB8DB" stroke="#C44D87" stroke-width="2"/>
-  <circle cx="100" cy="40" r="4.5" fill="#EF4B5B"/>
+  <rect x="88" y="56" width="24" height="22" rx="4" fill="url(#u129_g6)"/>
+  <circle cx="100" cy="52" r="14" fill="url(#u129_g7)" stroke="#C44D87" stroke-width="2"/>
+  <circle cx="100" cy="40" r="4.5" fill="url(#u129_g3)"/>
 </svg>

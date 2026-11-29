@@ -1,20 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u239_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u239_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u239_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5D162"/><stop offset="55%" stop-color="#F2C230"/><stop offset="100%" stop-color="#C29B26"/></linearGradient>
+  </defs>
   <!-- Left butterfly earring (ear at x~96, y~106) -->
   <line x1="96" y1="112" x2="96" y2="122" stroke="#F2C230" stroke-width="2"/>
   <g transform="translate(96 128)">
-    <ellipse cx="-5" cy="-3" rx="5" ry="4" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2"/>
-    <ellipse cx="5" cy="-3" rx="5" ry="4" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2"/>
-    <ellipse cx="-4" cy="3" rx="3.5" ry="3" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
-    <ellipse cx="4" cy="3" rx="3.5" ry="3" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
-    <circle cx="0" cy="0" r="2" fill="#F2C230"/>
+    <ellipse cx="-5" cy="-3" rx="5" ry="4" fill="url(#u239_g0)" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="5" cy="-3" rx="5" ry="4" fill="url(#u239_g0)" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="-4" cy="3" rx="3.5" ry="3" fill="url(#u239_g1)" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="4" cy="3" rx="3.5" ry="3" fill="url(#u239_g1)" stroke="{{dark}}" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="2" fill="url(#u239_g2)"/>
   </g>
   <!-- Right butterfly earring (ear at x~204, y~106) -->
   <line x1="204" y1="112" x2="204" y2="122" stroke="#F2C230" stroke-width="2"/>
   <g transform="translate(204 128)">
-    <ellipse cx="-5" cy="-3" rx="5" ry="4" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2"/>
-    <ellipse cx="5" cy="-3" rx="5" ry="4" fill="{{color}}" stroke="{{dark}}" stroke-width="1.2"/>
-    <ellipse cx="-4" cy="3" rx="3.5" ry="3" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
-    <ellipse cx="4" cy="3" rx="3.5" ry="3" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
-    <circle cx="0" cy="0" r="2" fill="#F2C230"/>
+    <ellipse cx="-5" cy="-3" rx="5" ry="4" fill="url(#u239_g0)" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="5" cy="-3" rx="5" ry="4" fill="url(#u239_g0)" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="-4" cy="3" rx="3.5" ry="3" fill="url(#u239_g1)" stroke="{{dark}}" stroke-width="1.2"/>
+    <ellipse cx="4" cy="3" rx="3.5" ry="3" fill="url(#u239_g1)" stroke="{{dark}}" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="2" fill="url(#u239_g2)"/>
   </g>
 </svg>

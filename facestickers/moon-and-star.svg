@@ -1,4 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
-  <path d="M46,10 A40,40 0 1 0 86,62 A32,32 0 1 1 46,10 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M76.0,14.0 L79.7,22.9 L89.3,23.7 L82.0,29.9 L84.2,39.3 L76.0,34.3 L67.8,39.3 L70.0,29.9 L62.7,23.7 L72.3,22.9 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u263_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M46,10 A40,40 0 1 0 86,62 A32,32 0 1 1 46,10 Z" fill="url(#u263_g0)" stroke="{{dark}}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M76.0,14.0 L79.7,22.9 L89.3,23.7 L82.0,29.9 L84.2,39.3 L76.0,34.3 L67.8,39.3 L70.0,29.9 L62.7,23.7 L72.3,22.9 Z" fill="url(#u263_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

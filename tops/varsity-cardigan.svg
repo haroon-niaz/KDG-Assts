@@ -1,20 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u427_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u427_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u427_g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#C29B26"/><stop offset="30%" stop-color="#F2C230"/><stop offset="52%" stop-color="#F5D162"/><stop offset="78%" stop-color="#F2C230"/><stop offset="100%" stop-color="#C29B26"/></linearGradient>
+  </defs>
   <!-- Sleeves -->
-  <path d="M114,170 L74,296 L94,304 L120,206 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M186,170 L226,296 L206,304 L180,206 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M114,170 L74,296 L94,304 L120,206 Z" fill="url(#u427_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M186,170 L226,296 L206,304 L180,206 Z" fill="url(#u427_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
   <!-- Sleeve cuffs -->
   <path d="M74,296 L94,304 L91,313 L71,305 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
   <path d="M226,296 L206,304 L209,313 L229,305 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
   <!-- White inner shirt -->
   <path d="M126,168 L174,168 L174,286 L126,286 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="2"/>
   <!-- Cardigan body with V-neck -->
-  <path d="M114,170 L132,170 L150,214 L168,170 L186,170 L188,286 L112,286 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M114,170 L132,170 L150,214 L168,170 L186,170 L188,286 L112,286 Z" fill="url(#u427_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
   <!-- Placket & pockets -->
   <path d="M132,170 L150,214 L150,286 M168,170 L150,214" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
-  <rect x="118" y="246" width="22" height="24" rx="4" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5"/>
-  <rect x="160" y="246" width="22" height="24" rx="4" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5"/>
+  <rect x="118" y="246" width="22" height="24" rx="4" fill="url(#u427_g1)" stroke="{{dark}}" stroke-width="1.5"/>
+  <rect x="160" y="246" width="22" height="24" rx="4" fill="url(#u427_g1)" stroke="{{dark}}" stroke-width="1.5"/>
   <!-- Gold buttons -->
-  <circle cx="150" cy="226" r="3.2" fill="#F2C230" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="150" cy="248" r="3.2" fill="#F2C230" stroke="{{dark}}" stroke-width="1"/>
-  <circle cx="150" cy="270" r="3.2" fill="#F2C230" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="150" cy="226" r="3.2" fill="url(#u427_g2)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="150" cy="248" r="3.2" fill="url(#u427_g2)" stroke="{{dark}}" stroke-width="1"/>
+  <circle cx="150" cy="270" r="3.2" fill="url(#u427_g2)" stroke="{{dark}}" stroke-width="1"/>
 </svg>

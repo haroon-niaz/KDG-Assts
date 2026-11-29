@@ -1,9 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u343_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A9A3B1"/><stop offset="55%" stop-color="#8E8698"/><stop offset="100%" stop-color="#726B7A"/></linearGradient>
+    <linearGradient id="u343_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u343_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F7DDC7"/><stop offset="55%" stop-color="#F4D2B5"/><stop offset="100%" stop-color="#C3A891"/></linearGradient>
+  </defs>
   <path d="M132,168 Q140,214 146,238" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M168,168 Q160,214 154,238" fill="none" stroke="{{color}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M146,236 L154,236 L154,244 L146,244 Z" fill="#8E8698"/>
+  <path d="M146,236 L154,236 L154,244 L146,244 Z" fill="url(#u343_g0)"/>
   <path d="M136,244 L164,244 L164,282 L136,282 Z" fill="#FFFFFF" stroke="#8E8698" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M136,244 L164,244 L164,252 L136,252 Z" fill="{{color}}"/>
-  <circle cx="150" cy="263" r="6" fill="#F4D2B5" stroke="#8E8698" stroke-width="0.8"/>
+  <path d="M136,244 L164,244 L164,252 L136,252 Z" fill="url(#u343_g1)"/>
+  <circle cx="150" cy="263" r="6" fill="url(#u343_g2)" stroke="#8E8698" stroke-width="0.8"/>
   <path d="M141,276 L159,276" fill="none" stroke="#8E8698" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

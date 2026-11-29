@@ -1,15 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="u127_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B38E70"/><stop offset="55%" stop-color="#9B6A43"/><stop offset="100%" stop-color="#7C5536"/></linearGradient>
+    <linearGradient id="u127_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFAAD4"/><stop offset="55%" stop-color="#FF8FC7"/><stop offset="100%" stop-color="#CC729F"/></linearGradient>
+    <linearGradient id="u127_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFC9E4"/><stop offset="55%" stop-color="#FFB8DB"/><stop offset="100%" stop-color="#CC93AF"/></linearGradient>
+    <linearGradient id="u127_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF9DC8"/><stop offset="55%" stop-color="#FF7EB6"/><stop offset="100%" stop-color="#CC6592"/></linearGradient>
+    <linearGradient id="u127_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+  </defs>
   <!-- Wooden sofa legs -->
-  <rect x="30" y="150" width="12" height="22" rx="4" fill="#9B6A43"/>
-  <rect x="158" y="150" width="12" height="22" rx="4" fill="#9B6A43"/>
+  <rect x="30" y="150" width="12" height="22" rx="4" fill="url(#u127_g0)"/>
+  <rect x="158" y="150" width="12" height="22" rx="4" fill="url(#u127_g0)"/>
   <!-- Sofa backrest -->
-  <rect x="26" y="64" width="148" height="72" rx="26" fill="#FF8FC7" stroke="#C44D87" stroke-width="4"/>
+  <rect x="26" y="64" width="148" height="72" rx="26" fill="url(#u127_g1)" stroke="#C44D87" stroke-width="4"/>
   <!-- Cushions -->
-  <rect x="34" y="106" width="64" height="36" rx="14" fill="#FFB8DB" stroke="#C44D87" stroke-width="3"/>
-  <rect x="102" y="106" width="64" height="36" rx="14" fill="#FFB8DB" stroke="#C44D87" stroke-width="3"/>
+  <rect x="34" y="106" width="64" height="36" rx="14" fill="url(#u127_g2)" stroke="#C44D87" stroke-width="3"/>
+  <rect x="102" y="106" width="64" height="36" rx="14" fill="url(#u127_g2)" stroke="#C44D87" stroke-width="3"/>
   <!-- Armrests -->
-  <rect x="16" y="96" width="24" height="58" rx="12" fill="#FF7EB6" stroke="#C44D87" stroke-width="3.5"/>
-  <rect x="160" y="96" width="24" height="58" rx="12" fill="#FF7EB6" stroke="#C44D87" stroke-width="3.5"/>
+  <rect x="16" y="96" width="24" height="58" rx="12" fill="url(#u127_g3)" stroke="#C44D87" stroke-width="3.5"/>
+  <rect x="160" y="96" width="24" height="58" rx="12" fill="url(#u127_g3)" stroke="#C44D87" stroke-width="3.5"/>
   <!-- Cute yellow star throw pillow -->
-  <rect x="52" y="80" width="32" height="30" rx="8" fill="#FFD84D" stroke="#C99616" stroke-width="2.5" transform="rotate(-10 68 95)"/>
+  <rect x="52" y="80" width="32" height="30" rx="8" fill="url(#u127_g4)" stroke="#C99616" stroke-width="2.5" transform="rotate(-10 68 95)"/>
 </svg>

@@ -1,52 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M114,384 L150,384 L148,540 L120,540 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M120,528 L148,528 L148,540 L120,540 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u188_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u188_g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#BA9320"/><stop offset="30%" stop-color="#E8B828"/><stop offset="52%" stop-color="#EEC95C"/><stop offset="78%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+    <linearGradient id="u188_g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M114,384 L150,384 L148,540 L120,540 Z" fill="url(#u188_g0)" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M120,528 L148,528 L148,540 L120,540 Z" fill="url(#u188_g1)" stroke="#A87A10" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <path d="M114,384 L150,384 L148,540 L120,540 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M120,528 L148,528 L148,540 L120,540 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M114,384 L150,384 L148,540 L120,540 Z" fill="url(#u188_g0)" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M120,528 L148,528 L148,540 L120,540 Z" fill="url(#u188_g1)" stroke="#A87A10" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <path d="M116,169 Q88,180 76,250 Q96,262 112,256 L112,200 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.8"/>
+  <path d="M116,169 Q88,180 76,250 Q96,262 112,256 L112,200 Z" fill="url(#u188_g0)" stroke="{{dark}}" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.8"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <path d="M116,169 Q88,180 76,250 Q96,262 112,256 L112,200 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.8"/>
+  <path d="M116,169 Q88,180 76,250 Q96,262 112,256 L112,200 Z" fill="url(#u188_g0)" stroke="{{dark}}" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.8"/>
   </g>
-  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L194,222 L202,400 L98,400 L106,222 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M98,384 L202,384 L202,400 L98,400 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L194,222 L202,400 L98,400 L106,222 Z" fill="url(#u188_g2)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M98,384 L202,384 L202,400 L98,400 Z" fill="url(#u188_g1)" stroke="#A87A10" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M102,372 Q108.0,368 114.0,372 Q120.0,376 126.0,372 Q132.0,368 138.0,372 Q144.0,376 150.0,372 Q156.0,368 162.0,372 Q168.0,376 174.0,372 Q180.0,368 186.0,372 Q192.0,376 198.0,372" fill="none" stroke="#E8B828" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="108.0" cy="369.6" rx="2.6" ry="1.3" fill="#E8B828" transform="rotate(-30 108.0 369.6)"/>
-  <circle cx="108.0" cy="367" r="1.8" fill="{{light}}"/>
-  <ellipse cx="120.0" cy="374.4" rx="2.6" ry="1.3" fill="#E8B828" transform="rotate(30 120.0 374.4)"/>
-  <ellipse cx="132.0" cy="369.6" rx="2.6" ry="1.3" fill="#E8B828" transform="rotate(-30 132.0 369.6)"/>
-  <circle cx="132.0" cy="367" r="1.8" fill="{{light}}"/>
-  <ellipse cx="144.0" cy="374.4" rx="2.6" ry="1.3" fill="#E8B828" transform="rotate(30 144.0 374.4)"/>
-  <ellipse cx="156.0" cy="369.6" rx="2.6" ry="1.3" fill="#E8B828" transform="rotate(-30 156.0 369.6)"/>
-  <circle cx="156.0" cy="367" r="1.8" fill="{{light}}"/>
-  <ellipse cx="168.0" cy="374.4" rx="2.6" ry="1.3" fill="#E8B828" transform="rotate(30 168.0 374.4)"/>
-  <ellipse cx="180.0" cy="369.6" rx="2.6" ry="1.3" fill="#E8B828" transform="rotate(-30 180.0 369.6)"/>
-  <circle cx="180.0" cy="367" r="1.8" fill="{{light}}"/>
-  <ellipse cx="192.0" cy="374.4" rx="2.6" ry="1.3" fill="#E8B828" transform="rotate(30 192.0 374.4)"/>
+  <ellipse cx="108.0" cy="369.6" rx="2.6" ry="1.3" fill="url(#u188_g1)" transform="rotate(-30 108.0 369.6)"/>
+  <circle cx="108.0" cy="367" r="1.8" fill="url(#u188_g0)"/>
+  <ellipse cx="120.0" cy="374.4" rx="2.6" ry="1.3" fill="url(#u188_g1)" transform="rotate(30 120.0 374.4)"/>
+  <ellipse cx="132.0" cy="369.6" rx="2.6" ry="1.3" fill="url(#u188_g1)" transform="rotate(-30 132.0 369.6)"/>
+  <circle cx="132.0" cy="367" r="1.8" fill="url(#u188_g0)"/>
+  <ellipse cx="144.0" cy="374.4" rx="2.6" ry="1.3" fill="url(#u188_g1)" transform="rotate(30 144.0 374.4)"/>
+  <ellipse cx="156.0" cy="369.6" rx="2.6" ry="1.3" fill="url(#u188_g1)" transform="rotate(-30 156.0 369.6)"/>
+  <circle cx="156.0" cy="367" r="1.8" fill="url(#u188_g0)"/>
+  <ellipse cx="168.0" cy="374.4" rx="2.6" ry="1.3" fill="url(#u188_g1)" transform="rotate(30 168.0 374.4)"/>
+  <ellipse cx="180.0" cy="369.6" rx="2.6" ry="1.3" fill="url(#u188_g1)" transform="rotate(-30 180.0 369.6)"/>
+  <circle cx="180.0" cy="367" r="1.8" fill="url(#u188_g0)"/>
+  <ellipse cx="192.0" cy="374.4" rx="2.6" ry="1.3" fill="url(#u188_g1)" transform="rotate(30 192.0 374.4)"/>
   <path d="M134,168 Q150,192 166,168" fill="none" stroke="#E8B828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="138" cy="176" r="1.8" fill="{{light}}"/>
-  <circle cx="144" cy="182" r="1.8" fill="{{light}}"/>
-  <circle cx="150" cy="185" r="1.8" fill="{{light}}"/>
-  <circle cx="156" cy="182" r="1.8" fill="{{light}}"/>
-  <circle cx="162" cy="176" r="1.8" fill="{{light}}"/>
-  <circle cx="155.0" cy="200.0" r="3.5" fill="#E8B828"/>
-  <circle cx="151.5" cy="204.8" r="3.5" fill="#E8B828"/>
-  <circle cx="146.0" cy="202.9" r="3.5" fill="#E8B828"/>
-  <circle cx="146.0" cy="197.1" r="3.5" fill="#E8B828"/>
-  <circle cx="151.5" cy="195.2" r="3.5" fill="#E8B828"/>
-  <circle cx="150" cy="200" r="2.25" fill="{{light}}"/>
-  <circle cx="140" cy="206" r="1.6" fill="#E8B828"/>
-  <circle cx="160" cy="206" r="1.6" fill="#E8B828"/>
-  <circle cx="150" cy="214" r="1.6" fill="#E8B828"/>
-  <path d="M122,265.6 Q116.4,260.0 122.0,254.4 Q127.6,256.0 124.8,260.8 Q122.8,263.2 122,265.6 Z" fill="#E8B828" stroke="#A87A10" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="122.4" cy="259.2" r="1.2800000000000002" fill="{{light}}"/>
-  <path d="M178,265.6 Q172.4,260.0 178.0,254.4 Q183.6,256.0 180.8,260.8 Q178.8,263.2 178,265.6 Z" fill="#E8B828" stroke="#A87A10" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="178.4" cy="259.2" r="1.2800000000000002" fill="{{light}}"/>
-  <path d="M150,305.6 Q144.4,300.0 150.0,294.4 Q155.6,296.0 152.8,300.8 Q150.8,303.2 150,305.6 Z" fill="#E8B828" stroke="#A87A10" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="150.4" cy="299.2" r="1.2800000000000002" fill="{{light}}"/>
-  <path d="M120,345.6 Q114.4,340.0 120.0,334.4 Q125.6,336.0 122.8,340.8 Q120.8,343.2 120,345.6 Z" fill="#E8B828" stroke="#A87A10" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="120.4" cy="339.2" r="1.2800000000000002" fill="{{light}}"/>
-  <path d="M180,345.6 Q174.4,340.0 180.0,334.4 Q185.6,336.0 182.8,340.8 Q180.8,343.2 180,345.6 Z" fill="#E8B828" stroke="#A87A10" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="180.4" cy="339.2" r="1.2800000000000002" fill="{{light}}"/>
+  <circle cx="138" cy="176" r="1.8" fill="url(#u188_g0)"/>
+  <circle cx="144" cy="182" r="1.8" fill="url(#u188_g0)"/>
+  <circle cx="150" cy="185" r="1.8" fill="url(#u188_g0)"/>
+  <circle cx="156" cy="182" r="1.8" fill="url(#u188_g0)"/>
+  <circle cx="162" cy="176" r="1.8" fill="url(#u188_g0)"/>
+  <circle cx="155.0" cy="200.0" r="3.5" fill="url(#u188_g1)"/>
+  <circle cx="151.5" cy="204.8" r="3.5" fill="url(#u188_g1)"/>
+  <circle cx="146.0" cy="202.9" r="3.5" fill="url(#u188_g1)"/>
+  <circle cx="146.0" cy="197.1" r="3.5" fill="url(#u188_g1)"/>
+  <circle cx="151.5" cy="195.2" r="3.5" fill="url(#u188_g1)"/>
+  <circle cx="150" cy="200" r="2.25" fill="url(#u188_g0)"/>
+  <circle cx="140" cy="206" r="1.6" fill="url(#u188_g1)"/>
+  <circle cx="160" cy="206" r="1.6" fill="url(#u188_g1)"/>
+  <circle cx="150" cy="214" r="1.6" fill="url(#u188_g1)"/>
+  <path d="M122,265.6 Q116.4,260.0 122.0,254.4 Q127.6,256.0 124.8,260.8 Q122.8,263.2 122,265.6 Z" fill="url(#u188_g1)" stroke="#A87A10" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="122.4" cy="259.2" r="1.2800000000000002" fill="url(#u188_g0)"/>
+  <path d="M178,265.6 Q172.4,260.0 178.0,254.4 Q183.6,256.0 180.8,260.8 Q178.8,263.2 178,265.6 Z" fill="url(#u188_g1)" stroke="#A87A10" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="178.4" cy="259.2" r="1.2800000000000002" fill="url(#u188_g0)"/>
+  <path d="M150,305.6 Q144.4,300.0 150.0,294.4 Q155.6,296.0 152.8,300.8 Q150.8,303.2 150,305.6 Z" fill="url(#u188_g1)" stroke="#A87A10" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="150.4" cy="299.2" r="1.2800000000000002" fill="url(#u188_g0)"/>
+  <path d="M120,345.6 Q114.4,340.0 120.0,334.4 Q125.6,336.0 122.8,340.8 Q120.8,343.2 120,345.6 Z" fill="url(#u188_g1)" stroke="#A87A10" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="120.4" cy="339.2" r="1.2800000000000002" fill="url(#u188_g0)"/>
+  <path d="M180,345.6 Q174.4,340.0 180.0,334.4 Q185.6,336.0 182.8,340.8 Q180.8,343.2 180,345.6 Z" fill="url(#u188_g1)" stroke="#A87A10" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="180.4" cy="339.2" r="1.2800000000000002" fill="url(#u188_g0)"/>
 </svg>

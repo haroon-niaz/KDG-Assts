@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M104,548 Q104,536 118,536 L136,538 Q146,540 146,548 L146,554 L104,554 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.75"/>
-  <path d="M140,552 L146,552 L145,562 L141,562 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u389_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
+  <path d="M104,548 Q104,536 118,536 L136,538 Q146,540 146,548 L146,554 L104,554 Z" fill="url(#u389_g0)" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.75"/>
+  <path d="M140,552 L146,552 L145,562 L141,562 Z" fill="url(#u389_g0)" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M110,542 Q120,538 128,540" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M122.0,542.5 L122.7,545.3 L125.5,546.0 L122.7,546.7 L122.0,549.5 L121.3,546.7 L118.5,546.0 L121.3,545.3 Z" fill="#FFFFFF"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <path d="M104,548 Q104,536 118,536 L136,538 Q146,540 146,548 L146,554 L104,554 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.75"/>
-  <path d="M140,552 L146,552 L145,562 L141,562 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M104,548 Q104,536 118,536 L136,538 Q146,540 146,548 L146,554 L104,554 Z" fill="url(#u389_g0)" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.75"/>
+  <path d="M140,552 L146,552 L145,562 L141,562 Z" fill="url(#u389_g0)" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M110,542 Q120,538 128,540" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M122.0,542.5 L122.7,545.3 L125.5,546.0 L122.7,546.7 L122.0,549.5 L121.3,546.7 L118.5,546.0 L121.3,545.3 Z" fill="#FFFFFF"/>
   </g>

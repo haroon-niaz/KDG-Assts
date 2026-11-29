@@ -1,17 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M116,169 L98,175 L70,310 L96,316 L111,216 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u424_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u424_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u424_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{color}}"/><stop offset="60%" stop-color="{{dark}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M116,169 L98,175 L70,310 L96,316 L111,216 Z" fill="url(#u424_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M72.0,300.0 L96.0,305.0" fill="none" stroke="{{light}}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M84.0,240.0 L104.0,246.0" fill="none" stroke="{{light}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <path d="M116,169 L98,175 L70,310 L96,316 L111,216 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M116,169 L98,175 L70,310 L96,316 L111,216 Z" fill="url(#u424_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M72.0,300.0 L96.0,305.0" fill="none" stroke="{{light}}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M84.0,240.0 L104.0,246.0" fill="none" stroke="{{light}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L194,200 L188,312 L112,312 L106,200 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="109" y="206" width="82" height="11" fill="{{light}}"/>
-  <rect x="109" y="236" width="82" height="11" fill="{{light}}"/>
-  <rect x="109" y="266" width="82" height="11" fill="{{light}}"/>
+  <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L194,200 L188,312 L112,312 L106,200 Z" fill="url(#u424_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="109" y="206" width="82" height="11" fill="url(#u424_g1)"/>
+  <rect x="109" y="236" width="82" height="11" fill="url(#u424_g1)"/>
+  <rect x="109" y="266" width="82" height="11" fill="url(#u424_g1)"/>
   <path d="M113,168 L136,165 Q150,184 164,165 L187,168 L194,200 L188,312 L112,312 L106,200 Z" fill="none" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M112,300 L188,300 L188,312 L112,312 Z" fill="{{dark}}"/>
+  <path d="M112,300 L188,300 L188,312 L112,312 Z" fill="url(#u424_g2)"/>
   <path d="M136,166 Q150,186 164,166" fill="none" stroke="{{dark}}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

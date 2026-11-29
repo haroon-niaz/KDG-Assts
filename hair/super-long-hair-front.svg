@@ -1,18 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M91,116 C82,52 118,38 150,38 C182,38 218,52 209,116 L200,116 L197,86 Q178,60 150,50 Q122,60 103,86 L103,86 L100,116 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u298_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u298_g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#CC729F"/><stop offset="30%" stop-color="#FF8FC7"/><stop offset="52%" stop-color="#FFAAD4"/><stop offset="78%" stop-color="#FF8FC7"/><stop offset="100%" stop-color="#CC729F"/></linearGradient>
+    <linearGradient id="u298_g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#BA9320"/><stop offset="30%" stop-color="#E8B828"/><stop offset="52%" stop-color="#EEC95C"/><stop offset="78%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+  </defs>
+  <path d="M91,116 C82,52 118,38 150,38 C182,38 218,52 209,116 L200,116 L197,86 Q178,60 150,50 Q122,60 103,86 L103,86 L100,116 Z" fill="url(#u298_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M120,50 Q104,64 98,98" fill="none" stroke="{{dark}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M180,50 Q196,64 202,98" fill="none" stroke="{{dark}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M150,42 Q134,46 124,58" fill="none" stroke="{{light}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="202.0" cy="62.0" r="4.5" fill="#FF8FC7"/>
-  <circle cx="197.9" cy="67.7" r="4.5" fill="#FF8FC7"/>
-  <circle cx="191.1" cy="65.5" r="4.5" fill="#FF8FC7"/>
-  <circle cx="191.1" cy="58.5" r="4.5" fill="#FF8FC7"/>
-  <circle cx="197.9" cy="56.3" r="4.5" fill="#FF8FC7"/>
-  <circle cx="196" cy="62" r="3.0" fill="#E8B828"/>
+  <circle cx="202.0" cy="62.0" r="4.5" fill="url(#u298_g1)"/>
+  <circle cx="197.9" cy="67.7" r="4.5" fill="url(#u298_g1)"/>
+  <circle cx="191.1" cy="65.5" r="4.5" fill="url(#u298_g1)"/>
+  <circle cx="191.1" cy="58.5" r="4.5" fill="url(#u298_g1)"/>
+  <circle cx="197.9" cy="56.3" r="4.5" fill="url(#u298_g1)"/>
+  <circle cx="196" cy="62" r="3.0" fill="url(#u298_g2)"/>
   <circle cx="188.0" cy="52.0" r="3.0" fill="#FFFFFF"/>
   <circle cx="185.2" cy="55.8" r="3.0" fill="#FFFFFF"/>
   <circle cx="180.8" cy="54.4" r="3.0" fill="#FFFFFF"/>
   <circle cx="180.8" cy="49.6" r="3.0" fill="#FFFFFF"/>
   <circle cx="185.2" cy="48.2" r="3.0" fill="#FFFFFF"/>
-  <circle cx="184" cy="52" r="2.0" fill="#E8B828"/>
+  <circle cx="184" cy="52" r="2.0" fill="url(#u298_g2)"/>
 </svg>

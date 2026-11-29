@@ -1,20 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u303_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u303_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u303_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u303_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F37682"/><stop offset="55%" stop-color="#EF4B5B"/><stop offset="100%" stop-color="#BF3C49"/></linearGradient>
+  </defs>
   <!-- Green leaf garland base -->
   <path d="M98,64 Q150,24 202,64" fill="none" stroke="#4E9A3A" stroke-width="6" stroke-linecap="round"/>
   <!-- Jasmine & rose blossoms along the crown -->
-  <circle cx="104" cy="58" r="8" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5"/>
-  <circle cx="104" cy="58" r="3" fill="#FFD84D"/>
-  <circle cx="120" cy="44" r="9" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5"/>
-  <circle cx="120" cy="44" r="3.5" fill="#EF4B5B"/>
-  <circle cx="139" cy="34" r="9.5" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5"/>
-  <circle cx="139" cy="34" r="3.5" fill="#FFD84D"/>
-  <circle cx="161" cy="34" r="9.5" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5"/>
-  <circle cx="161" cy="34" r="3.5" fill="#FFD84D"/>
-  <circle cx="180" cy="44" r="9" fill="{{light}}" stroke="{{dark}}" stroke-width="1.5"/>
-  <circle cx="180" cy="44" r="3.5" fill="#EF4B5B"/>
-  <circle cx="196" cy="58" r="8" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5"/>
-  <circle cx="196" cy="58" r="3" fill="#FFD84D"/>
+  <circle cx="104" cy="58" r="8" fill="url(#u303_g0)" stroke="{{dark}}" stroke-width="1.5"/>
+  <circle cx="104" cy="58" r="3" fill="url(#u303_g1)"/>
+  <circle cx="120" cy="44" r="9" fill="url(#u303_g2)" stroke="{{dark}}" stroke-width="1.5"/>
+  <circle cx="120" cy="44" r="3.5" fill="url(#u303_g3)"/>
+  <circle cx="139" cy="34" r="9.5" fill="url(#u303_g0)" stroke="{{dark}}" stroke-width="1.5"/>
+  <circle cx="139" cy="34" r="3.5" fill="url(#u303_g1)"/>
+  <circle cx="161" cy="34" r="9.5" fill="url(#u303_g0)" stroke="{{dark}}" stroke-width="1.5"/>
+  <circle cx="161" cy="34" r="3.5" fill="url(#u303_g1)"/>
+  <circle cx="180" cy="44" r="9" fill="url(#u303_g2)" stroke="{{dark}}" stroke-width="1.5"/>
+  <circle cx="180" cy="44" r="3.5" fill="url(#u303_g3)"/>
+  <circle cx="196" cy="58" r="8" fill="url(#u303_g0)" stroke="{{dark}}" stroke-width="1.5"/>
+  <circle cx="196" cy="58" r="3" fill="url(#u303_g1)"/>
   <!-- Center rose bud -->
-  <circle cx="150" cy="30" r="10.5" fill="#EF4B5B" stroke="#A8324A" stroke-width="1.6"/>
-  <circle cx="150" cy="30" r="4" fill="#FFD84D"/>
+  <circle cx="150" cy="30" r="10.5" fill="url(#u303_g3)" stroke="#A8324A" stroke-width="1.6"/>
+  <circle cx="150" cy="30" r="4" fill="url(#u303_g1)"/>
 </svg>

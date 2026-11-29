@@ -1,14 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="u121_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF85B8"/><stop offset="55%" stop-color="#FF5FA2"/><stop offset="100%" stop-color="#CC4C82"/></linearGradient>
+    <linearGradient id="u121_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#79B9F9"/><stop offset="55%" stop-color="#4FA3F7"/><stop offset="100%" stop-color="#3F82C6"/></linearGradient>
+    <linearGradient id="u121_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+  </defs>
   <path d="M100,190 Q86.0,125.0 60,90" fill="none" stroke="#9A92A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M100,190 Q106.0,115.0 100,70" fill="none" stroke="#9A92A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M100,190 Q126.0,127.0 140,94" fill="none" stroke="#9A92A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="60" cy="60" rx="28" ry="32" fill="#FF5FA2" stroke="#C9306F" stroke-width="3"/>
+  <ellipse cx="60" cy="60" rx="28" ry="32" fill="url(#u121_g0)" stroke="#C9306F" stroke-width="3"/>
   <ellipse cx="51" cy="48" rx="6" ry="9" fill="#FFFFFF" fill-opacity="0.6"/>
-  <path d="M56,92 L64,92 L60,98 Z" fill="#FF5FA2"/>
-  <ellipse cx="140" cy="64" rx="28" ry="32" fill="#4FA3F7" stroke="#2A70C0" stroke-width="3"/>
+  <path d="M56,92 L64,92 L60,98 Z" fill="url(#u121_g0)"/>
+  <ellipse cx="140" cy="64" rx="28" ry="32" fill="url(#u121_g1)" stroke="#2A70C0" stroke-width="3"/>
   <ellipse cx="131" cy="52" rx="6" ry="9" fill="#FFFFFF" fill-opacity="0.6"/>
-  <path d="M136,96 L144,96 L140,102 Z" fill="#4FA3F7"/>
-  <ellipse cx="100" cy="40" rx="28" ry="32" fill="#FFD84D" stroke="#C9A020" stroke-width="3"/>
+  <path d="M136,96 L144,96 L140,102 Z" fill="url(#u121_g1)"/>
+  <ellipse cx="100" cy="40" rx="28" ry="32" fill="url(#u121_g2)" stroke="#C9A020" stroke-width="3"/>
   <ellipse cx="91" cy="28" rx="6" ry="9" fill="#FFFFFF" fill-opacity="0.6"/>
-  <path d="M96,72 L104,72 L100,78 Z" fill="#FFD84D"/>
+  <path d="M96,72 L104,72 L100,78 Z" fill="url(#u121_g2)"/>
 </svg>

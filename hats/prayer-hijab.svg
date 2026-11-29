@@ -1,6 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u326_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u326_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
   <path d="M102,108 C102,78 118,58 150,58 C182,58 198,78 198,108 L197,100 Q150,62 103,100 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M150,28 C204,28 222,72 224,120 C240,190 254,270 250,330 Q150,346 50,330 C46,270 60,190 76,120 C78,72 96,28 150,28 Z M150,58 C182,58 198,78 198,108 C198,140 178,160 150,160 C122,160 102,140 102,108 C102,78 118,58 150,58 Z" fill="{{color}}" fill-rule="evenodd" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M150,28 C204,28 222,72 224,120 C240,190 254,270 250,330 Q150,346 50,330 C46,270 60,190 76,120 C78,72 96,28 150,28 Z M150,58 C182,58 198,78 198,108 C198,140 178,160 150,160 C122,160 102,140 102,108 C102,78 118,58 150,58 Z" fill="url(#u326_g0)" fill-rule="evenodd" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
   <circle cx="54.0" cy="334.0" r="4.5" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1"/>
   <circle cx="66.9" cy="335.18208082664535" r="4.5" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1"/>
   <circle cx="79.8" cy="336.25856989358016" r="4.5" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1"/>
@@ -18,34 +22,34 @@
   <circle cx="234.6" cy="330.51369691034563" r="4.5" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1"/>
   <circle cx="247.5" cy="330.0898795293396" r="4.5" fill="#FFFFFF" stroke="#D8D2E0" stroke-width="1"/>
   <path d="M102,108 C102,78 118,58 150,58 C182,58 198,78 198,108" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="84.0" cy="250.0" r="2.8" fill="{{light}}"/>
-  <circle cx="81.2" cy="253.8" r="2.8" fill="{{light}}"/>
-  <circle cx="76.8" cy="252.4" r="2.8" fill="{{light}}"/>
-  <circle cx="76.8" cy="247.6" r="2.8" fill="{{light}}"/>
-  <circle cx="81.2" cy="246.2" r="2.8" fill="{{light}}"/>
+  <circle cx="84.0" cy="250.0" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="81.2" cy="253.8" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="76.8" cy="252.4" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="76.8" cy="247.6" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="81.2" cy="246.2" r="2.8" fill="url(#u326_g1)"/>
   <circle cx="80" cy="250" r="1.8" fill="#FFFFFF"/>
-  <circle cx="224.0" cy="250.0" r="2.8" fill="{{light}}"/>
-  <circle cx="221.2" cy="253.8" r="2.8" fill="{{light}}"/>
-  <circle cx="216.8" cy="252.4" r="2.8" fill="{{light}}"/>
-  <circle cx="216.8" cy="247.6" r="2.8" fill="{{light}}"/>
-  <circle cx="221.2" cy="246.2" r="2.8" fill="{{light}}"/>
+  <circle cx="224.0" cy="250.0" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="221.2" cy="253.8" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="216.8" cy="252.4" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="216.8" cy="247.6" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="221.2" cy="246.2" r="2.8" fill="url(#u326_g1)"/>
   <circle cx="220" cy="250" r="1.8" fill="#FFFFFF"/>
-  <circle cx="74.0" cy="300.0" r="2.8" fill="{{light}}"/>
-  <circle cx="71.2" cy="303.8" r="2.8" fill="{{light}}"/>
-  <circle cx="66.8" cy="302.4" r="2.8" fill="{{light}}"/>
-  <circle cx="66.8" cy="297.6" r="2.8" fill="{{light}}"/>
-  <circle cx="71.2" cy="296.2" r="2.8" fill="{{light}}"/>
+  <circle cx="74.0" cy="300.0" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="71.2" cy="303.8" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="66.8" cy="302.4" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="66.8" cy="297.6" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="71.2" cy="296.2" r="2.8" fill="url(#u326_g1)"/>
   <circle cx="70" cy="300" r="1.8" fill="#FFFFFF"/>
-  <circle cx="234.0" cy="300.0" r="2.8" fill="{{light}}"/>
-  <circle cx="231.2" cy="303.8" r="2.8" fill="{{light}}"/>
-  <circle cx="226.8" cy="302.4" r="2.8" fill="{{light}}"/>
-  <circle cx="226.8" cy="297.6" r="2.8" fill="{{light}}"/>
-  <circle cx="231.2" cy="296.2" r="2.8" fill="{{light}}"/>
+  <circle cx="234.0" cy="300.0" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="231.2" cy="303.8" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="226.8" cy="302.4" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="226.8" cy="297.6" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="231.2" cy="296.2" r="2.8" fill="url(#u326_g1)"/>
   <circle cx="230" cy="300" r="1.8" fill="#FFFFFF"/>
-  <circle cx="154.0" cy="40.0" r="2.8" fill="{{light}}"/>
-  <circle cx="151.2" cy="43.8" r="2.8" fill="{{light}}"/>
-  <circle cx="146.8" cy="42.4" r="2.8" fill="{{light}}"/>
-  <circle cx="146.8" cy="37.6" r="2.8" fill="{{light}}"/>
-  <circle cx="151.2" cy="36.2" r="2.8" fill="{{light}}"/>
+  <circle cx="154.0" cy="40.0" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="151.2" cy="43.8" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="146.8" cy="42.4" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="146.8" cy="37.6" r="2.8" fill="url(#u326_g1)"/>
+  <circle cx="151.2" cy="36.2" r="2.8" fill="url(#u326_g1)"/>
   <circle cx="150" cy="40" r="1.8" fill="#FFFFFF"/>
 </svg>

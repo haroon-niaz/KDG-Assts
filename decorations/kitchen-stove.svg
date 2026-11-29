@@ -1,15 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="u153_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F37682"/><stop offset="55%" stop-color="#EF4B5B"/><stop offset="100%" stop-color="#BF3C49"/></linearGradient>
+    <linearGradient id="u153_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF9EA9"/><stop offset="55%" stop-color="#FF7F8E"/><stop offset="100%" stop-color="#CC6672"/></linearGradient>
+    <linearGradient id="u153_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u153_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B3EAD1"/><stop offset="55%" stop-color="#9BE3C3"/><stop offset="100%" stop-color="#7CB69C"/></linearGradient>
+    <linearGradient id="u153_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF7E0"/><stop offset="55%" stop-color="#FFF4D6"/><stop offset="100%" stop-color="#CCC3AB"/></linearGradient>
+  </defs>
   <!-- Cooking pot on top of stove -->
-  <rect x="66" y="42" width="68" height="32" rx="8" fill="#EF4B5B" stroke="#9E2330" stroke-width="3.5"/>
-  <rect x="58" y="34" width="84" height="12" rx="6" fill="#FF7F8E" stroke="#9E2330" stroke-width="3"/>
-  <circle cx="100" cy="28" r="6" fill="#FFD84D" stroke="#9E2330" stroke-width="2.5"/>
+  <rect x="66" y="42" width="68" height="32" rx="8" fill="url(#u153_g0)" stroke="#9E2330" stroke-width="3.5"/>
+  <rect x="58" y="34" width="84" height="12" rx="6" fill="url(#u153_g1)" stroke="#9E2330" stroke-width="3"/>
+  <circle cx="100" cy="28" r="6" fill="url(#u153_g2)" stroke="#9E2330" stroke-width="2.5"/>
   <!-- Pastel stove & oven body -->
-  <rect x="34" y="74" width="132" height="106" rx="14" fill="#9BE3C3" stroke="#2D8A65" stroke-width="4"/>
+  <rect x="34" y="74" width="132" height="106" rx="14" fill="url(#u153_g3)" stroke="#2D8A65" stroke-width="4"/>
   <!-- Oven knobs -->
   <circle cx="62" cy="92" r="7" fill="#FFFFFF" stroke="#2D8A65" stroke-width="2.5"/>
   <circle cx="100" cy="92" r="7" fill="#FFFFFF" stroke="#2D8A65" stroke-width="2.5"/>
   <circle cx="138" cy="92" r="7" fill="#FFFFFF" stroke="#2D8A65" stroke-width="2.5"/>
   <!-- Oven window -->
-  <rect x="52" y="110" width="96" height="54" rx="10" fill="#FFF4D6" stroke="#2D8A65" stroke-width="3.5"/>
+  <rect x="52" y="110" width="96" height="54" rx="10" fill="url(#u153_g4)" stroke="#2D8A65" stroke-width="3.5"/>
   <line x1="68" y1="118" x2="132" y2="118" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
 </svg>

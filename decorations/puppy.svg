@@ -1,17 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <ellipse cx="100" cy="140" rx="52" ry="38" fill="#F2D3A8" stroke="#A07040" stroke-width="3"/>
-  <circle cx="100" cy="80" r="40" fill="#F2D3A8" stroke="#A07040" stroke-width="3"/>
-  <ellipse cx="64" cy="84" rx="14" ry="30" fill="#A07040"/>
-  <ellipse cx="136" cy="84" rx="14" ry="30" fill="#A07040"/>
-  <circle cx="86" cy="76" r="6" fill="#3A2A30"/>
-  <circle cx="114" cy="76" r="6" fill="#3A2A30"/>
+  <defs>
+    <linearGradient id="u164_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5DEBD"/><stop offset="55%" stop-color="#F2D3A8"/><stop offset="100%" stop-color="#C2A986"/></linearGradient>
+    <linearGradient id="u164_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B7926E"/><stop offset="55%" stop-color="#A07040"/><stop offset="100%" stop-color="#805A33"/></linearGradient>
+    <linearGradient id="u164_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#695D62"/><stop offset="55%" stop-color="#3A2A30"/><stop offset="100%" stop-color="#2E2226"/></linearGradient>
+    <linearGradient id="u164_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFAAB9"/><stop offset="55%" stop-color="#FF8FA3"/><stop offset="100%" stop-color="#CC7282"/></linearGradient>
+    <linearGradient id="u164_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF85B8"/><stop offset="55%" stop-color="#FF5FA2"/><stop offset="100%" stop-color="#CC4C82"/></linearGradient>
+  </defs>
+  <ellipse cx="100" cy="140" rx="52" ry="38" fill="url(#u164_g0)" stroke="#A07040" stroke-width="3"/>
+  <circle cx="100" cy="80" r="40" fill="url(#u164_g0)" stroke="#A07040" stroke-width="3"/>
+  <ellipse cx="64" cy="84" rx="14" ry="30" fill="url(#u164_g1)"/>
+  <ellipse cx="136" cy="84" rx="14" ry="30" fill="url(#u164_g1)"/>
+  <circle cx="86" cy="76" r="6" fill="url(#u164_g2)"/>
+  <circle cx="114" cy="76" r="6" fill="url(#u164_g2)"/>
   <circle cx="88" cy="74" r="2" fill="#FFFFFF"/>
   <circle cx="116" cy="74" r="2" fill="#FFFFFF"/>
-  <ellipse cx="100" cy="94" rx="9" ry="7" fill="#3A2A30"/>
+  <ellipse cx="100" cy="94" rx="9" ry="7" fill="url(#u164_g2)"/>
   <path d="M90,104 Q100,112 110,104" fill="none" stroke="#3A2A30" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="100" cy="112" rx="6" ry="8" fill="#FF8FA3"/>
-  <ellipse cx="70" cy="176" rx="12" ry="8" fill="#F2D3A8" stroke="#A07040" stroke-width="2.5"/>
-  <ellipse cx="130" cy="176" rx="12" ry="8" fill="#F2D3A8" stroke="#A07040" stroke-width="2.5"/>
+  <ellipse cx="100" cy="112" rx="6" ry="8" fill="url(#u164_g3)"/>
+  <ellipse cx="70" cy="176" rx="12" ry="8" fill="url(#u164_g0)" stroke="#A07040" stroke-width="2.5"/>
+  <ellipse cx="130" cy="176" rx="12" ry="8" fill="url(#u164_g0)" stroke="#A07040" stroke-width="2.5"/>
   <path d="M150,130 Q176,110 170,92" fill="none" stroke="#A07040" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="70" y="112" width="60" height="8" rx="4" fill="#FF5FA2"/>
+  <rect x="70" y="112" width="60" height="8" rx="4" fill="url(#u164_g4)"/>
 </svg>

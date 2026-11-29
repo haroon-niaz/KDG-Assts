@@ -1,18 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u369_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#C29B26"/><stop offset="30%" stop-color="#F2C230"/><stop offset="52%" stop-color="#F5D162"/><stop offset="78%" stop-color="#F2C230"/><stop offset="100%" stop-color="#C29B26"/></linearGradient>
+    <linearGradient id="u369_g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u369_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u369_g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#CCAD3E"/><stop offset="30%" stop-color="#FFD84D"/><stop offset="52%" stop-color="#FFE178"/><stop offset="78%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u369_g4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#CC729F"/><stop offset="30%" stop-color="#FF8FC7"/><stop offset="52%" stop-color="#FFAAD4"/><stop offset="78%" stop-color="#FF8FC7"/><stop offset="100%" stop-color="#CC729F"/></linearGradient>
+  </defs>
   <!-- Rainbow strap -->
   <path d="M210,302 Q230,264 250,302" fill="none" stroke="{{color}}" stroke-width="4" stroke-linecap="round"/>
   <!-- Unicorn ears & golden horn -->
   <polygon points="208,302 214,284 222,298" fill="#FFFFFF" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
   <polygon points="252,302 246,284 238,298" fill="#FFFFFF" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
-  <polygon points="224,298 230,272 236,298" fill="#F2C230" stroke="#A87A10" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="224,298 230,272 236,298" fill="url(#u369_g0)" stroke="#A87A10" stroke-width="1.8" stroke-linejoin="round"/>
   <!-- Unicorn face purse -->
   <circle cx="230" cy="322" r="26" fill="#FFFFFF" stroke="{{dark}}" stroke-width="2.2"/>
   <!-- Pastel mane flowers -->
-  <circle cx="218" cy="300" r="6" fill="{{color}}"/>
-  <circle cx="230" cy="298" r="6.5" fill="{{light}}"/>
-  <circle cx="242" cy="300" r="6" fill="#FFD84D"/>
+  <circle cx="218" cy="300" r="6" fill="url(#u369_g1)"/>
+  <circle cx="230" cy="298" r="6.5" fill="url(#u369_g2)"/>
+  <circle cx="242" cy="300" r="6" fill="url(#u369_g3)"/>
   <!-- Cute sleepy lashes & blush -->
   <path d="M216,322 Q221,327 226,322 M234,322 Q239,327 244,322" fill="none" stroke="#3A3340" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="214" cy="330" r="4" fill="#FF8FC7" opacity="0.6"/>
-  <circle cx="246" cy="330" r="4" fill="#FF8FC7" opacity="0.6"/>
+  <circle cx="214" cy="330" r="4" fill="url(#u369_g4)" opacity="0.6"/>
+  <circle cx="246" cy="330" r="4" fill="url(#u369_g4)" opacity="0.6"/>
 </svg>

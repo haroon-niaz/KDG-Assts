@@ -1,17 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <rect x="36" y="120" width="128" height="60" rx="10" fill="#FFC6DD" stroke="#C9567F" stroke-width="3"/>
-  <rect x="52" y="80" width="96" height="44" rx="10" fill="#FFF0F7" stroke="#C9567F" stroke-width="3"/>
+  <defs>
+    <linearGradient id="u123_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFD4E5"/><stop offset="55%" stop-color="#FFC6DD"/><stop offset="100%" stop-color="#CC9EB1"/></linearGradient>
+    <linearGradient id="u123_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF4F9"/><stop offset="55%" stop-color="#FFF0F7"/><stop offset="100%" stop-color="#CCC0C6"/></linearGradient>
+    <linearGradient id="u123_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEE9F2"/><stop offset="55%" stop-color="#E9E2EE"/><stop offset="100%" stop-color="#BAB5BE"/></linearGradient>
+    <linearGradient id="u123_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#79B9F9"/><stop offset="55%" stop-color="#4FA3F7"/><stop offset="100%" stop-color="#3F82C6"/></linearGradient>
+    <linearGradient id="u123_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFB652"/><stop offset="55%" stop-color="#FF9F1C"/><stop offset="100%" stop-color="#CC7F16"/></linearGradient>
+    <linearGradient id="u123_g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8FD785"/><stop offset="55%" stop-color="#6CCB5F"/><stop offset="100%" stop-color="#56A24C"/></linearGradient>
+    <linearGradient id="u123_g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#BB95EE"/><stop offset="55%" stop-color="#A674E8"/><stop offset="100%" stop-color="#855DBA"/></linearGradient>
+    <linearGradient id="u123_g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EB7478"/><stop offset="55%" stop-color="#E5484D"/><stop offset="100%" stop-color="#B73A3E"/></linearGradient>
+    <linearGradient id="u123_g8" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+  </defs>
+  <rect x="36" y="120" width="128" height="60" rx="10" fill="url(#u123_g0)" stroke="#C9567F" stroke-width="3"/>
+  <rect x="52" y="80" width="96" height="44" rx="10" fill="url(#u123_g1)" stroke="#C9567F" stroke-width="3"/>
   <path d="M36,140 Q52,152 68,140 T100,140 T132,140 T164,140" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M52,96 Q64,106 76,96 T100,96 T124,96 T148,96" fill="none" stroke="#FF8FC7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="100" cy="186" rx="84" ry="8" fill="#E9E2EE" stroke="#C9C2D0" stroke-width="2"/>
-  <rect x="74" y="56" width="8" height="26" rx="3" fill="#4FA3F7"/>
-  <path d="M78,40 Q86,50 78,56 Q70,50 78,40 Z" fill="#FF9F1C"/>
-  <rect x="96" y="56" width="8" height="26" rx="3" fill="#6CCB5F"/>
-  <path d="M100,40 Q108,50 100,56 Q92,50 100,40 Z" fill="#FF9F1C"/>
-  <rect x="118" y="56" width="8" height="26" rx="3" fill="#A674E8"/>
-  <path d="M122,40 Q130,50 122,56 Q114,50 122,40 Z" fill="#FF9F1C"/>
-  <circle cx="60" cy="160" r="3.5" fill="#E5484D"/>
-  <circle cx="90" cy="166" r="3.5" fill="#FFD84D"/>
-  <circle cx="120" cy="160" r="3.5" fill="#4FA3F7"/>
-  <circle cx="146" cy="166" r="3.5" fill="#6CCB5F"/>
+  <ellipse cx="100" cy="186" rx="84" ry="8" fill="url(#u123_g2)" stroke="#C9C2D0" stroke-width="2"/>
+  <rect x="74" y="56" width="8" height="26" rx="3" fill="url(#u123_g3)"/>
+  <path d="M78,40 Q86,50 78,56 Q70,50 78,40 Z" fill="url(#u123_g4)"/>
+  <rect x="96" y="56" width="8" height="26" rx="3" fill="url(#u123_g5)"/>
+  <path d="M100,40 Q108,50 100,56 Q92,50 100,40 Z" fill="url(#u123_g4)"/>
+  <rect x="118" y="56" width="8" height="26" rx="3" fill="url(#u123_g6)"/>
+  <path d="M122,40 Q130,50 122,56 Q114,50 122,40 Z" fill="url(#u123_g4)"/>
+  <circle cx="60" cy="160" r="3.5" fill="url(#u123_g7)"/>
+  <circle cx="90" cy="166" r="3.5" fill="url(#u123_g8)"/>
+  <circle cx="120" cy="160" r="3.5" fill="url(#u123_g3)"/>
+  <circle cx="146" cy="166" r="3.5" fill="url(#u123_g5)"/>
 </svg>

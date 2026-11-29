@@ -1,14 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="128" cy="99" rx="21" ry="15" fill="{{color}}" fill-opacity="0.8"/>
-  <ellipse cx="128" cy="94" rx="15" ry="9" fill="#E8B828" fill-opacity="0.9"/>
+  <defs>
+    <linearGradient id="u247_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u247_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEC95C"/><stop offset="55%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+  </defs>
+  <ellipse cx="128" cy="99" rx="21" ry="15" fill="url(#u247_g0)" fill-opacity="0.8"/>
+  <ellipse cx="128" cy="94" rx="15" ry="9" fill="url(#u247_g1)" fill-opacity="0.9"/>
   <circle cx="118" cy="90" r="1.2" fill="#FFFFFF"/>
   <circle cx="126" cy="87" r="1.2" fill="#FFFFFF"/>
   <circle cx="134" cy="88" r="1.2" fill="#FFFFFF"/>
   <circle cx="140" cy="92" r="1.2" fill="#FFFFFF"/>
   <path d="M108,100 L100,94" fill="none" stroke="{{dark}}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <ellipse cx="128" cy="99" rx="21" ry="15" fill="{{color}}" fill-opacity="0.8"/>
-  <ellipse cx="128" cy="94" rx="15" ry="9" fill="#E8B828" fill-opacity="0.9"/>
+  <ellipse cx="128" cy="99" rx="21" ry="15" fill="url(#u247_g0)" fill-opacity="0.8"/>
+  <ellipse cx="128" cy="94" rx="15" ry="9" fill="url(#u247_g1)" fill-opacity="0.9"/>
   <circle cx="118" cy="90" r="1.2" fill="#FFFFFF"/>
   <circle cx="126" cy="87" r="1.2" fill="#FFFFFF"/>
   <circle cx="134" cy="88" r="1.2" fill="#FFFFFF"/>

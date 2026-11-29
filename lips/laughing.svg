@@ -1,6 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M133,128 L167,128 Q163,152 150,153 Q137,152 133,128 Z" fill="#7A2236"/>
+  <defs>
+    <linearGradient id="u356_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9A5766"/><stop offset="55%" stop-color="#7A2236"/><stop offset="100%" stop-color="#621B2B"/></linearGradient>
+    <linearGradient id="u356_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFAAB9"/><stop offset="55%" stop-color="#FF8FA3"/><stop offset="100%" stop-color="#CC7282"/></linearGradient>
+  </defs>
+  <path d="M133,128 L167,128 Q163,152 150,153 Q137,152 133,128 Z" fill="url(#u356_g0)"/>
   <rect x="135" y="128" width="30" height="6" fill="#FFFFFF"/>
-  <ellipse cx="150" cy="147" rx="9" ry="5" fill="#FF8FA3"/>
+  <ellipse cx="150" cy="147" rx="9" ry="5" fill="url(#u356_g1)"/>
   <path d="M133,128 L167,128 Q163,152 150,153 Q137,152 133,128 Z" fill="none" stroke="{{color}}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

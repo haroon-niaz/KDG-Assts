@@ -1,4 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u23_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EEC95C"/><stop offset="55%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+    <linearGradient id="u23_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
   <g transform="translate(88.84 294.0) rotate(11.4)">
   <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="#E8B828" stroke-width="2.8" stroke-linecap="round"/>
   </g>
@@ -18,11 +22,11 @@
   <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="2.8" stroke-linecap="round"/>
   </g>
   <path d="M94.21,315.66 L94.21,329.66" fill="none" stroke="#E8B828" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M89.71,335.66 Q94.21,324.66 98.71,335.66 Q94.21,332.66 89.71,335.66 Z" fill="#E8B828" stroke="#A87A10" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="94.21" cy="338.2" r="1.6" fill="{{light}}"/>
+  <path d="M89.71,335.66 Q94.21,324.66 98.71,335.66 Q94.21,332.66 89.71,335.66 Z" fill="url(#u23_g0)" stroke="#A87A10" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="94.21" cy="338.2" r="1.6" fill="url(#u23_g1)"/>
   <path d="M75.49,311.89 L75.49,331.89" fill="none" stroke="#E8B828" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M70.99,337.89 Q75.49,326.89 79.99,337.89 Q75.49,334.89 70.99,337.89 Z" fill="#E8B828" stroke="#A87A10" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="75.49" cy="340.4" r="1.6" fill="{{light}}"/>
+  <path d="M70.99,337.89 Q75.49,326.89 79.99,337.89 Q75.49,334.89 70.99,337.89 Z" fill="url(#u23_g0)" stroke="#A87A10" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="75.49" cy="340.4" r="1.6" fill="url(#u23_g1)"/>
   <g transform="matrix(-1 0 0 1 300 0)">
   <g transform="translate(88.84 294.0) rotate(11.4)">
   <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="#E8B828" stroke-width="2.8" stroke-linecap="round"/>
@@ -43,10 +47,10 @@
   <path d="M-13.5,0 A13.5,4 0 0 0 13.5,0" fill="none" stroke="{{color}}" stroke-width="2.8" stroke-linecap="round"/>
   </g>
   <path d="M94.21,315.66 L94.21,329.66" fill="none" stroke="#E8B828" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M89.71,335.66 Q94.21,324.66 98.71,335.66 Q94.21,332.66 89.71,335.66 Z" fill="#E8B828" stroke="#A87A10" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="94.21" cy="338.2" r="1.6" fill="{{light}}"/>
+  <path d="M89.71,335.66 Q94.21,324.66 98.71,335.66 Q94.21,332.66 89.71,335.66 Z" fill="url(#u23_g0)" stroke="#A87A10" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="94.21" cy="338.2" r="1.6" fill="url(#u23_g1)"/>
   <path d="M75.49,311.89 L75.49,331.89" fill="none" stroke="#E8B828" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M70.99,337.89 Q75.49,326.89 79.99,337.89 Q75.49,334.89 70.99,337.89 Z" fill="#E8B828" stroke="#A87A10" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="75.49" cy="340.4" r="1.6" fill="{{light}}"/>
+  <path d="M70.99,337.89 Q75.49,326.89 79.99,337.89 Q75.49,334.89 70.99,337.89 Z" fill="url(#u23_g0)" stroke="#A87A10" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="75.49" cy="340.4" r="1.6" fill="url(#u23_g1)"/>
   </g>
 </svg>

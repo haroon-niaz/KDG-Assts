@@ -1,11 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="u144_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u144_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F37682"/><stop offset="55%" stop-color="#EF4B5B"/><stop offset="100%" stop-color="#BF3C49"/></linearGradient>
+    <linearGradient id="u144_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8FD785"/><stop offset="55%" stop-color="#6CCB5F"/><stop offset="100%" stop-color="#56A24C"/></linearGradient>
+    <linearGradient id="u144_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFB672"/><stop offset="55%" stop-color="#FF9F45"/><stop offset="100%" stop-color="#CC7F37"/></linearGradient>
+    <linearGradient id="u144_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#BB95EE"/><stop offset="55%" stop-color="#A674E8"/><stop offset="100%" stop-color="#855DBA"/></linearGradient>
+    <linearGradient id="u144_g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#79B9F9"/><stop offset="55%" stop-color="#4FA3F7"/><stop offset="100%" stop-color="#3F82C6"/></linearGradient>
+  </defs>
   <!-- Banana, apple, orange, and grapes -->
-  <path d="M56,104 Q76,62 114,76 Q88,82 76,108 Z" fill="#FFD84D" stroke="#C99616" stroke-width="3" stroke-linejoin="round"/>
-  <circle cx="118" cy="96" r="24" fill="#EF4B5B" stroke="#9E2330" stroke-width="3.5"/>
-  <ellipse cx="128" cy="70" rx="10" ry="5" fill="#6CCB5F" transform="rotate(-25 128 70)"/>
-  <circle cx="80" cy="104" r="20" fill="#FF9F45" stroke="#B86214" stroke-width="3"/>
-  <circle cx="144" cy="106" r="12" fill="#A674E8" stroke="#6B3FA8" stroke-width="2.5"/>
+  <path d="M56,104 Q76,62 114,76 Q88,82 76,108 Z" fill="url(#u144_g0)" stroke="#C99616" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="118" cy="96" r="24" fill="url(#u144_g1)" stroke="#9E2330" stroke-width="3.5"/>
+  <ellipse cx="128" cy="70" rx="10" ry="5" fill="url(#u144_g2)" transform="rotate(-25 128 70)"/>
+  <circle cx="80" cy="104" r="20" fill="url(#u144_g3)" stroke="#B86214" stroke-width="3"/>
+  <circle cx="144" cy="106" r="12" fill="url(#u144_g4)" stroke="#6B3FA8" stroke-width="2.5"/>
   <!-- Cute ceramic fruit bowl -->
-  <path d="M36,112 L164,112 C160,154 136,168 100,168 C64,168 40,154 36,112 Z" fill="#4FA3F7" stroke="#2567B0" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M36,112 L164,112 C160,154 136,168 100,168 C64,168 40,154 36,112 Z" fill="url(#u144_g5)" stroke="#2567B0" stroke-width="4" stroke-linejoin="round"/>
   <path d="M44,126 L156,126" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
 </svg>

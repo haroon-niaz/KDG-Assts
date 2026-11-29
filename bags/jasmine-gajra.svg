@@ -1,4 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u54_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFDD78"/><stop offset="55%" stop-color="#FFD24D"/><stop offset="100%" stop-color="#CCA83E"/></linearGradient>
+  </defs>
   <circle cx="100.52" cy="303.31" r="2.4" fill="#FFFFFF" stroke="#D8D2C0" stroke-width="0.5"/>
   <circle cx="98.69" cy="304.27" r="2.4" fill="#FFFFFF" stroke="#D8D2C0" stroke-width="0.5"/>
   <circle cx="95.53" cy="304.72" r="2.4" fill="#FFFFFF" stroke="#D8D2C0" stroke-width="0.5"/>
@@ -26,11 +29,11 @@
   <circle cx="76.5" cy="311.29" r="2.4" fill="#FFFFFF" stroke="#D8D2C0" stroke-width="0.5"/>
   <circle cx="73.76" cy="309.65" r="2.4" fill="#FFFFFF" stroke="#D8D2C0" stroke-width="0.5"/>
   <circle cx="72.44" cy="308.05" r="2.4" fill="#FFFFFF" stroke="#D8D2C0" stroke-width="0.5"/>
-  <circle cx="99.51" cy="308.31" r="0.8" fill="#FFD24D"/>
-  <circle cx="94.52" cy="309.72" r="0.8" fill="#FFD24D"/>
-  <circle cx="85.83" cy="308.92" r="0.8" fill="#FFD24D"/>
-  <circle cx="77.51" cy="306.29" r="0.8" fill="#FFD24D"/>
-  <circle cx="73.45" cy="303.05" r="0.8" fill="#FFD24D"/>
+  <circle cx="99.51" cy="308.31" r="0.8" fill="url(#u54_g0)"/>
+  <circle cx="94.52" cy="309.72" r="0.8" fill="url(#u54_g0)"/>
+  <circle cx="85.83" cy="308.92" r="0.8" fill="url(#u54_g0)"/>
+  <circle cx="77.51" cy="306.29" r="0.8" fill="url(#u54_g0)"/>
+  <circle cx="73.45" cy="303.05" r="0.8" fill="url(#u54_g0)"/>
   <g transform="matrix(-1 0 0 1 300 0)">
   <circle cx="100.52" cy="303.31" r="2.4" fill="#FFFFFF" stroke="#D8D2C0" stroke-width="0.5"/>
   <circle cx="98.69" cy="304.27" r="2.4" fill="#FFFFFF" stroke="#D8D2C0" stroke-width="0.5"/>
@@ -59,10 +62,10 @@
   <circle cx="76.5" cy="311.29" r="2.4" fill="#FFFFFF" stroke="#D8D2C0" stroke-width="0.5"/>
   <circle cx="73.76" cy="309.65" r="2.4" fill="#FFFFFF" stroke="#D8D2C0" stroke-width="0.5"/>
   <circle cx="72.44" cy="308.05" r="2.4" fill="#FFFFFF" stroke="#D8D2C0" stroke-width="0.5"/>
-  <circle cx="99.51" cy="308.31" r="0.8" fill="#FFD24D"/>
-  <circle cx="94.52" cy="309.72" r="0.8" fill="#FFD24D"/>
-  <circle cx="85.83" cy="308.92" r="0.8" fill="#FFD24D"/>
-  <circle cx="77.51" cy="306.29" r="0.8" fill="#FFD24D"/>
-  <circle cx="73.45" cy="303.05" r="0.8" fill="#FFD24D"/>
+  <circle cx="99.51" cy="308.31" r="0.8" fill="url(#u54_g0)"/>
+  <circle cx="94.52" cy="309.72" r="0.8" fill="url(#u54_g0)"/>
+  <circle cx="85.83" cy="308.92" r="0.8" fill="url(#u54_g0)"/>
+  <circle cx="77.51" cy="306.29" r="0.8" fill="url(#u54_g0)"/>
+  <circle cx="73.45" cy="303.05" r="0.8" fill="url(#u54_g0)"/>
   </g>
 </svg>

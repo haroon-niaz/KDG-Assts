@@ -1,20 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="#E53958" stroke="{{dark}}" stroke-width="0.45"/>
+  <defs>
+    <linearGradient id="u79_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EB6980"/><stop offset="55%" stop-color="#E53958"/><stop offset="100%" stop-color="#B72E46"/></linearGradient>
+    <linearGradient id="u79_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u79_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#79B9F9"/><stop offset="55%" stop-color="#4FA3F7"/><stop offset="100%" stop-color="#3F82C6"/></linearGradient>
+    <linearGradient id="u79_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#BB95EE"/><stop offset="55%" stop-color="#A674E8"/><stop offset="100%" stop-color="#855DBA"/></linearGradient>
+  </defs>
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u79_g0)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="74.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="#FFD84D" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u79_g1)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="79.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="#4FA3F7" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u79_g2)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="84.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="#A674E8" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u79_g3)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="89.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="#E53958" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="74.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u79_g0)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="74.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="#FFD84D" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="79.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u79_g1)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="79.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="#4FA3F7" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="84.5" cy="339.9" rx="1.75" ry="2.15" fill="url(#u79_g2)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="84.1" cy="339.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="#A674E8" stroke="{{dark}}" stroke-width="0.45"/>
+  <ellipse cx="89.5" cy="336.9" rx="1.75" ry="2.15" fill="url(#u79_g3)" stroke="{{dark}}" stroke-width="0.45"/>
   <circle cx="89.1" cy="336.0" r="0.35" fill="#FFFFFF" opacity="0.85"/>
   </g>
 </svg>

@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u411_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u411_g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
   <!-- Puff sleeves -->
-  <ellipse cx="98" cy="196" rx="18" ry="20" fill="{{light}}" stroke="{{dark}}" stroke-width="2.2"/>
-  <ellipse cx="202" cy="196" rx="18" ry="20" fill="{{light}}" stroke="{{dark}}" stroke-width="2.2"/>
+  <ellipse cx="98" cy="196" rx="18" ry="20" fill="url(#u411_g0)" stroke="{{dark}}" stroke-width="2.2"/>
+  <ellipse cx="202" cy="196" rx="18" ry="20" fill="url(#u411_g0)" stroke="{{dark}}" stroke-width="2.2"/>
   <!-- Blouse body -->
-  <path d="M112,170 L188,170 L192,290 Q150,296 108,290 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M112,170 L188,170 L192,290 Q150,296 108,290 Z" fill="url(#u411_g1)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round"/>
   <!-- Peter Pan white collar -->
   <path d="M122,170 Q136,192 150,178 Q164,192 178,170 Z" fill="#FFFFFF" stroke="{{dark}}" stroke-width="1.8" stroke-linejoin="round"/>
   <!-- Heart emblem -->

@@ -1,9 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u378_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#BA9320"/><stop offset="30%" stop-color="#E8B828"/><stop offset="52%" stop-color="#EEC95C"/><stop offset="78%" stop-color="#E8B828"/><stop offset="100%" stop-color="#BA9320"/></linearGradient>
+    <linearGradient id="u378_g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2E2226"/><stop offset="30%" stop-color="#3A2A30"/><stop offset="52%" stop-color="#695D62"/><stop offset="78%" stop-color="#3A2A30"/><stop offset="100%" stop-color="#2E2226"/></linearGradient>
+    <linearGradient id="u378_g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#CC9EB1"/><stop offset="30%" stop-color="#FFC6DD"/><stop offset="52%" stop-color="#FFD4E5"/><stop offset="78%" stop-color="#FFC6DD"/><stop offset="100%" stop-color="#CC9EB1"/></linearGradient>
+  </defs>
   <ellipse cx="222" cy="336" rx="26" ry="20" fill="#FFFFFF" stroke="#C9B8D8" stroke-width="2"/>
   <circle cx="242" cy="306" r="16" fill="#FFFFFF" stroke="#C9B8D8" stroke-width="2"/>
-  <path d="M244,292 L252,268 L254,294 Z" fill="#E8B828" stroke="#A87A10" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="248" cy="304" r="2.5" fill="#3A2A30"/>
-  <ellipse cx="254" cy="314" rx="5" ry="3" fill="#FFC6DD"/>
+  <path d="M244,292 L252,268 L254,294 Z" fill="url(#u378_g0)" stroke="#A87A10" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="248" cy="304" r="2.5" fill="url(#u378_g1)"/>
+  <ellipse cx="254" cy="314" rx="5" ry="3" fill="url(#u378_g2)"/>
   <path d="M232,296 Q222,300 226,316 Q216,320 222,334" fill="none" stroke="{{color}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M198,330 Q186,340 194,352" fill="none" stroke="{{color}}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <ellipse cx="206" cy="354" rx="5" ry="8" fill="#FFFFFF" stroke="#C9B8D8" stroke-width="1.5"/>

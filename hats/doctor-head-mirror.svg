@@ -1,10 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u308_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D6DAE0"/><stop offset="55%" stop-color="#C9CED6"/><stop offset="100%" stop-color="#A1A5AB"/></linearGradient>
+    <linearGradient id="u308_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F2F7FB"/><stop offset="55%" stop-color="#EEF4FA"/><stop offset="100%" stop-color="#BEC3C8"/></linearGradient>
+    <linearGradient id="u308_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#828892"/><stop offset="55%" stop-color="#5A6370"/><stop offset="100%" stop-color="#484F5A"/></linearGradient>
+  </defs>
   <!-- Headband strap -->
   <path d="M98,74 Q150,48 202,74" fill="none" stroke="{{dark}}" stroke-width="7" stroke-linecap="round"/>
   <path d="M98,74 Q150,48 202,74" fill="none" stroke="{{color}}" stroke-width="4" stroke-linecap="round"/>
   <!-- Reflector mirror disc on forehead -->
-  <circle cx="150" cy="48" r="19" fill="#C9CED6" stroke="#5A6370" stroke-width="2.5"/>
-  <circle cx="150" cy="48" r="13" fill="#EEF4FA" stroke="#8C97A6" stroke-width="1.2"/>
-  <circle cx="150" cy="48" r="3.5" fill="#5A6370"/>
+  <circle cx="150" cy="48" r="19" fill="url(#u308_g0)" stroke="#5A6370" stroke-width="2.5"/>
+  <circle cx="150" cy="48" r="13" fill="url(#u308_g1)" stroke="#8C97A6" stroke-width="1.2"/>
+  <circle cx="150" cy="48" r="3.5" fill="url(#u308_g2)"/>
   <path d="M141,39 Q146,35 152,37" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
 </svg>

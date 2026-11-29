@@ -1,6 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u99_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#C9CFD8"/><stop offset="55%" stop-color="#B8C0CC"/><stop offset="100%" stop-color="#939AA3"/></linearGradient>
+    <linearGradient id="u99_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
   <path d="M82.0,334.0 L66.0,256.0" fill="none" stroke="#6E7886" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M82.0,334.0 L66.0,256.0" fill="none" stroke="#B8C0CC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M52,244 Q58,226 72,232 L66,244 L74,250 L82,240 Q88,256 72,262 Q60,264 56,256 Z" fill="#B8C0CC" stroke="#6E7886" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M78,312 L86,310 L90,340 L80,342 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M52,244 Q58,226 72,232 L66,244 L74,250 L82,240 Q88,256 72,262 Q60,264 56,256 Z" fill="url(#u99_g0)" stroke="#6E7886" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M78,312 L86,310 L90,340 L80,342 Z" fill="url(#u99_g1)" stroke="{{dark}}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

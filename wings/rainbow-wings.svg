@@ -1,28 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="88" cy="176" rx="44" ry="64" transform="rotate(-40 88 176)" fill="#EF4B5B" stroke="{{dark}}" stroke-width="2.5"/>
-  <ellipse cx="88" cy="176" rx="38" ry="55" transform="rotate(-40 88 176)" fill="#FF9F45" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="88" cy="176" rx="32" ry="46" transform="rotate(-40 88 176)" fill="#FFD84D" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="88" cy="176" rx="26" ry="37" transform="rotate(-40 88 176)" fill="#6CCB5F" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="88" cy="176" rx="20" ry="28" transform="rotate(-40 88 176)" fill="#4FA3F7" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="88" cy="176" rx="14" ry="19" transform="rotate(-40 88 176)" fill="{{color}}" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="102" cy="258" rx="28" ry="40" transform="rotate(30 102 258)" fill="#EF4B5B" stroke="{{dark}}" stroke-width="2.5"/>
-  <ellipse cx="102" cy="258" rx="24" ry="34" transform="rotate(30 102 258)" fill="#FF9F45" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="102" cy="258" rx="20" ry="28" transform="rotate(30 102 258)" fill="#FFD84D" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="102" cy="258" rx="16" ry="22" transform="rotate(30 102 258)" fill="#6CCB5F" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="102" cy="258" rx="12" ry="16" transform="rotate(30 102 258)" fill="#4FA3F7" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="102" cy="258" rx="8" ry="10" transform="rotate(30 102 258)" fill="{{color}}" stroke="{{dark}}" stroke-width="0"/>
+  <defs>
+    <linearGradient id="u434_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#BF3C49"/><stop offset="30%" stop-color="#EF4B5B"/><stop offset="52%" stop-color="#F37682"/><stop offset="78%" stop-color="#EF4B5B"/><stop offset="100%" stop-color="#BF3C49"/></linearGradient>
+    <linearGradient id="u434_g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#CC7F37"/><stop offset="30%" stop-color="#FF9F45"/><stop offset="52%" stop-color="#FFB672"/><stop offset="78%" stop-color="#FF9F45"/><stop offset="100%" stop-color="#CC7F37"/></linearGradient>
+    <linearGradient id="u434_g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#CCAD3E"/><stop offset="30%" stop-color="#FFD84D"/><stop offset="52%" stop-color="#FFE178"/><stop offset="78%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
+    <linearGradient id="u434_g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#56A24C"/><stop offset="30%" stop-color="#6CCB5F"/><stop offset="52%" stop-color="#8FD785"/><stop offset="78%" stop-color="#6CCB5F"/><stop offset="100%" stop-color="#56A24C"/></linearGradient>
+    <linearGradient id="u434_g4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3F82C6"/><stop offset="30%" stop-color="#4FA3F7"/><stop offset="52%" stop-color="#79B9F9"/><stop offset="78%" stop-color="#4FA3F7"/><stop offset="100%" stop-color="#3F82C6"/></linearGradient>
+    <linearGradient id="u434_g5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <ellipse cx="88" cy="176" rx="44" ry="64" transform="rotate(-40 88 176)" fill="url(#u434_g0)" stroke="{{dark}}" stroke-width="2.5"/>
+  <ellipse cx="88" cy="176" rx="38" ry="55" transform="rotate(-40 88 176)" fill="url(#u434_g1)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="88" cy="176" rx="32" ry="46" transform="rotate(-40 88 176)" fill="url(#u434_g2)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="88" cy="176" rx="26" ry="37" transform="rotate(-40 88 176)" fill="url(#u434_g3)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="88" cy="176" rx="20" ry="28" transform="rotate(-40 88 176)" fill="url(#u434_g4)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="88" cy="176" rx="14" ry="19" transform="rotate(-40 88 176)" fill="url(#u434_g5)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="102" cy="258" rx="28" ry="40" transform="rotate(30 102 258)" fill="url(#u434_g0)" stroke="{{dark}}" stroke-width="2.5"/>
+  <ellipse cx="102" cy="258" rx="24" ry="34" transform="rotate(30 102 258)" fill="url(#u434_g1)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="102" cy="258" rx="20" ry="28" transform="rotate(30 102 258)" fill="url(#u434_g2)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="102" cy="258" rx="16" ry="22" transform="rotate(30 102 258)" fill="url(#u434_g3)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="102" cy="258" rx="12" ry="16" transform="rotate(30 102 258)" fill="url(#u434_g4)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="102" cy="258" rx="8" ry="10" transform="rotate(30 102 258)" fill="url(#u434_g5)" stroke="{{dark}}" stroke-width="0"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <ellipse cx="88" cy="176" rx="44" ry="64" transform="rotate(-40 88 176)" fill="#EF4B5B" stroke="{{dark}}" stroke-width="2.5"/>
-  <ellipse cx="88" cy="176" rx="38" ry="55" transform="rotate(-40 88 176)" fill="#FF9F45" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="88" cy="176" rx="32" ry="46" transform="rotate(-40 88 176)" fill="#FFD84D" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="88" cy="176" rx="26" ry="37" transform="rotate(-40 88 176)" fill="#6CCB5F" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="88" cy="176" rx="20" ry="28" transform="rotate(-40 88 176)" fill="#4FA3F7" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="88" cy="176" rx="14" ry="19" transform="rotate(-40 88 176)" fill="{{color}}" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="102" cy="258" rx="28" ry="40" transform="rotate(30 102 258)" fill="#EF4B5B" stroke="{{dark}}" stroke-width="2.5"/>
-  <ellipse cx="102" cy="258" rx="24" ry="34" transform="rotate(30 102 258)" fill="#FF9F45" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="102" cy="258" rx="20" ry="28" transform="rotate(30 102 258)" fill="#FFD84D" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="102" cy="258" rx="16" ry="22" transform="rotate(30 102 258)" fill="#6CCB5F" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="102" cy="258" rx="12" ry="16" transform="rotate(30 102 258)" fill="#4FA3F7" stroke="{{dark}}" stroke-width="0"/>
-  <ellipse cx="102" cy="258" rx="8" ry="10" transform="rotate(30 102 258)" fill="{{color}}" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="88" cy="176" rx="44" ry="64" transform="rotate(-40 88 176)" fill="url(#u434_g0)" stroke="{{dark}}" stroke-width="2.5"/>
+  <ellipse cx="88" cy="176" rx="38" ry="55" transform="rotate(-40 88 176)" fill="url(#u434_g1)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="88" cy="176" rx="32" ry="46" transform="rotate(-40 88 176)" fill="url(#u434_g2)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="88" cy="176" rx="26" ry="37" transform="rotate(-40 88 176)" fill="url(#u434_g3)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="88" cy="176" rx="20" ry="28" transform="rotate(-40 88 176)" fill="url(#u434_g4)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="88" cy="176" rx="14" ry="19" transform="rotate(-40 88 176)" fill="url(#u434_g5)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="102" cy="258" rx="28" ry="40" transform="rotate(30 102 258)" fill="url(#u434_g0)" stroke="{{dark}}" stroke-width="2.5"/>
+  <ellipse cx="102" cy="258" rx="24" ry="34" transform="rotate(30 102 258)" fill="url(#u434_g1)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="102" cy="258" rx="20" ry="28" transform="rotate(30 102 258)" fill="url(#u434_g2)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="102" cy="258" rx="16" ry="22" transform="rotate(30 102 258)" fill="url(#u434_g3)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="102" cy="258" rx="12" ry="16" transform="rotate(30 102 258)" fill="url(#u434_g4)" stroke="{{dark}}" stroke-width="0"/>
+  <ellipse cx="102" cy="258" rx="8" ry="10" transform="rotate(30 102 258)" fill="url(#u434_g5)" stroke="{{dark}}" stroke-width="0"/>
   </g>
 </svg>

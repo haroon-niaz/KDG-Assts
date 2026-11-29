@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="128" cy="97" rx="18" ry="13" fill="{{color}}" fill-opacity="0.85"/>
+  <defs>
+    <linearGradient id="u253_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <ellipse cx="128" cy="97" rx="18" ry="13" fill="url(#u253_g0)" fill-opacity="0.85"/>
   <path d="M116.0,80.0 L116.8,83.2 L120.0,84.0 L116.8,84.8 L116.0,88.0 L115.2,84.8 L112.0,84.0 L115.2,83.2 Z" fill="#FFFFFF"/>
   <path d="M128.0,77.0 L128.6,79.4 L131.0,80.0 L128.6,80.6 L128.0,83.0 L127.4,80.6 L125.0,80.0 L127.4,79.4 Z" fill="#FFFFFF"/>
   <path d="M140.0,79.5 L140.7,82.3 L143.5,83.0 L140.7,83.7 L140.0,86.5 L139.3,83.7 L136.5,83.0 L139.3,82.3 Z" fill="#FFFFFF"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <ellipse cx="128" cy="97" rx="18" ry="13" fill="{{color}}" fill-opacity="0.85"/>
+  <ellipse cx="128" cy="97" rx="18" ry="13" fill="url(#u253_g0)" fill-opacity="0.85"/>
   <path d="M116.0,80.0 L116.8,83.2 L120.0,84.0 L116.8,84.8 L116.0,88.0 L115.2,84.8 L112.0,84.0 L115.2,83.2 Z" fill="#FFFFFF"/>
   <path d="M128.0,77.0 L128.6,79.4 L131.0,80.0 L128.6,80.6 L128.0,83.0 L127.4,80.6 L125.0,80.0 L127.4,79.4 Z" fill="#FFFFFF"/>
   <path d="M140.0,79.5 L140.7,82.3 L143.5,83.0 L140.7,83.7 L140.0,86.5 L139.3,83.7 L136.5,83.0 L139.3,82.3 Z" fill="#FFFFFF"/>

@@ -1,9 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <ellipse cx="64" cy="76" rx="34" ry="40" fill="#FF8FC7" stroke="#C9567F" stroke-width="3" transform="rotate(-20 64 76)"/>
-  <ellipse cx="136" cy="76" rx="34" ry="40" fill="#FF8FC7" stroke="#C9567F" stroke-width="3" transform="rotate(20 136 76)"/>
-  <ellipse cx="72" cy="134" rx="24" ry="26" fill="#C8A8F0" stroke="#8A62C0" stroke-width="3"/>
-  <ellipse cx="128" cy="134" rx="24" ry="26" fill="#C8A8F0" stroke="#8A62C0" stroke-width="3"/>
-  <ellipse cx="100" cy="104" rx="8" ry="50" fill="#3A2A30"/>
+  <defs>
+    <linearGradient id="u126_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFAAD4"/><stop offset="55%" stop-color="#FF8FC7"/><stop offset="100%" stop-color="#CC729F"/></linearGradient>
+    <linearGradient id="u126_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D5BDF4"/><stop offset="55%" stop-color="#C8A8F0"/><stop offset="100%" stop-color="#A086C0"/></linearGradient>
+    <linearGradient id="u126_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#695D62"/><stop offset="55%" stop-color="#3A2A30"/><stop offset="100%" stop-color="#2E2226"/></linearGradient>
+  </defs>
+  <ellipse cx="64" cy="76" rx="34" ry="40" fill="url(#u126_g0)" stroke="#C9567F" stroke-width="3" transform="rotate(-20 64 76)"/>
+  <ellipse cx="136" cy="76" rx="34" ry="40" fill="url(#u126_g0)" stroke="#C9567F" stroke-width="3" transform="rotate(20 136 76)"/>
+  <ellipse cx="72" cy="134" rx="24" ry="26" fill="url(#u126_g1)" stroke="#8A62C0" stroke-width="3"/>
+  <ellipse cx="128" cy="134" rx="24" ry="26" fill="url(#u126_g1)" stroke="#8A62C0" stroke-width="3"/>
+  <ellipse cx="100" cy="104" rx="8" ry="50" fill="url(#u126_g2)"/>
   <path d="M96,58 Q84,30 70,28" fill="none" stroke="#3A2A30" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M104,58 Q116,30 130,28" fill="none" stroke="#3A2A30" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="60" cy="70" r="10" fill="#FFFFFF" fill-opacity="0.7"/>

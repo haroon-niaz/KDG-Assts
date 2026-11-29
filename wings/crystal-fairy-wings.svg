@@ -1,24 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M128,200 C90,120 30,96 24,140 C18,190 70,230 128,226 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.55"/>
-  <path d="M128,232 C80,240 46,280 60,312 C76,340 116,300 132,250 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.55"/>
+  <defs>
+    <linearGradient id="u431_g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{{dark}}"/><stop offset="24%" stop-color="{{color}}"/><stop offset="50%" stop-color="{{light}}"/><stop offset="76%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u431_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
+  <path d="M128,200 C90,120 30,96 24,140 C18,190 70,230 128,226 Z" fill="url(#u431_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.55"/>
+  <path d="M128,232 C80,240 46,280 60,312 C76,340 116,300 132,250 Z" fill="url(#u431_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.55"/>
   <path d="M124,206 Q80,160 40,138" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M126,236 Q90,270 66,306" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M52.0,144.0 L53.3,148.7 L58.0,150.0 L53.3,151.3 L52.0,156.0 L50.7,151.3 L46.0,150.0 L50.7,148.7 Z" fill="#FFFFFF"/>
   <path d="M80.0,186.0 L80.8,189.2 L84.0,190.0 L80.8,190.8 L80.0,194.0 L79.2,190.8 L76.0,190.0 L79.2,189.2 Z" fill="#FFFFFF"/>
   <path d="M76.0,285.0 L77.1,288.9 L81.0,290.0 L77.1,291.1 L76.0,295.0 L74.9,291.1 L71.0,290.0 L74.9,288.9 Z" fill="#FFFFFF"/>
   <path d="M40.0,167.0 L40.6,169.4 L43.0,170.0 L40.6,170.6 L40.0,173.0 L39.4,170.6 L37.0,170.0 L39.4,169.4 Z" fill="#FFFFFF"/>
-  <circle cx="36" cy="132" r="4" fill="{{light}}"/>
-  <circle cx="58" cy="316" r="4" fill="{{light}}"/>
+  <circle cx="36" cy="132" r="4" fill="url(#u431_g1)"/>
+  <circle cx="58" cy="316" r="4" fill="url(#u431_g1)"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <path d="M128,200 C90,120 30,96 24,140 C18,190 70,230 128,226 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.55"/>
-  <path d="M128,232 C80,240 46,280 60,312 C76,340 116,300 132,250 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.55"/>
+  <path d="M128,200 C90,120 30,96 24,140 C18,190 70,230 128,226 Z" fill="url(#u431_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.55"/>
+  <path d="M128,232 C80,240 46,280 60,312 C76,340 116,300 132,250 Z" fill="url(#u431_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.55"/>
   <path d="M124,206 Q80,160 40,138" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M126,236 Q90,270 66,306" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M52.0,144.0 L53.3,148.7 L58.0,150.0 L53.3,151.3 L52.0,156.0 L50.7,151.3 L46.0,150.0 L50.7,148.7 Z" fill="#FFFFFF"/>
   <path d="M80.0,186.0 L80.8,189.2 L84.0,190.0 L80.8,190.8 L80.0,194.0 L79.2,190.8 L76.0,190.0 L79.2,189.2 Z" fill="#FFFFFF"/>
   <path d="M76.0,285.0 L77.1,288.9 L81.0,290.0 L77.1,291.1 L76.0,295.0 L74.9,291.1 L71.0,290.0 L74.9,288.9 Z" fill="#FFFFFF"/>
   <path d="M40.0,167.0 L40.6,169.4 L43.0,170.0 L40.6,170.6 L40.0,173.0 L39.4,170.6 L37.0,170.0 L39.4,169.4 Z" fill="#FFFFFF"/>
-  <circle cx="36" cy="132" r="4" fill="{{light}}"/>
-  <circle cx="58" cy="316" r="4" fill="{{light}}"/>
+  <circle cx="36" cy="132" r="4" fill="url(#u431_g1)"/>
+  <circle cx="58" cy="316" r="4" fill="url(#u431_g1)"/>
   </g>
 </svg>

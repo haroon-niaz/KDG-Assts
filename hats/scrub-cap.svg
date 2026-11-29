@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <path d="M96,86 Q92,34 150,32 Q208,34 204,86 Q150,72 96,86 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="u331_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u331_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
+  <path d="M96,86 Q92,34 150,32 Q208,34 204,86 Q150,72 96,86 Z" fill="url(#u331_g0)" stroke="{{dark}}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M98,84 Q150,70 202,84" fill="none" stroke="{{dark}}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M124,57.8 C117.8,53.8 120.2,48.0 124,51.8 C127.8,48.0 130.2,53.8 124,57.8 Z" fill="{{light}}"/>
-  <path d="M150,49.8 C143.8,45.8 146.2,40.0 150,43.8 C153.8,40.0 156.2,45.8 150,49.8 Z" fill="{{light}}"/>
-  <path d="M176,57.8 C169.8,53.8 172.2,48.0 176,51.8 C179.8,48.0 182.2,53.8 176,57.8 Z" fill="{{light}}"/>
-  <path d="M136,71.8 C129.8,67.8 132.2,62.0 136,65.8 C139.8,62.0 142.2,67.8 136,71.8 Z" fill="{{light}}"/>
-  <path d="M164,71.8 C157.8,67.8 160.2,62.0 164,65.8 C167.8,62.0 170.2,67.8 164,71.8 Z" fill="{{light}}"/>
+  <path d="M124,57.8 C117.8,53.8 120.2,48.0 124,51.8 C127.8,48.0 130.2,53.8 124,57.8 Z" fill="url(#u331_g1)"/>
+  <path d="M150,49.8 C143.8,45.8 146.2,40.0 150,43.8 C153.8,40.0 156.2,45.8 150,49.8 Z" fill="url(#u331_g1)"/>
+  <path d="M176,57.8 C169.8,53.8 172.2,48.0 176,51.8 C179.8,48.0 182.2,53.8 176,57.8 Z" fill="url(#u331_g1)"/>
+  <path d="M136,71.8 C129.8,67.8 132.2,62.0 136,65.8 C139.8,62.0 142.2,67.8 136,71.8 Z" fill="url(#u331_g1)"/>
+  <path d="M164,71.8 C157.8,67.8 160.2,62.0 164,65.8 C167.8,62.0 170.2,67.8 164,71.8 Z" fill="url(#u331_g1)"/>
 </svg>

@@ -1,8 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
-  <ellipse cx="128" cy="97" rx="18" ry="13" fill="{{light}}" fill-opacity="0.9"/>
-  <path d="M128,84 Q110,84 110,98 Q112,106 120,108 L128,96 Z" fill="{{color}}" fill-opacity="0.9"/>
+  <defs>
+    <linearGradient id="u255_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u255_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <ellipse cx="128" cy="97" rx="18" ry="13" fill="url(#u255_g0)" fill-opacity="0.9"/>
+  <path d="M128,84 Q110,84 110,98 Q112,106 120,108 L128,96 Z" fill="url(#u255_g1)" fill-opacity="0.9"/>
   <g transform="matrix(-1 0 0 1 300 0)">
-  <ellipse cx="128" cy="97" rx="18" ry="13" fill="{{light}}" fill-opacity="0.9"/>
-  <path d="M128,84 Q110,84 110,98 Q112,106 120,108 L128,96 Z" fill="{{color}}" fill-opacity="0.9"/>
+  <ellipse cx="128" cy="97" rx="18" ry="13" fill="url(#u255_g0)" fill-opacity="0.9"/>
+  <path d="M128,84 Q110,84 110,98 Q112,106 120,108 L128,96 Z" fill="url(#u255_g1)" fill-opacity="0.9"/>
   </g>
 </svg>

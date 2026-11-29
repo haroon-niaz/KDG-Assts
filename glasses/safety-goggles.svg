@@ -1,7 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u273_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E5F3FB"/><stop offset="55%" stop-color="#DDEFFA"/><stop offset="100%" stop-color="#B1BFC8"/></linearGradient>
+  </defs>
   <path d="M100,104 L92,110" fill="none" stroke="{{dark}}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M200,104 L208,110" fill="none" stroke="{{dark}}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M104,90 Q150,82 196,90 Q202,104 192,118 Q172,124 158,116 Q150,108 142,116 Q128,124 108,118 Q98,104 104,90 Z" fill="#DDEFFA" stroke="{{color}}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.55"/>
+  <path d="M104,90 Q150,82 196,90 Q202,104 192,118 Q172,124 158,116 Q150,108 142,116 Q128,124 108,118 Q98,104 104,90 Z" fill="url(#u273_g0)" stroke="{{color}}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.55"/>
   <path d="M112,96 L122,94" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M160,94 L170,93" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

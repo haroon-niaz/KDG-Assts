@@ -1,15 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="u125_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFD4E5"/><stop offset="55%" stop-color="#FFC6DD"/><stop offset="100%" stop-color="#CC9EB1"/></linearGradient>
+    <linearGradient id="u125_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#695D62"/><stop offset="55%" stop-color="#3A2A30"/><stop offset="100%" stop-color="#2E2226"/></linearGradient>
+    <linearGradient id="u125_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFAAB9"/><stop offset="55%" stop-color="#FF8FA3"/><stop offset="100%" stop-color="#CC7282"/></linearGradient>
+  </defs>
   <ellipse cx="100" cy="148" rx="40" ry="38" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="3"/>
   <circle cx="100" cy="96" r="32" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="3"/>
   <ellipse cx="84" cy="46" rx="11" ry="30" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="3"/>
   <ellipse cx="116" cy="46" rx="11" ry="30" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="3"/>
-  <ellipse cx="84" cy="48" rx="5" ry="22" fill="#FFC6DD"/>
-  <ellipse cx="116" cy="48" rx="5" ry="22" fill="#FFC6DD"/>
-  <circle cx="90" cy="94" r="4.5" fill="#3A2A30"/>
-  <circle cx="110" cy="94" r="4.5" fill="#3A2A30"/>
-  <ellipse cx="100" cy="106" rx="5" ry="4" fill="#FF8FA3"/>
-  <ellipse cx="78" cy="108" rx="7" ry="4" fill="#FFC6DD" fill-opacity="0.7"/>
-  <ellipse cx="122" cy="108" rx="7" ry="4" fill="#FFC6DD" fill-opacity="0.7"/>
+  <ellipse cx="84" cy="48" rx="5" ry="22" fill="url(#u125_g0)"/>
+  <ellipse cx="116" cy="48" rx="5" ry="22" fill="url(#u125_g0)"/>
+  <circle cx="90" cy="94" r="4.5" fill="url(#u125_g1)"/>
+  <circle cx="110" cy="94" r="4.5" fill="url(#u125_g1)"/>
+  <ellipse cx="100" cy="106" rx="5" ry="4" fill="url(#u125_g2)"/>
+  <ellipse cx="78" cy="108" rx="7" ry="4" fill="url(#u125_g0)" fill-opacity="0.7"/>
+  <ellipse cx="122" cy="108" rx="7" ry="4" fill="url(#u125_g0)" fill-opacity="0.7"/>
   <ellipse cx="80" cy="182" rx="14" ry="8" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="2.5"/>
   <ellipse cx="120" cy="182" rx="14" ry="8" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="2.5"/>
   <circle cx="140" cy="160" r="10" fill="#FFFFFF" stroke="#C9C2D0" stroke-width="2"/>

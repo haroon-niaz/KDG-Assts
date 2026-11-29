@@ -1,18 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="u306_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="52%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="u306_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+    <linearGradient id="u306_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{color}}"/><stop offset="60%" stop-color="{{dark}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
   <path d="M108,70 Q150,40 192,70" fill="none" stroke="#E8B828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="140.4" cy="35.2" rx="11.200000000000001" ry="9.600000000000001" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="159.6" cy="35.2" rx="11.200000000000001" ry="9.600000000000001" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="142.0" cy="48.0" rx="8.0" ry="6.4" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="158.0" cy="48.0" rx="8.0" ry="6.4" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="150" cy="40" rx="2.5600000000000005" ry="11.200000000000001" fill="{{dark}}"/>
-  <ellipse cx="114" cy="53" rx="7" ry="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="126" cy="53" rx="7" ry="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="115" cy="61" rx="5" ry="4" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="125" cy="61" rx="5" ry="4" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="120" cy="56" rx="1.6" ry="7" fill="{{dark}}"/>
-  <ellipse cx="174" cy="53" rx="7" ry="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="186" cy="53" rx="7" ry="6" fill="{{color}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="175" cy="61" rx="5" ry="4" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="185" cy="61" rx="5" ry="4" fill="{{light}}" stroke="{{dark}}" stroke-width="1"/>
-  <ellipse cx="180" cy="56" rx="1.6" ry="7" fill="{{dark}}"/>
+  <ellipse cx="140.4" cy="35.2" rx="11.200000000000001" ry="9.600000000000001" fill="url(#u306_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="159.6" cy="35.2" rx="11.200000000000001" ry="9.600000000000001" fill="url(#u306_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="142.0" cy="48.0" rx="8.0" ry="6.4" fill="url(#u306_g1)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="158.0" cy="48.0" rx="8.0" ry="6.4" fill="url(#u306_g1)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="150" cy="40" rx="2.5600000000000005" ry="11.200000000000001" fill="url(#u306_g2)"/>
+  <ellipse cx="114" cy="53" rx="7" ry="6" fill="url(#u306_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="126" cy="53" rx="7" ry="6" fill="url(#u306_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="115" cy="61" rx="5" ry="4" fill="url(#u306_g1)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="125" cy="61" rx="5" ry="4" fill="url(#u306_g1)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="120" cy="56" rx="1.6" ry="7" fill="url(#u306_g2)"/>
+  <ellipse cx="174" cy="53" rx="7" ry="6" fill="url(#u306_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="186" cy="53" rx="7" ry="6" fill="url(#u306_g0)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="175" cy="61" rx="5" ry="4" fill="url(#u306_g1)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="185" cy="61" rx="5" ry="4" fill="url(#u306_g1)" stroke="{{dark}}" stroke-width="1"/>
+  <ellipse cx="180" cy="56" rx="1.6" ry="7" fill="url(#u306_g2)"/>
 </svg>
