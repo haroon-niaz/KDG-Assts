@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="wlSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6AC9FF"/>
+      <stop offset="100%" stop-color="#D6FAFF"/>
+    </linearGradient>
+    <linearGradient id="wlRock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9E8C7D"/>
+      <stop offset="100%" stop-color="#6B5C50"/>
+    </linearGradient>
+    <linearGradient id="wlFall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6FAFF"/>
+      <stop offset="50%" stop-color="#70DCFA"/>
+      <stop offset="100%" stop-color="#3BB3E0"/>
+    </linearGradient>
+    <linearGradient id="wlPond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4CC9F0"/>
+      <stop offset="100%" stop-color="#2994C2"/>
+    </linearGradient>
+    <linearGradient id="wlBank" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6ED472"/>
+      <stop offset="100%" stop-color="#358C45"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="600" height="620" fill="url(#wlSky)"/>
+  <!-- Rainbow mist over waterfall -->
+  <path d="M120,420 A180,180 0 0,1 480,420" fill="none" stroke="#FF8FC7" stroke-width="14" opacity="0.45"/>
+  <path d="M136,420 A164,164 0 0,1 464,420" fill="none" stroke="#FFE675" stroke-width="14" opacity="0.45"/>
+  <path d="M152,420 A148,148 0 0,1 448,420" fill="none" stroke="#7CCBF5" stroke-width="14" opacity="0.45"/>
+  <!-- Mossy jungle cliffs -->
+  <path d="M0,340 Q120,300 220,360 L220,740 L0,740 Z" fill="url(#wlRock)"/>
+  <path d="M380,360 Q480,300 600,340 L600,740 L380,740 Z" fill="url(#wlRock)"/>
+  <path d="M0,330 Q120,288 224,352 L224,390 Q120,340 0,375 Z" fill="#4EB862"/>
+  <path d="M376,352 Q480,288 600,330 L600,375 Q480,340 376,390 Z" fill="#4EB862"/>
+  <!-- Cascading shimmering waterfall -->
+  <rect x="218" y="346" width="164" height="390" fill="url(#wlFall)"/>
+  <g stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.72">
+    <line x1="252" y1="366" x2="252" y2="690"/>
+    <line x1="296" y1="382" x2="296" y2="710"/>
+    <line x1="342" y1="362" x2="342" y2="684"/>
+  </g>
+  <!-- Turquoise lagoon pool -->
+  <rect x="0" y="700" width="600" height="300" fill="url(#wlPond)"/>
+  <!-- Foam splash mist -->
+  <ellipse cx="300" cy="726" rx="126" ry="26" fill="#FFFFFF" opacity="0.82"/>
+  <ellipse cx="220" cy="730" rx="44" ry="16" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="380" cy="730" rx="44" ry="16" fill="#FFFFFF" opacity="0.7"/>
+  <!-- Lush foreground grassy bank -->
+  <path d="M0,810 Q150,775 300,825 Q450,775 600,810 L600,1000 L0,1000 Z" fill="url(#wlBank)"/>
+  <!-- Cute stepping stones on bank -->
+  <ellipse cx="220" cy="895" rx="48" ry="18" fill="#D4C7BA" stroke="#9E8C7D" stroke-width="3"/>
+  <ellipse cx="330" cy="918" rx="54" ry="20" fill="#E3D7CA" stroke="#9E8C7D" stroke-width="3"/>
+  <ellipse cx="436" cy="892" rx="42" ry="16" fill="#D4C7BA" stroke="#9E8C7D" stroke-width="3"/>
+  <!-- Tropical leaves top corners -->
+  <path d="M0,0 L185,0 Q130,85 45,112 L0,145 Z" fill="#2E8A4E"/>
+  <path d="M600,0 L415,0 Q470,85 555,112 L600,145 Z" fill="#2E8A4E"/>
+</svg>

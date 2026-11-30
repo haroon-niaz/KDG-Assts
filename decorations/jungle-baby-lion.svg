@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="lnMane" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#F29B4B"/><stop offset="100%" stop-color="#B85A18"/>
+    </radialGradient>
+    <radialGradient id="lnFur" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFE685"/><stop offset="65%" stop-color="#F7C24A"/><stop offset="100%" stop-color="#D4921E"/>
+    </radialGradient>
+  </defs>
+  <!-- Tail -->
+  <path d="M138,148 Q170,140 166,114" fill="none" stroke="#D4921E" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="166" cy="110" r="9" fill="url(#lnMane)"/>
+  <!-- Seated body & paws -->
+  <ellipse cx="100" cy="138" rx="42" ry="38" fill="url(#lnFur)" stroke="#B87A14" stroke-width="3"/>
+  <ellipse cx="100" cy="144" rx="22" ry="24" fill="#FFF3C4"/>
+  <ellipse cx="76" cy="168" rx="16" ry="11" fill="url(#lnFur)" stroke="#B87A14" stroke-width="2.5"/>
+  <ellipse cx="124" cy="168" rx="16" ry="11" fill="url(#lnFur)" stroke="#B87A14" stroke-width="2.5"/>
+  <!-- Fluffy scalloped mane -->
+  <circle cx="100" cy="78" r="50" fill="url(#lnMane)" stroke="#8F430E" stroke-width="3"/>
+  <!-- Ears -->
+  <circle cx="66" cy="48" r="14" fill="url(#lnFur)" stroke="#B87A14" stroke-width="2.5"/>
+  <circle cx="66" cy="48" r="7" fill="#FFB8DC"/>
+  <circle cx="134" cy="48" r="14" fill="url(#lnFur)" stroke="#B87A14" stroke-width="2.5"/>
+  <circle cx="134" cy="48" r="7" fill="#FFB8DC"/>
+  <!-- Cute face -->
+  <circle cx="100" cy="80" r="36" fill="url(#lnFur)" stroke="#B87A14" stroke-width="2.5"/>
+  <circle cx="86" cy="74" r="5" fill="#3D2616"/><circle cx="84.5" cy="72.5" r="1.8" fill="#FFFFFF"/>
+  <circle cx="114" cy="74" r="5" fill="#3D2616"/><circle cx="112.5" cy="72.5" r="1.8" fill="#FFFFFF"/>
+  <circle cx="76" cy="84" r="5.5" fill="#FFAAD4" opacity="0.75"/>
+  <circle cx="124" cy="84" r="5.5" fill="#FFAAD4" opacity="0.75"/>
+  <polygon points="94,82 106,82 100,89" fill="#8F430E"/>
+  <path d="M92,94 Q100,101 108,94" fill="none" stroke="#5A3316" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

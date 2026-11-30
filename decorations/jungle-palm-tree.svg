@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="ptTrunk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D49B63"/><stop offset="100%" stop-color="#8C542B"/>
+    </linearGradient>
+    <linearGradient id="ptLeaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7CE084"/><stop offset="100%" stop-color="#2E8A46"/>
+    </linearGradient>
+  </defs>
+  <!-- Curved palm trunk -->
+  <path d="M84,180 Q96,124 106,72 L120,74 Q112,126 106,180 Z" fill="url(#ptTrunk)" stroke="#663B1A" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Lush arched palm fronds -->
+  <path d="M112,72 Q62,38 22,74 Q64,66 112,78 Z" fill="url(#ptLeaf)" stroke="#246B36" stroke-width="2.5"/>
+  <path d="M112,72 Q72,18 38,34 Q76,46 112,74 Z" fill="url(#ptLeaf)" stroke="#246B36" stroke-width="2.5"/>
+  <path d="M114,72 Q154,18 180,44 Q146,52 114,76 Z" fill="url(#ptLeaf)" stroke="#246B36" stroke-width="2.5"/>
+  <path d="M114,74 Q166,54 186,98 Q148,80 114,80 Z" fill="url(#ptLeaf)" stroke="#246B36" stroke-width="2.5"/>
+  <path d="M112,72 Q112,16 142,20 Q126,46 114,74 Z" fill="#8EEB95" stroke="#246B36" stroke-width="2.5"/>
+  <!-- Coconuts -->
+  <circle cx="104" cy="80" r="9.5" fill="#8C542B" stroke="#593216" stroke-width="2"/>
+  <circle cx="118" cy="82" r="9.5" fill="#9E6234" stroke="#593216" stroke-width="2"/>
+  <circle cx="110" cy="90" r="9.5" fill="#7A4620" stroke="#593216" stroke-width="2"/>
+</svg>

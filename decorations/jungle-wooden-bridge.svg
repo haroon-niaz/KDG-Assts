@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="lpWater" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#9EE6FF"/><stop offset="100%" stop-color="#3DAAD6"/>
+    </radialGradient>
+  </defs>
+  <!-- Little jungle pond -->
+  <ellipse cx="100" cy="130" rx="82" ry="44" fill="url(#lpWater)" stroke="#2984AD" stroke-width="3.5"/>
+  <!-- Stepping stones across pond -->
+  <ellipse cx="48" cy="126" rx="22" ry="13" fill="#E3D7CA" stroke="#8C7D70" stroke-width="2.5"/>
+  <ellipse cx="96" cy="136" rx="26" ry="15" fill="#EDE3D8" stroke="#8C7D70" stroke-width="2.5"/>
+  <ellipse cx="148" cy="124" rx="22" ry="13" fill="#E3D7CA" stroke="#8C7D70" stroke-width="2.5"/>
+  <!-- Lily pad & blooming pink lotus -->
+  <path d="M100,98 m-24,0 a24,14 0 1,0 44,-5 L100,98 Z" fill="#5EC46B" stroke="#2E7D36" stroke-width="2.5"/>
+  <path d="M90,94 Q100,70 110,94 Z" fill="#FF8FC7" stroke="#B83B70" stroke-width="2"/>
+  <path d="M82,96 Q94,76 100,96 Z" fill="#FFB8DC" stroke="#B83B70" stroke-width="1.8"/>
+  <path d="M100,96 Q106,76 118,96 Z" fill="#FFB8DC" stroke="#B83B70" stroke-width="1.8"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="bpBloom" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFE6F2"/><stop offset="60%" stop-color="#FF96CA"/><stop offset="100%" stop-color="#D95296"/>
+    </radialGradient>
+    <linearGradient id="bpPot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8E6FF"/><stop offset="50%" stop-color="#7CCBF5"/><stop offset="100%" stop-color="#3B87B3"/>
+    </linearGradient>
+  </defs>
+  <!-- Sculpted bonsai trunk -->
+  <path d="M100,136 Q84,112 96,90 Q106,76 86,66" fill="none" stroke="#8C5B36" stroke-width="14" stroke-linecap="round"/>
+  <path d="M98,100 Q122,92 130,78" fill="none" stroke="#8C5B36" stroke-width="9" stroke-linecap="round"/>
+  <!-- Cherry blossom cloud canopies -->
+  <circle cx="72" cy="64" r="30" fill="url(#bpBloom)" stroke="#B8427C" stroke-width="2.5"/>
+  <circle cx="106" cy="52" r="32" fill="url(#bpBloom)" stroke="#B8427C" stroke-width="2.5"/>
+  <circle cx="136" cy="72" r="26" fill="url(#bpBloom)" stroke="#B8427C" stroke-width="2.5"/>
+  <circle cx="90" cy="48" r="5" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="122" cy="66" r="4" fill="#FFFFFF" opacity="0.7"/>
+  <!-- Ceramic bonsai planter -->
+  <polygon points="48,136 152,136 140,172 60,172" fill="url(#bpPot)" stroke="#2F6E9E" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="44" y="128" width="112" height="12" rx="5" fill="url(#bpPot)" stroke="#2F6E9E" stroke-width="3"/>
+</svg>

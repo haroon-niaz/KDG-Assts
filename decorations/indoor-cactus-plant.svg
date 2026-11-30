@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="cpCac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8CE895"/><stop offset="55%" stop-color="#58BD68"/><stop offset="100%" stop-color="#2E8542"/>
+    </linearGradient>
+    <linearGradient id="cpPot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFF099"/><stop offset="55%" stop-color="#FFE052"/><stop offset="100%" stop-color="#D49A14"/>
+    </linearGradient>
+  </defs>
+  <!-- Cute cactus arms -->
+  <path d="M74,98 Q50,98 50,76 Q50,64 62,64 Q72,64 72,78 L72,88" fill="url(#cpCac)" stroke="#246B34" stroke-width="3"/>
+  <path d="M126,104 Q150,104 150,82 Q150,70 138,70 Q128,70 128,84 L128,94" fill="url(#cpCac)" stroke="#246B34" stroke-width="3"/>
+  <!-- Main cactus body -->
+  <rect x="72" y="46" width="56" height="84" rx="28" fill="url(#cpCac)" stroke="#246B34" stroke-width="3.5"/>
+  <!-- Smiling face -->
+  <circle cx="88" cy="86" r="4" fill="#2E4A36"/><circle cx="112" cy="86" r="4" fill="#2E4A36"/>
+  <circle cx="80" cy="94" r="4.5" fill="#FFAAD4" opacity="0.8"/><circle cx="120" cy="94" r="4.5" fill="#FFAAD4" opacity="0.8"/>
+  <path d="M94,94 Q100,100 106,94" fill="none" stroke="#2E4A36" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Pink flower bloom on top -->
+  <circle cx="92" cy="40" r="8" fill="#FF7EB6"/><circle cx="108" cy="40" r="8" fill="#FF7EB6"/>
+  <circle cx="100" cy="34" r="8" fill="#FFB8DC"/><circle cx="100" cy="42" r="5" fill="#FFE675"/>
+  <!-- Sunny pastel ceramic pot -->
+  <polygon points="62,122 138,122 128,176 72,176" fill="url(#cpPot)" stroke="#B88312" stroke-width="3.5"/>
+  <rect x="56" y="114" width="88" height="14" rx="6" fill="url(#cpPot)" stroke="#B88312" stroke-width="3"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="pdWhite" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="75%" stop-color="#F5F2F7"/><stop offset="100%" stop-color="#D9D2E0"/>
+    </radialGradient>
+  </defs>
+  <!-- Ears -->
+  <circle cx="64" cy="48" r="16" fill="#3A3240"/>
+  <circle cx="136" cy="48" r="16" fill="#3A3240"/>
+  <!-- Body -->
+  <ellipse cx="100" cy="138" rx="44" ry="38" fill="url(#pdWhite)" stroke="#4A4052" stroke-width="3"/>
+  <path d="M58,120 Q100,136 142,120 Q144,106 100,114 Q56,106 58,120 Z" fill="#3A3240"/>
+  <!-- Feet -->
+  <ellipse cx="72" cy="166" rx="17" ry="13" fill="#3A3240"/>
+  <ellipse cx="72" cy="166" rx="8" ry="6" fill="#FFB8DC"/>
+  <ellipse cx="128" cy="166" rx="17" ry="13" fill="#3A3240"/>
+  <ellipse cx="128" cy="166" rx="8" ry="6" fill="#FFB8DC"/>
+  <!-- Head -->
+  <circle cx="100" cy="80" r="40" fill="url(#pdWhite)" stroke="#4A4052" stroke-width="3"/>
+  <!-- Eye patches & sparkly eyes -->
+  <ellipse cx="82" cy="76" rx="13" ry="15" fill="#3A3240" transform="rotate(-14 82 76)"/>
+  <ellipse cx="118" cy="76" rx="13" ry="15" fill="#3A3240" transform="rotate(14 118 76)"/>
+  <circle cx="84" cy="74" r="4.5" fill="#FFFFFF"/><circle cx="85" cy="74" r="2.2" fill="#221A26"/>
+  <circle cx="116" cy="74" r="4.5" fill="#FFFFFF"/><circle cx="115" cy="74" r="2.2" fill="#221A26"/>
+  <circle cx="70" cy="90" r="5" fill="#FFAAD4" opacity="0.8"/>
+  <circle cx="130" cy="90" r="5" fill="#FFAAD4" opacity="0.8"/>
+  <ellipse cx="100" cy="88" rx="6" ry="4" fill="#3A3240"/>
+  <path d="M92,96 Q100,103 108,96" fill="none" stroke="#3A3240" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Green bamboo shoot in paw -->
+  <rect x="134" y="100" width="9" height="58" rx="4" fill="#63C76B" stroke="#2E7D36" stroke-width="2" transform="rotate(14 138 129)"/>
+  <ellipse cx="152" cy="112" rx="12" ry="6" fill="#7CE084" stroke="#2E7D36" stroke-width="1.8" transform="rotate(-20 152 112)"/>
+</svg>

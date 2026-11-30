@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="jgSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7FD4FF"/>
+      <stop offset="55%" stop-color="#D9F7E8"/>
+      <stop offset="100%" stop-color="#A8E8B8"/>
+    </linearGradient>
+    <linearGradient id="jgHill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58B874"/>
+      <stop offset="100%" stop-color="#2D7D4B"/>
+    </linearGradient>
+    <linearGradient id="jgGround" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#76D16C"/>
+      <stop offset="45%" stop-color="#52B856"/>
+      <stop offset="100%" stop-color="#358C45"/>
+    </linearGradient>
+    <linearGradient id="jgPath" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5D7A1"/>
+      <stop offset="100%" stop-color="#D4A66A"/>
+    </linearGradient>
+    <linearGradient id="jgBeam" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#FFF9C4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFF9C4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Tropical sunlit sky -->
+  <rect x="0" y="0" width="600" height="720" fill="url(#jgSky)"/>
+  <circle cx="470" cy="140" r="56" fill="#FFE675"/>
+  <circle cx="470" cy="140" r="82" fill="#FFF3A6" opacity="0.32"/>
+  <!-- Soft diagonal jungle sunbeams -->
+  <polygon points="360,0 560,0 320,860 110,860" fill="url(#jgBeam)"/>
+  <!-- Distant lush jungle hills -->
+  <path d="M0,560 Q140,440 310,520 Q470,430 600,530 L600,760 L0,760 Z" fill="url(#jgHill1)" opacity="0.72"/>
+  <!-- Foreground emerald jungle meadow -->
+  <path d="M0,690 Q180,645 360,680 Q490,655 600,690 L600,1000 L0,1000 Z" fill="url(#jgGround)"/>
+  <!-- Winding warm sandy clearing path -->
+  <path d="M230,700 Q300,790 250,1000 L420,1000 Q365,800 350,700 Z" fill="url(#jgPath)" opacity="0.88"/>
+  <!-- Left & right towering jungle tree trunks -->
+  <rect x="-14" y="0" width="64" height="820" rx="20" fill="#8C5B36"/>
+  <rect x="550" y="0" width="64" height="820" rx="20" fill="#8C5B36"/>
+  <!-- Hanging vines across top -->
+  <path d="M0,60 Q160,150 310,84 Q460,155 600,64" fill="none" stroke="#2E7D46" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="120" cy="118" rx="18" ry="10" fill="#5ED178" transform="rotate(20 120 118)"/>
+  <ellipse cx="220" cy="114" rx="18" ry="10" fill="#47B864" transform="rotate(-18 220 114)"/>
+  <ellipse cx="420" cy="120" rx="18" ry="10" fill="#5ED178" transform="rotate(15 420 120)"/>
+  <ellipse cx="508" cy="104" rx="18" ry="10" fill="#47B864" transform="rotate(-22 508 104)"/>
+  <!-- Lush tropical canopy leaves top-left & top-right -->
+  <path d="M0,0 L210,0 Q150,95 60,120 Q20,130 0,180 Z" fill="#2E8A4E"/>
+  <path d="M600,0 L390,0 Q450,95 540,120 Q580,130 600,180 Z" fill="#2E8A4E"/>
+  <path d="M0,0 L145,0 Q105,65 35,88 L0,115 Z" fill="#58C974"/>
+  <path d="M600,0 L455,0 Q495,65 565,88 L600,115 Z" fill="#58C974"/>
+  <!-- Foreground tropical bushes & hibiscus flowers -->
+  <circle cx="48" cy="870" r="68" fill="#2D854A"/>
+  <circle cx="115" cy="910" r="56" fill="#42A85F"/>
+  <circle cx="552" cy="870" r="68" fill="#2D854A"/>
+  <circle cx="485" cy="910" r="56" fill="#42A85F"/>
+  <circle cx="72" cy="862" r="14" fill="#FF6FA8"/><circle cx="72" cy="862" r="5" fill="#FFE675"/>
+  <circle cx="122" cy="914" r="12" fill="#FFE066"/><circle cx="122" cy="914" r="4" fill="#FF6FA8"/>
+  <circle cx="526" cy="866" r="14" fill="#FF7EB6"/><circle cx="526" cy="866" r="5" fill="#FFE675"/>
+  <circle cx="476" cy="920" r="12" fill="#C9A0FF"/><circle cx="476" cy="920" r="4" fill="#FFE675"/>
+</svg>

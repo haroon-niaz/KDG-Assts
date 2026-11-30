@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="mkFur" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#C48654"/><stop offset="65%" stop-color="#965B32"/><stop offset="100%" stop-color="#66391B"/>
+    </radialGradient>
+  </defs>
+  <!-- Curly monkey tail -->
+  <path d="M136,144 Q174,142 168,108 Q164,90 150,96" fill="none" stroke="#8C522B" stroke-width="8" stroke-linecap="round"/>
+  <!-- Body & tummy -->
+  <ellipse cx="100" cy="136" rx="38" ry="38" fill="url(#mkFur)" stroke="#593014" stroke-width="3"/>
+  <ellipse cx="100" cy="140" rx="22" ry="24" fill="#FAD6B2"/>
+  <ellipse cx="76" cy="166" rx="15" ry="10" fill="url(#mkFur)" stroke="#593014" stroke-width="2.5"/>
+  <ellipse cx="124" cy="166" rx="15" ry="10" fill="url(#mkFur)" stroke="#593014" stroke-width="2.5"/>
+  <!-- Round ears -->
+  <circle cx="56" cy="76" r="16" fill="url(#mkFur)" stroke="#593014" stroke-width="3"/>
+  <circle cx="56" cy="76" r="9" fill="#FAD6B2"/>
+  <circle cx="144" cy="76" r="16" fill="url(#mkFur)" stroke="#593014" stroke-width="3"/>
+  <circle cx="144" cy="76" r="9" fill="#FAD6B2"/>
+  <!-- Head & tan heart-shaped face -->
+  <circle cx="100" cy="78" r="38" fill="url(#mkFur)" stroke="#593014" stroke-width="3"/>
+  <circle cx="88" cy="74" r="16" fill="#FAD6B2"/>
+  <circle cx="112" cy="74" r="16" fill="#FAD6B2"/>
+  <ellipse cx="100" cy="92" rx="24" ry="16" fill="#FAD6B2"/>
+  <circle cx="86" cy="74" r="5" fill="#2E1B0E"/><circle cx="84.5" cy="72.5" r="1.8" fill="#FFFFFF"/>
+  <circle cx="114" cy="74" r="5" fill="#2E1B0E"/><circle cx="112.5" cy="72.5" r="1.8" fill="#FFFFFF"/>
+  <circle cx="76" cy="86" r="5" fill="#FFAAD4" opacity="0.75"/>
+  <circle cx="124" cy="86" r="5" fill="#FFAAD4" opacity="0.75"/>
+  <path d="M88,92 Q100,104 112,92" fill="none" stroke="#593014" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="hbLeaf" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#7CE084"/><stop offset="100%" stop-color="#297D3E"/>
+    </radialGradient>
+  </defs>
+  <!-- Lush layered tropical bush -->
+  <circle cx="62" cy="126" r="42" fill="url(#hbLeaf)" stroke="#1E5E2E" stroke-width="3"/>
+  <circle cx="138" cy="126" r="42" fill="url(#hbLeaf)" stroke="#1E5E2E" stroke-width="3"/>
+  <circle cx="100" cy="102" r="48" fill="url(#hbLeaf)" stroke="#1E5E2E" stroke-width="3"/>
+  <ellipse cx="100" cy="154" rx="74" ry="22" fill="#2E8A46"/>
+  <!-- 3 glossy tropical hibiscus flowers -->
+  <g transform="translate(64 114)">
+    <circle cx="0" cy="-12" r="11" fill="#FF6FA8"/><circle cx="12" cy="-3" r="11" fill="#FF6FA8"/>
+    <circle cx="7" cy="11" r="11" fill="#FF6FA8"/><circle cx="-7" cy="11" r="11" fill="#FF6FA8"/>
+    <circle cx="-12" cy="-3" r="11" fill="#FF6FA8"/><circle cx="0" cy="0" r="6" fill="#FFE675"/>
+  </g>
+  <g transform="translate(134 118)">
+    <circle cx="0" cy="-11" r="10" fill="#FFE066"/><circle cx="11" cy="-3" r="10" fill="#FFE066"/>
+    <circle cx="6" cy="10" r="10" fill="#FFE066"/><circle cx="-6" cy="10" r="10" fill="#FFE066"/>
+    <circle cx="-11" cy="-3" r="10" fill="#FFE066"/><circle cx="0" cy="0" r="5.5" fill="#FF5FA2"/>
+  </g>
+  <g transform="translate(102 74)">
+    <circle cx="0" cy="-12" r="11" fill="#C9A0FF"/><circle cx="12" cy="-3" r="11" fill="#C9A0FF"/>
+    <circle cx="7" cy="11" r="11" fill="#C9A0FF"/><circle cx="-7" cy="11" r="11" fill="#C9A0FF"/>
+    <circle cx="-12" cy="-3" r="11" fill="#C9A0FF"/><circle cx="0" cy="0" r="6" fill="#FFE675"/>
+  </g>
+</svg>

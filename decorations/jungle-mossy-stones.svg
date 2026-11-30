@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="msRock" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E6DFD8"/><stop offset="65%" stop-color="#B0A69E"/><stop offset="100%" stop-color="#786F68"/>
+    </radialGradient>
+    <linearGradient id="msMoss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8AE084"/><stop offset="100%" stop-color="#3D994B"/>
+    </linearGradient>
+  </defs>
+  <!-- Large back boulder -->
+  <ellipse cx="112" cy="126" rx="64" ry="44" fill="url(#msRock)" stroke="#5E5650" stroke-width="3.5"/>
+  <!-- Moss cap -->
+  <path d="M58,108 Q86,78 122,84 Q152,88 164,112 Q132,102 108,112 Q82,102 58,108 Z" fill="url(#msMoss)" stroke="#2E753A" stroke-width="2.5"/>
+  <!-- Smaller foreground stones -->
+  <ellipse cx="58" cy="150" rx="34" ry="24" fill="url(#msRock)" stroke="#5E5650" stroke-width="3"/>
+  <ellipse cx="144" cy="156" rx="28" ry="18" fill="url(#msRock)" stroke="#5E5650" stroke-width="3"/>
+  <!-- Cute tiny jungle daisies -->
+  <circle cx="96" cy="92" r="9" fill="#FFFFFF" stroke="#E0C8D6" stroke-width="1.5"/>
+  <circle cx="96" cy="92" r="4" fill="#FFE066"/>
+  <circle cx="136" cy="96" r="8" fill="#FF8FC7"/>
+  <circle cx="136" cy="96" r="3.5" fill="#FFE066"/>
+</svg>

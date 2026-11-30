@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="prRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF7A8A"/><stop offset="55%" stop-color="#F2385A"/><stop offset="100%" stop-color="#B01E3A"/>
+    </linearGradient>
+    <linearGradient id="prBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#66D9FF"/><stop offset="100%" stop-color="#2887C4"/>
+    </linearGradient>
+  </defs>
+  <!-- Wooden perch branch -->
+  <path d="M24,154 Q100,144 176,158" fill="none" stroke="#8C5B36" stroke-width="11" stroke-linecap="round"/>
+  <!-- Colorful tail feathers -->
+  <polygon points="88,136 106,136 94,186 78,180" fill="url(#prBlue)" stroke="#1E5F8F" stroke-width="2"/>
+  <polygon points="100,136 116,136 116,184 100,182" fill="#FFE066" stroke="#B88312" stroke-width="2"/>
+  <!-- Plump parrot body -->
+  <ellipse cx="100" cy="100" rx="36" ry="52" fill="url(#prRed)" stroke="#9E1A33" stroke-width="3"/>
+  <!-- Colorful wing -->
+  <path d="M112,86 Q148,104 134,142 Q112,138 106,108 Z" fill="url(#prBlue)" stroke="#1E5F8F" stroke-width="2.5"/>
+  <path d="M112,94 Q134,102 128,118 Q114,116 110,104 Z" fill="#FFE675"/>
+  <!-- White face patch & eye -->
+  <ellipse cx="86" cy="68" rx="16" ry="13" fill="#FFFFFF"/>
+  <circle cx="84" cy="66" r="5" fill="#2E1B2E"/><circle cx="82.5" cy="64.5" r="1.8" fill="#FFFFFF"/>
+  <!-- Curved yellow beak -->
+  <path d="M70,68 Q48,74 58,92 Q70,88 74,78 Z" fill="#FFE675" stroke="#B88312" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Crest feathers -->
+  <path d="M96,48 Q104,26 118,38 Q112,50 100,52 Z" fill="#FFE675" stroke="#B88312" stroke-width="2"/>
+</svg>

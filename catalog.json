@@ -1,5 +1,5 @@
 {
-    "version":  36,
+    "version":  37,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -6984,6 +6984,16 @@
                             "id":  "sunny-school-classroom",
                             "name":  "Sunny classroom",
                             "file":  "backgrounds/sunny-school-classroom.svg"
+                        },
+                        {
+                            "id":  "sunny-jungle-clearing",
+                            "name":  "Sunny jungle",
+                            "file":  "backgrounds/sunny-jungle-clearing.svg"
+                        },
+                        {
+                            "id":  "waterfall-jungle-lagoon",
+                            "name":  "Jungle waterfall",
+                            "file":  "backgrounds/waterfall-jungle-lagoon.svg"
                         }
                     ],
     "faceStickers":  [
@@ -7408,11 +7418,91 @@
                             "id":  "school-trophy-shelf",
                             "name":  "Gold star trophy",
                             "file":  "decorations/school-trophy-shelf.svg"
+                        },
+                        {
+                            "id":  "jungle-baby-lion",
+                            "name":  "Baby lion",
+                            "file":  "decorations/jungle-baby-lion.svg"
+                        },
+                        {
+                            "id":  "jungle-baby-elephant",
+                            "name":  "Baby elephant",
+                            "file":  "decorations/jungle-baby-elephant.svg"
+                        },
+                        {
+                            "id":  "jungle-giraffe",
+                            "name":  "Tall giraffe",
+                            "file":  "decorations/jungle-giraffe.svg"
+                        },
+                        {
+                            "id":  "jungle-monkey",
+                            "name":  "Happy monkey",
+                            "file":  "decorations/jungle-monkey.svg"
+                        },
+                        {
+                            "id":  "jungle-parrot",
+                            "name":  "Rainbow parrot",
+                            "file":  "decorations/jungle-parrot.svg"
+                        },
+                        {
+                            "id":  "jungle-panda",
+                            "name":  "Cute panda",
+                            "file":  "decorations/jungle-panda.svg"
+                        },
+                        {
+                            "id":  "jungle-palm-tree",
+                            "name":  "Palm tree",
+                            "file":  "decorations/jungle-palm-tree.svg"
+                        },
+                        {
+                            "id":  "jungle-mossy-stones",
+                            "name":  "Mossy stones",
+                            "file":  "decorations/jungle-mossy-stones.svg"
+                        },
+                        {
+                            "id":  "jungle-hibiscus-bush",
+                            "name":  "Tropical flowers",
+                            "file":  "decorations/jungle-hibiscus-bush.svg"
+                        },
+                        {
+                            "id":  "jungle-mushroom-cluster",
+                            "name":  "Magic mushrooms",
+                            "file":  "decorations/jungle-mushroom-cluster.svg"
+                        },
+                        {
+                            "id":  "jungle-wooden-bridge",
+                            "name":  "Stepping stones",
+                            "file":  "decorations/jungle-wooden-bridge.svg"
+                        },
+                        {
+                            "id":  "jungle-bamboo-clump",
+                            "name":  "Green bamboo",
+                            "file":  "decorations/jungle-bamboo-clump.svg"
+                        },
+                        {
+                            "id":  "indoor-monstera-plant",
+                            "name":  "Monstera plant",
+                            "file":  "decorations/indoor-monstera-plant.svg"
+                        },
+                        {
+                            "id":  "indoor-hanging-plant",
+                            "name":  "Hanging plant",
+                            "file":  "decorations/indoor-hanging-plant.svg"
+                        },
+                        {
+                            "id":  "indoor-cactus-plant",
+                            "name":  "Cute cactus plant",
+                            "file":  "decorations/indoor-cactus-plant.svg"
+                        },
+                        {
+                            "id":  "indoor-bonsai-plant",
+                            "name":  "Blossom tree plant",
+                            "file":  "decorations/indoor-bonsai-plant.svg"
                         }
                     ],
     "whatsNew":  {
-                     "title":  "Shop, Ice Cream \u0026 Classroom!",
-                     "say":  "Yay! Visit the new Fashion Shop, Ice Cream Parlor, and Sunny Classroom with twelve fun 2.5D toys!",
+                     "title":  "Jungle \u0026 Indoor Plants!",
+                     "say":  "Roar! Explore the Sunny Jungle and Waterfall Lagoon with cute animals, palm trees, mossy stones, and indoor plants!",
                      "items":  [
                                    "tower-princess-gown",
                                    "frost-palace-gown",
@@ -7422,10 +7512,10 @@
                                    "crystal-snowflake-tiara"
                                ],
                      "backgrounds":  [
+                                         "sunny-jungle-clearing",
+                                         "waterfall-jungle-lagoon",
                                          "fashion-boutique-shop",
-                                         "ice-cream-parlor",
-                                         "sunny-school-classroom",
-                                         "dollhouse-kitchen"
+                                         "ice-cream-parlor"
                                      ],
                      "challenges":  [
                                         "little-chef",

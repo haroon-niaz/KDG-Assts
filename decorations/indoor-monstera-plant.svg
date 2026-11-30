@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="mpPot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAD4B2"/><stop offset="45%" stop-color="#F29B76"/><stop offset="100%" stop-color="#C46142"/>
+    </linearGradient>
+    <linearGradient id="mpLeaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6CD484"/><stop offset="100%" stop-color="#297D46"/>
+    </linearGradient>
+  </defs>
+  <!-- Stems -->
+  <line x1="100" y1="118" x2="66" y2="74" stroke="#297D46" stroke-width="5"/>
+  <line x1="100" y1="118" x2="134" y2="74" stroke="#297D46" stroke-width="5"/>
+  <line x1="100" y1="118" x2="100" y2="54" stroke="#297D46" stroke-width="5"/>
+  <!-- Lush monstera leaves -->
+  <ellipse cx="60" cy="68" rx="28" ry="22" fill="url(#mpLeaf)" stroke="#1E5E34" stroke-width="2.5" transform="rotate(-24 60 68)"/>
+  <ellipse cx="140" cy="68" rx="28" ry="22" fill="url(#mpLeaf)" stroke="#1E5E34" stroke-width="2.5" transform="rotate(24 140 68)"/>
+  <ellipse cx="100" cy="52" rx="30" ry="26" fill="url(#mpLeaf)" stroke="#1E5E34" stroke-width="2.5"/>
+  <path d="M100,32 L100,72 M84,48 L100,54 M116,48 L100,54" stroke="#9EEB9E" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Terracotta striped indoor pot -->
+  <polygon points="60,114 140,114 128,176 72,176" fill="url(#mpPot)" stroke="#A34D32" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="54" y="106" width="92" height="14" rx="6" fill="url(#mpPot)" stroke="#A34D32" stroke-width="3"/>
+  <line x1="68" y1="146" x2="132" y2="146" stroke="#FFFFFF" stroke-width="5" opacity="0.75"/>
+</svg>
