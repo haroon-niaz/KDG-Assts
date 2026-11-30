@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="fbWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE6F2"/>
+      <stop offset="65%" stop-color="#FFF7FB"/>
+      <stop offset="100%" stop-color="#F7D2E6"/>
+    </linearGradient>
+    <linearGradient id="fbFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6D2F0"/>
+      <stop offset="30%" stop-color="#FFF5FA"/>
+      <stop offset="100%" stop-color="#F5DCE8"/>
+    </linearGradient>
+    <linearGradient id="fbGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D49E24"/>
+      <stop offset="50%" stop-color="#FFF099"/>
+      <stop offset="100%" stop-color="#C99018"/>
+    </linearGradient>
+    <linearGradient id="fbAwning" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF96CA"/>
+      <stop offset="100%" stop-color="#E05297"/>
+    </linearGradient>
+    <linearGradient id="fbGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF5B8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFF5B8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Boutique blush wall with subtle gold stripes -->
+  <rect x="0" y="0" width="600" height="780" fill="url(#fbWall)"/>
+  <g fill="#FFFFFF" opacity="0.35">
+    <rect x="30" y="0" width="36" height="780"/><rect x="130" y="0" width="36" height="780"/>
+    <rect x="230" y="0" width="36" height="780"/><rect x="330" y="0" width="36" height="780"/>
+    <rect x="430" y="0" width="36" height="780"/><rect x="530" y="0" width="36" height="780"/>
+  </g>
+  <!-- Wall depth shadows -->
+  <rect x="0" y="0" width="40" height="780" fill="#B86B92" opacity="0.12"/>
+  <rect x="560" y="0" width="40" height="780" fill="#B86B92" opacity="0.12"/>
+  <!-- Perspective tiled boutique floor -->
+  <rect x="0" y="780" width="600" height="220" fill="url(#fbFloor)"/>
+  <g fill="#F0C8E0" opacity="0.65">
+    <polygon points="0,780 100,780 84,845 0,845"/>
+    <polygon points="200,780 300,780 300,845 192,845"/>
+    <polygon points="400,780 500,780 516,845 408,845"/>
+    <polygon points="84,845 192,845 180,920 62,920"/>
+    <polygon points="300,845 408,845 420,920 300,920"/>
+    <polygon points="516,845 600,845 600,920 538,920"/>
+  </g>
+  <rect x="0" y="780" width="600" height="24" fill="#6B425B" opacity="0.16"/>
+  <rect x="0" y="766" width="600" height="16" fill="#FFFFFF" stroke="#E8C2D6" stroke-width="2"/>
+  <!-- Striped scalloped boutique awning across top -->
+  <path d="M0,0 L600,0 L600,104 Q550,130 500,104 Q450,130 400,104 Q350,130 300,104 Q250,130 200,104 Q150,130 100,104 Q50,130 0,104 Z" fill="url(#fbAwning)" stroke="#C43F80" stroke-width="3"/>
+  <g fill="#FFFFFF" opacity="0.9">
+    <path d="M100,0 L200,0 L200,104 Q150,130 100,104 Z"/>
+    <path d="M300,0 L400,0 L400,104 Q350,130 300,104 Z"/>
+    <path d="M500,0 L600,0 L600,104 Q550,130 500,104 Z"/>
+  </g>
+  <!-- Hanging golden boutique pendant lamps -->
+  <line x1="160" y1="114" x2="160" y2="184" stroke="url(#fbGold)" stroke-width="4"/>
+  <polygon points="160,188 90,460 230,460" fill="url(#fbGlow)"/>
+  <circle cx="160" cy="196" r="24" fill="#FFF7C2" stroke="url(#fbGold)" stroke-width="5"/>
+  <line x1="440" y1="114" x2="440" y2="184" stroke="url(#fbGold)" stroke-width="4"/>
+  <polygon points="440,188 370,460 510,460" fill="url(#fbGlow)"/>
+  <circle cx="440" cy="196" r="24" fill="#FFF7C2" stroke="url(#fbGold)" stroke-width="5"/>
+  <!-- Left & right arched gold display alcoves -->
+  <path d="M34,640 L34,330 A68,68 0 0,1 170,330 L170,640 Z" fill="#FFFFFF" stroke="url(#fbGold)" stroke-width="6"/>
+  <rect x="44" y="420" width="116" height="8" rx="4" fill="url(#fbGold)"/>
+  <rect x="44" y="520" width="116" height="8" rx="4" fill="url(#fbGold)"/>
+  <!-- Mini handbag & hat silhouettes on left shelves -->
+  <rect x="66" y="380" width="38" height="36" rx="8" fill="#FF8FC7" stroke="#C44D87" stroke-width="2.5"/>
+  <path d="M76,380 Q85,364 94,380" fill="none" stroke="#C44D87" stroke-width="3"/>
+  <ellipse cx="128" cy="408" rx="22" ry="8" fill="#C9A0FF" stroke="#7A4DBA" stroke-width="2"/>
+  <path d="M114,408 Q128,382 142,408 Z" fill="#C9A0FF" stroke="#7A4DBA" stroke-width="2"/>
+  <rect x="64" y="486" width="32" height="30" rx="6" fill="#7CCBF5" stroke="#3B87B3" stroke-width="2.5"/>
+  <rect x="108" y="482" width="34" height="34" rx="8" fill="#FFE066" stroke="#B88312" stroke-width="2.5"/>
+  <!-- Right display alcove -->
+  <path d="M430,640 L430,330 A68,68 0 0,1 566,330 L566,640 Z" fill="#FFFFFF" stroke="url(#fbGold)" stroke-width="6"/>
+  <rect x="440" y="420" width="116" height="8" rx="4" fill="url(#fbGold)"/>
+  <rect x="440" y="520" width="116" height="8" rx="4" fill="url(#fbGold)"/>
+  <circle cx="480" cy="396" r="18" fill="#FFB8DB" stroke="#C44D87" stroke-width="2.5"/>
+  <rect x="474" y="370" width="12" height="10" rx="3" fill="#FFE066"/>
+  <rect x="514" y="384" width="28" height="34" rx="6" fill="#A6E6C9" stroke="#45916D" stroke-width="2.5"/>
+  <ellipse cx="498" cy="508" rx="30" ry="10" fill="#FF8FC7" stroke="#C44D87" stroke-width="2.5"/>
+</svg>

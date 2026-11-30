@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="csCone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D49448"/><stop offset="45%" stop-color="#FCE0A6"/><stop offset="100%" stop-color="#C47E2B"/>
+    </linearGradient>
+    <linearGradient id="csWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAD9B2"/><stop offset="100%" stop-color="#C48A54"/>
+    </linearGradient>
+  </defs>
+  <!-- 3 waffle cones -->
+  <polygon points="36,104 72,104 54,164" fill="url(#csCone)" stroke="#A6651F" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="82,94 118,94 100,164" fill="url(#csCone)" stroke="#A6651F" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="128,104 164,104 146,164" fill="url(#csCone)" stroke="#A6651F" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Scoops (strawberry, mint-choco, mango) -->
+  <circle cx="54" cy="92" r="20" fill="#FF8FC7" stroke="#B83B70" stroke-width="2.5"/>
+  <circle cx="54" cy="68" r="16" fill="#FFFDF5" stroke="#D9C4D6" stroke-width="2"/>
+  <circle cx="100" cy="82" r="22" fill="#8EE3BE" stroke="#3D8C6A" stroke-width="2.5"/>
+  <circle cx="100" cy="56" r="18" fill="#FF7EB6" stroke="#B83B70" stroke-width="2.5"/>
+  <circle cx="100" cy="36" r="7" fill="#FF3D6E"/>
+  <circle cx="146" cy="92" r="20" fill="#FFE066" stroke="#B88312" stroke-width="2.5"/>
+  <circle cx="146" cy="68" r="16" fill="#C9A0FF" stroke="#7A4DBA" stroke-width="2.5"/>
+  <!-- Wooden cone holder stand -->
+  <rect x="24" y="128" width="152" height="14" rx="6" fill="url(#csWood)" stroke="#9E6A3A" stroke-width="3"/>
+  <rect x="34" y="142" width="12" height="32" rx="4" fill="url(#csWood)" stroke="#9E6A3A" stroke-width="2.5"/>
+  <rect x="154" y="142" width="12" height="32" rx="4" fill="url(#csWood)" stroke="#9E6A3A" stroke-width="2.5"/>
+  <rect x="20" y="168" width="160" height="10" rx="5" fill="url(#csWood)" stroke="#9E6A3A" stroke-width="2.5"/>
+</svg>

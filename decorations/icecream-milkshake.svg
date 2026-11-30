@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="msShake" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E05A98"/>
+      <stop offset="35%" stop-color="#FFC4E2"/>
+      <stop offset="70%" stop-color="#FF8FC7"/>
+      <stop offset="100%" stop-color="#CC427E"/>
+    </linearGradient>
+  </defs>
+  <!-- Striped straw -->
+  <line x1="114" y1="22" x2="104" y2="80" stroke="#FF5FA2" stroke-width="9" stroke-linecap="round"/>
+  <line x1="114" y1="22" x2="104" y2="80" stroke="#FFFFFF" stroke-width="9" stroke-dasharray="6,6"/>
+  <!-- Fluffy whipped cream dome -->
+  <ellipse cx="100" cy="76" rx="38" ry="22" fill="#FFFFFF" stroke="#E8C8DC" stroke-width="3"/>
+  <ellipse cx="100" cy="58" rx="24" ry="15" fill="#FFFFFF" stroke="#E8C8DC" stroke-width="2.5"/>
+  <!-- Cherry & heart topper -->
+  <circle cx="88" cy="46" r="8" fill="#FF3D6E" stroke="#A81E44" stroke-width="2"/>
+  <circle cx="86" cy="43.5" r="2.2" fill="#FFFFFF"/>
+  <!-- Tall milkshake glass -->
+  <polygon points="56,78 144,78 130,168 70,168" fill="url(#msShake)" stroke="#B83B70" stroke-width="3.5" stroke-linejoin="round"/>
+  <line x1="72" y1="90" x2="80" y2="156" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+  <!-- Cute pink heart badge on cup -->
+  <path d="M100,136 C84,124 88,110 100,118 C112,110 116,124 100,136 Z" fill="#FFFFFF"/>
+  <ellipse cx="100" cy="172" rx="34" ry="8" fill="#FFE6F2" stroke="#B83B70" stroke-width="3"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="crBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFB8DC"/>
+      <stop offset="55%" stop-color="#FF7EB6"/>
+      <stop offset="100%" stop-color="#D44482"/>
+    </linearGradient>
+    <linearGradient id="crScreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D2F7E6"/>
+      <stop offset="100%" stop-color="#80D9B5"/>
+    </linearGradient>
+  </defs>
+  <!-- Top price display -->
+  <rect x="114" y="34" width="46" height="28" rx="7" fill="url(#crBody)" stroke="#B83B70" stroke-width="3"/>
+  <rect x="122" y="41" width="30" height="14" rx="4" fill="url(#crScreen)"/>
+  <rect x="132" y="62" width="10" height="14" fill="#D44482"/>
+  <!-- Receipt paper -->
+  <rect x="52" y="38" width="28" height="36" rx="4" fill="#FFFFFF" stroke="#D9C4D6" stroke-width="2.5"/>
+  <line x1="58" y1="48" x2="74" y2="48" stroke="#FFB8DC" stroke-width="3" stroke-linecap="round"/>
+  <line x1="58" y1="58" x2="70" y2="58" stroke="#7CCBF5" stroke-width="3" stroke-linecap="round"/>
+  <!-- Slanted register body -->
+  <path d="M36,74 L164,74 L174,132 L26,132 Z" fill="url(#crBody)" stroke="#B83B70" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Colorful keypad buttons -->
+  <rect x="46" y="86" width="22" height="14" rx="4" fill="#FFFDF5"/>
+  <rect x="74" y="86" width="22" height="14" rx="4" fill="#FFFDF5"/>
+  <rect x="102" y="86" width="22" height="14" rx="4" fill="#FFFDF5"/>
+  <rect x="132" y="86" width="24" height="34" rx="6" fill="#FFE675" stroke="#B88312" stroke-width="2"/>
+  <rect x="46" y="106" width="22" height="14" rx="4" fill="#FFFDF5"/>
+  <rect x="74" y="106" width="22" height="14" rx="4" fill="#FFFDF5"/>
+  <rect x="102" y="106" width="22" height="14" rx="4" fill="#8EE3BE"/>
+  <!-- Cash drawer base -->
+  <rect x="24" y="132" width="152" height="40" rx="10" fill="url(#crBody)" stroke="#B83B70" stroke-width="3.5"/>
+  <rect x="76" y="146" width="48" height="12" rx="6" fill="#FFE675" stroke="#B88312" stroke-width="2"/>
+</svg>

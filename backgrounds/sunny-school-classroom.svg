@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="scWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF5D6"/>
+      <stop offset="65%" stop-color="#FFFDF2"/>
+      <stop offset="100%" stop-color="#F7E6BA"/>
+    </linearGradient>
+    <linearGradient id="scFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CF9C6B"/>
+      <stop offset="30%" stop-color="#E8BC90"/>
+      <stop offset="100%" stop-color="#D4A272"/>
+    </linearGradient>
+    <linearGradient id="scBoard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B825B"/>
+      <stop offset="100%" stop-color="#275E40"/>
+    </linearGradient>
+    <linearGradient id="scSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8FD4FF"/>
+      <stop offset="100%" stop-color="#E6F7FF"/>
+    </linearGradient>
+    <linearGradient id="scSunbeam" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#FFF9C4" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FFF9C4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Warm sunny classroom wall -->
+  <rect x="0" y="0" width="600" height="780" fill="url(#scWall)"/>
+  <rect x="0" y="560" width="600" height="220" fill="#E3F2FD" opacity="0.65"/>
+  <!-- Wooden floor -->
+  <rect x="0" y="780" width="600" height="220" fill="url(#scFloor)"/>
+  <path d="M0,828 L600,828 M0,882 L600,882 M0,936 L600,936" stroke="#B88352" stroke-width="2.5"/>
+  <rect x="0" y="780" width="600" height="24" fill="#5A396B" opacity="0.16"/>
+  <rect x="0" y="766" width="600" height="16" fill="#FFFFFF"/>
+  <!-- Big green classroom chalkboard (left-center) -->
+  <rect x="44" y="186" width="326" height="218" rx="14" fill="#9E7B4F" opacity="0.22"/>
+  <rect x="38" y="178" width="326" height="218" rx="14" fill="url(#scBoard)" stroke="#D49B63" stroke-width="10"/>
+  <!-- Chalk doodles (sun, star, rainbow arc, clouds) -->
+  <circle cx="94" cy="236" r="18" fill="none" stroke="#FFE675" stroke-width="4"/>
+  <path d="M150,280 A42,42 0 0,1 234,280" fill="none" stroke="#FFAAD4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M162,280 A30,30 0 0,1 222,280" fill="none" stroke="#FFE675" stroke-width="5" stroke-linecap="round"/>
+  <path d="M174,280 A18,18 0 0,1 210,280" fill="none" stroke="#8FD4FF" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="304,226 309,238 322,238 312,246 316,258 304,250 292,258 296,246 286,238 299,238" fill="#FFE675"/>
+  <line x1="76" y1="336" x2="326" y2="336" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <!-- Chalk tray -->
+  <rect x="110" y="392" width="180" height="12" rx="4" fill="#C48A54"/>
+  <rect x="134" y="384" width="28" height="8" rx="3" fill="#FFFFFF"/>
+  <rect x="172" y="384" width="24" height="8" rx="3" fill="#FFE675"/>
+  <rect x="234" y="382" width="34" height="10" rx="3" fill="#FF7EB6"/>
+  <!-- Sunny classroom window (right) + sunbeam -->
+  <rect x="412" y="186" width="154" height="210" rx="14" fill="#9E7B4F" opacity="0.2"/>
+  <rect x="406" y="178" width="154" height="210" rx="14" fill="url(#scSky)" stroke="#FFFFFF" stroke-width="10"/>
+  <circle cx="510" cy="224" r="22" fill="#FFE675"/>
+  <ellipse cx="452" cy="264" rx="24" ry="12" fill="#FFFFFF" opacity="0.9"/>
+  <line x1="483" y1="178" x2="483" y2="388" stroke="#FFFFFF" stroke-width="6"/>
+  <line x1="406" y1="283" x2="560" y2="283" stroke="#FFFFFF" stroke-width="6"/>
+  <polygon points="406,392 560,392 600,880 310,880" fill="url(#scSunbeam)"/>
+  <!-- Wall clock above board -->
+  <circle cx="201" cy="112" r="32" fill="#FFFFFF" stroke="#4FA3F7" stroke-width="6"/>
+  <line x1="201" y1="112" x2="201" y2="94" stroke="#4A3F55" stroke-width="4" stroke-linecap="round"/>
+  <line x1="201" y1="112" x2="215" y2="112" stroke="#FF5FA2" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Colorful classroom bunting -->
+  <path d="M0,44 Q150,86 300,52 Q450,86 600,44" fill="none" stroke="#E0A52B" stroke-width="3"/>
+  <polygon points="60,56 88,64 72,92" fill="#FF7EB6"/>
+  <polygon points="124,66 152,66 138,94" fill="#FFE066"/>
+  <polygon points="348,64 376,68 360,94" fill="#6CCB5F"/>
+  <polygon points="430,68 458,64 446,94" fill="#4FA3F7"/>
+  <polygon points="512,62 540,54 528,86" fill="#C9A0FF"/>
+</svg>

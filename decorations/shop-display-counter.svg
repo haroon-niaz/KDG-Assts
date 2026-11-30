@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="dcGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#D9F2FF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#A6DCFA" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="dcBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE6F2"/>
+      <stop offset="100%" stop-color="#F29EC6"/>
+    </linearGradient>
+  </defs>
+  <!-- Base boutique counter -->
+  <rect x="20" y="106" width="160" height="68" rx="10" fill="url(#dcBase)" stroke="#C44D87" stroke-width="3.5"/>
+  <rect x="34" y="120" width="132" height="40" rx="8" fill="#FFFFFF" stroke="#F0B8D4" stroke-width="2.5"/>
+  <!-- Glass display case top -->
+  <rect x="26" y="48" width="148" height="60" rx="8" fill="url(#dcGlass)" stroke="#70B8E0" stroke-width="3"/>
+  <!-- Tiara & perfume displayed inside -->
+  <path d="M46,96 L56,74 L68,90 L80,68 L92,90 L104,74 L112,96 Z" fill="#FFE675" stroke="#B88312" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="80" cy="82" r="4" fill="#FF5FA2"/>
+  <rect x="128" y="72" width="26" height="26" rx="8" fill="#C9A0FF" stroke="#7A4DBA" stroke-width="2.5"/>
+  <rect x="135" y="60" width="12" height="12" rx="3" fill="#FFE675" stroke="#B88312" stroke-width="2"/>
+  <!-- Diagonal glass shine -->
+  <line x1="42" y1="54" x2="62" y2="100" stroke="#FFFFFF" stroke-width="6" opacity="0.65" stroke-linecap="round"/>
+  <line x1="138" y1="54" x2="152" y2="86" stroke="#FFFFFF" stroke-width="4" opacity="0.55" stroke-linecap="round"/>
+</svg>

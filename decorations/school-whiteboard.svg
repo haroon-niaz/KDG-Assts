@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="wbFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8FD4FF"/>
+      <stop offset="100%" stop-color="#4590C9"/>
+    </linearGradient>
+  </defs>
+  <!-- Stand legs & wheels -->
+  <line x1="48" y1="126" x2="40" y2="174" stroke="#758894" stroke-width="7" stroke-linecap="round"/>
+  <line x1="152" y1="126" x2="160" y2="174" stroke="#758894" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="40" cy="176" r="7" fill="#4A3F55"/>
+  <circle cx="160" cy="176" r="7" fill="#4A3F55"/>
+  <!-- Whiteboard panel -->
+  <rect x="24" y="30" width="152" height="102" rx="12" fill="url(#wbFrame)" stroke="#2F6E9E" stroke-width="3.5"/>
+  <rect x="34" y="40" width="132" height="82" rx="6" fill="#FFFFFF"/>
+  <!-- Cute rainbow & star marker drawings -->
+  <path d="M52,102 A32,32 0 0,1 116,102" fill="none" stroke="#FF7EB6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M60,102 A24,24 0 0,1 108,102" fill="none" stroke="#FFE066" stroke-width="6" stroke-linecap="round"/>
+  <path d="M68,102 A16,16 0 0,1 100,102" fill="none" stroke="#6CCB5F" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="140,56 144,66 155,66 146,72 149,82 140,76 131,82 134,72 125,66 136,66" fill="#FFE066" stroke="#C99214" stroke-width="1.8"/>
+  <!-- Marker tray & markers -->
+  <rect x="46" y="130" width="108" height="10" rx="4" fill="#B8C8D4" stroke="#758894" stroke-width="2"/>
+  <rect x="62" y="124" width="22" height="7" rx="3" fill="#FF5FA2"/>
+  <rect x="92" y="124" width="22" height="7" rx="3" fill="#4FA3F7"/>
+  <rect x="122" y="122" width="20" height="9" rx="3" fill="#FFE066"/>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="icWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9FAEE"/>
+      <stop offset="65%" stop-color="#F2FFF9"/>
+      <stop offset="100%" stop-color="#C2F0DF"/>
+    </linearGradient>
+    <linearGradient id="icFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2C8DC"/>
+      <stop offset="30%" stop-color="#FFF5F9"/>
+      <stop offset="100%" stop-color="#FAD4E6"/>
+    </linearGradient>
+    <linearGradient id="icAwning" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF96C5"/>
+      <stop offset="100%" stop-color="#E85A9B"/>
+    </linearGradient>
+    <linearGradient id="icSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8FD4FF"/>
+      <stop offset="100%" stop-color="#E6F7FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Mint candy-striped parlor wall -->
+  <rect x="0" y="0" width="600" height="780" fill="url(#icWall)"/>
+  <g fill="#FFFFFF" opacity="0.4">
+    <rect x="0" y="0" width="50" height="780"/><rect x="100" y="0" width="50" height="780"/>
+    <rect x="200" y="0" width="50" height="780"/><rect x="300" y="0" width="50" height="780"/>
+    <rect x="400" y="0" width="50" height="780"/><rect x="500" y="0" width="50" height="780"/>
+  </g>
+  <!-- Pastel wainscoting -->
+  <rect x="0" y="570" width="600" height="210" fill="#FFE6F2" stroke="#F0B8D4" stroke-width="4"/>
+  <!-- Perspective strawberry-cream checkered floor -->
+  <rect x="0" y="780" width="600" height="220" fill="url(#icFloor)"/>
+  <g fill="#B8F0DA" opacity="0.72">
+    <polygon points="0,780 90,780 76,842 0,842"/>
+    <polygon points="180,780 270,780 266,842 172,842"/>
+    <polygon points="360,780 450,780 458,842 366,842"/>
+    <polygon points="540,780 600,780 600,842 552,842"/>
+    <polygon points="76,842 172,842 160,916 54,916"/>
+    <polygon points="266,842 366,842 374,916 264,916"/>
+    <polygon points="458,842 552,842 572,916 470,916"/>
+  </g>
+  <rect x="0" y="780" width="600" height="24" fill="#6B425B" opacity="0.16"/>
+  <rect x="0" y="766" width="600" height="16" fill="#FFFFFF"/>
+  <!-- Scalloped pink & mint awning -->
+  <path d="M0,0 L600,0 L600,96 Q550,124 500,96 Q450,124 400,96 Q350,124 300,96 Q250,124 200,96 Q150,124 100,96 Q50,124 0,96 Z" fill="url(#icAwning)" stroke="#C43F80" stroke-width="3"/>
+  <g fill="#FFFDF5">
+    <path d="M100,0 L200,0 L200,96 Q150,124 100,96 Z"/>
+    <path d="M300,0 L400,0 L400,96 Q350,124 300,96 Z"/>
+    <path d="M500,0 L600,0 L600,96 Q550,124 500,96 Z"/>
+  </g>
+  <!-- Cute ice cream menu board (left) -->
+  <rect x="38" y="182" width="166" height="210" rx="18" fill="#5D947A" opacity="0.18"/>
+  <rect x="32" y="174" width="166" height="210" rx="18" fill="#6B4A6E" stroke="#FFE066" stroke-width="7"/>
+  <!-- 3 drawn mini cones on menu board -->
+  <polygon points="68,266 86,266 77,298" fill="#F2C27B"/>
+  <circle cx="77" cy="256" r="14" fill="#FF8FC7"/>
+  <polygon points="106,266 124,266 115,298" fill="#F2C27B"/>
+  <circle cx="115" cy="256" r="14" fill="#9EE6C7"/>
+  <polygon points="144,266 162,266 153,298" fill="#F2C27B"/>
+  <circle cx="153" cy="256" r="14" fill="#FFE066"/>
+  <line x1="60" y1="322" x2="170" y2="322" stroke="#FFD6EB" stroke-width="6" stroke-linecap="round"/>
+  <line x1="74" y1="344" x2="156" y2="344" stroke="#B8F0DA" stroke-width="6" stroke-linecap="round"/>
+  <!-- Big sunny parlor window (right) -->
+  <rect x="384" y="182" width="178" height="210" rx="18" fill="#5D947A" opacity="0.18"/>
+  <rect x="378" y="174" width="178" height="210" rx="18" fill="url(#icSky)" stroke="#FFFFFF" stroke-width="10"/>
+  <circle cx="504" cy="222" r="24" fill="#FFE675"/>
+  <ellipse cx="436" cy="264" rx="28" ry="13" fill="#FFFFFF" opacity="0.9"/>
+  <line x1="467" y1="174" x2="467" y2="384" stroke="#FFFFFF" stroke-width="6"/>
+  <line x1="378" y1="279" x2="556" y2="279" stroke="#FFFFFF" stroke-width="6"/>
+  <!-- Giant cute ice cream cone wall sign (center-top) -->
+  <circle cx="300" cy="240" r="56" fill="#FFFFFF" stroke="#FF8FC7" stroke-width="6"/>
+  <polygon points="282,248 318,248 300,290" fill="#F2C27B" stroke="#C4843D" stroke-width="2.5"/>
+  <circle cx="290" cy="236" r="16" fill="#FF8FC7"/>
+  <circle cx="310" cy="236" r="16" fill="#9EE6C7"/>
+  <circle cx="300" cy="218" r="16" fill="#FFE675"/>
+  <circle cx="300" cy="199" r="6" fill="#FF4F7B"/>
+</svg>

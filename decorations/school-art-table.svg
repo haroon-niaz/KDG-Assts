@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="atTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF099"/>
+      <stop offset="100%" stop-color="#F2B830"/>
+    </linearGradient>
+    <linearGradient id="atLeg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAD9B2"/>
+      <stop offset="100%" stop-color="#C48A54"/>
+    </linearGradient>
+  </defs>
+  <!-- Table legs -->
+  <rect x="34" y="114" width="14" height="62" rx="5" fill="url(#atLeg)" stroke="#9E6A3A" stroke-width="2.5"/>
+  <rect x="152" y="114" width="14" height="62" rx="5" fill="url(#atLeg)" stroke="#9E6A3A" stroke-width="2.5"/>
+  <!-- Sunny yellow art table top -->
+  <rect x="18" y="96" width="164" height="22" rx="10" fill="url(#atTop)" stroke="#B88312" stroke-width="3.5"/>
+  <!-- Drawing paper sheet -->
+  <rect x="34" y="84" width="52" height="14" rx="3" fill="#FFFFFF" stroke="#B8C8D4" stroke-width="2"/>
+  <!-- Paint palette with colorful dots -->
+  <ellipse cx="116" cy="86" rx="26" ry="12" fill="#FFF7E6" stroke="#C48A54" stroke-width="2.5"/>
+  <circle cx="104" cy="86" r="4" fill="#FF5FA2"/>
+  <circle cx="114" cy="82" r="4" fill="#4FA3F7"/>
+  <circle cx="124" cy="84" r="4" fill="#6CCB5F"/>
+  <circle cx="132" cy="88" r="4" fill="#FFE066"/>
+  <!-- Paint cup & brushes -->
+  <rect x="148" y="68" width="22" height="28" rx="6" fill="#C9A0FF" stroke="#7A4DBA" stroke-width="2.5"/>
+  <line x1="154" y1="48" x2="156" y2="70" stroke="#FF5FA2" stroke-width="4" stroke-linecap="round"/>
+  <line x1="164" y1="50" x2="162" y2="70" stroke="#4FA3F7" stroke-width="4" stroke-linecap="round"/>
+</svg>

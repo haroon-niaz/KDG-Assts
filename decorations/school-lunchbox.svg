@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="lbBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFB8DC"/>
+      <stop offset="100%" stop-color="#E85A9B"/>
+    </linearGradient>
+    <linearGradient id="lbJuice" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFE675"/>
+      <stop offset="100%" stop-color="#F2A624"/>
+    </linearGradient>
+  </defs>
+  <!-- Open lid -->
+  <rect x="28" y="42" width="110" height="50" rx="14" fill="url(#lbBody)" stroke="#B83B70" stroke-width="3.5"/>
+  <path d="M68,42 Q83,26 98,42" fill="none" stroke="#FFE066" stroke-width="6" stroke-linecap="round"/>
+  <!-- Bento tray -->
+  <rect x="24" y="88" width="118" height="78" rx="14" fill="url(#lbBody)" stroke="#B83B70" stroke-width="3.5"/>
+  <rect x="34" y="98" width="52" height="58" rx="8" fill="#FFFDF5"/>
+  <rect x="92" y="98" width="40" height="58" rx="8" fill="#FFFDF5"/>
+  <!-- Cute sandwich -->
+  <polygon points="42,146 78,146 60,110" fill="#FAD496" stroke="#B87A35" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="55" cy="134" r="2.5" fill="#5A3D2B"/>
+  <circle cx="65" cy="134" r="2.5" fill="#5A3D2B"/>
+  <!-- Strawberry & apple slice -->
+  <circle cx="112" cy="116" r="10" fill="#FF4F7B"/>
+  <circle cx="112" cy="140" r="10" fill="#6CCB5F"/>
+  <!-- Juice box with straw (right) -->
+  <path d="M162,76 L162,56 L176,52" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <rect x="146" y="76" width="36" height="90" rx="8" fill="url(#lbJuice)" stroke="#B87A12" stroke-width="3"/>
+  <circle cx="164" cy="122" r="11" fill="#FF8533"/>
+</svg>
