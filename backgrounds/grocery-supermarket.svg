@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="gmWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6FAEC"/>
+      <stop offset="65%" stop-color="#FAFFF8"/>
+      <stop offset="100%" stop-color="#D2F0DA"/>
+    </linearGradient>
+    <linearGradient id="gmFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCE8E2"/>
+      <stop offset="30%" stop-color="#F7FCFA"/>
+      <stop offset="100%" stop-color="#E2F0E8"/>
+    </linearGradient>
+    <linearGradient id="gmAwning" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#66CC7A"/>
+      <stop offset="100%" stop-color="#35994E"/>
+    </linearGradient>
+    <linearGradient id="gmWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2C89B"/>
+      <stop offset="100%" stop-color="#BD844D"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="600" height="780" fill="url(#gmWall)"/>
+  <!-- Supermarket tiled floor -->
+  <rect x="0" y="780" width="600" height="220" fill="url(#gmFloor)"/>
+  <g fill="#CBEAD6" opacity="0.65">
+    <polygon points="0,780 100,780 84,845 0,845"/>
+    <polygon points="200,780 300,780 300,845 192,845"/>
+    <polygon points="400,780 500,780 516,845 408,845"/>
+    <polygon points="84,845 192,845 180,920 62,920"/>
+    <polygon points="300,845 408,845 420,920 300,920"/>
+    <polygon points="516,845 600,845 600,920 538,920"/>
+  </g>
+  <rect x="0" y="780" width="600" height="24" fill="#3D6B4F" opacity="0.15"/>
+  <rect x="0" y="766" width="600" height="16" fill="#FFFFFF"/>
+  <!-- Green & white market awning -->
+  <path d="M0,0 L600,0 L600,98 Q550,126 500,98 Q450,126 400,98 Q350,126 300,98 Q250,126 200,98 Q150,126 100,98 Q50,126 0,98 Z" fill="url(#gmAwning)" stroke="#247338" stroke-width="3"/>
+  <g fill="#FFFFFF" opacity="0.92">
+    <path d="M100,0 L200,0 L200,98 Q150,126 100,98 Z"/>
+    <path d="M300,0 L400,0 L400,98 Q350,126 300,98 Z"/>
+    <path d="M500,0 L600,0 L600,98 Q550,126 500,98 Z"/>
+  </g>
+  <!-- Hanging fresh produce aisle sign (center) -->
+  <line x1="252" y1="112" x2="252" y2="156" stroke="#8C5B36" stroke-width="4"/>
+  <line x1="348" y1="112" x2="348" y2="156" stroke="#8C5B36" stroke-width="4"/>
+  <rect x="220" y="152" width="160" height="72" rx="16" fill="#FFE675" stroke="#D49A14" stroke-width="5"/>
+  <circle cx="268" cy="188" r="16" fill="#FF4F6B"/>
+  <path d="M268,172 Q276,162 282,170" fill="none" stroke="#35994E" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="308" cy="188" r="15" fill="#FF9E3D"/>
+  <circle cx="344" cy="188" r="14" fill="#63C76B"/>
+  <!-- Left grocery shelving unit -->
+  <rect x="28" y="254" width="164" height="440" rx="14" fill="#FFFFFF" stroke="#8AD2A6" stroke-width="5"/>
+  <rect x="38" y="346" width="144" height="12" rx="4" fill="url(#gmWood)"/>
+  <rect x="38" y="456" width="144" height="12" rx="4" fill="url(#gmWood)"/>
+  <rect x="38" y="566" width="144" height="12" rx="4" fill="url(#gmWood)"/>
+  <!-- Stocked colorful boxes & jars on left shelves -->
+  <rect x="48" y="294" width="34" height="52" rx="6" fill="#FFE066" stroke="#B88312" stroke-width="2.5"/>
+  <rect x="90" y="300" width="34" height="46" rx="6" fill="#FF8FC7" stroke="#B83B70" stroke-width="2.5"/>
+  <rect x="132" y="290" width="38" height="56" rx="6" fill="#7CCBF5" stroke="#3B87B3" stroke-width="2.5"/>
+  <circle cx="66" cy="436" r="18" fill="#FF4F6B"/><circle cx="106" cy="436" r="18" fill="#FF9E3D"/><circle cx="146" cy="436" r="18" fill="#6CCB5F"/>
+  <rect x="48" y="514" width="36" height="52" rx="8" fill="#B8E6FF" stroke="#4590C9" stroke-width="2.5"/>
+  <rect x="94" y="520" width="34" height="46" rx="8" fill="#FFD6E7" stroke="#C44D87" stroke-width="2.5"/>
+  <rect x="136" y="516" width="34" height="50" rx="8" fill="#A6E6C9" stroke="#45916D" stroke-width="2.5"/>
+  <!-- Right grocery shelving unit -->
+  <rect x="408" y="254" width="164" height="440" rx="14" fill="#FFFFFF" stroke="#8AD2A6" stroke-width="5"/>
+  <rect x="418" y="346" width="144" height="12" rx="4" fill="url(#gmWood)"/>
+  <rect x="418" y="456" width="144" height="12" rx="4" fill="url(#gmWood)"/>
+  <rect x="418" y="566" width="144" height="12" rx="4" fill="url(#gmWood)"/>
+  <rect x="428" y="298" width="38" height="48" rx="8" fill="#FFB085" stroke="#BD5A3B" stroke-width="2.5"/>
+  <rect x="474" y="292" width="34" height="54" rx="8" fill="#C9A0FF" stroke="#7A4DBA" stroke-width="2.5"/>
+  <rect x="516" y="302" width="36" height="44" rx="8" fill="#FFE675" stroke="#B88312" stroke-width="2.5"/>
+  <circle cx="448" cy="436" r="18" fill="#FFE066"/><circle cx="488" cy="436" r="18" fill="#C9A0FF"/><circle cx="528" cy="436" r="18" fill="#FF6FA8"/>
+  <ellipse cx="464" cy="548" rx="34" ry="18" fill="#F2C27B" stroke="#B87A35" stroke-width="2.5"/>
+  <ellipse cx="526" cy="548" rx="28" ry="18" fill="#FAD496" stroke="#B87A35" stroke-width="2.5"/>
+</svg>

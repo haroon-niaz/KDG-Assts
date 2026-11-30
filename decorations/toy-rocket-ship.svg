@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="rsBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D9E8F2"/><stop offset="45%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#A6BDCC"/>
+    </linearGradient>
+    <linearGradient id="rsRed" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF8599"/><stop offset="50%" stop-color="#FF4769"/><stop offset="100%" stop-color="#B81E3D"/>
+    </linearGradient>
+  </defs>
+  <!-- Cute flame -->
+  <path d="M84,152 Q100,192 116,152 Z" fill="#FF9E3D"/>
+  <path d="M90,152 Q100,176 110,152 Z" fill="#FFE666"/>
+  <!-- Side fins -->
+  <path d="M68,112 L38,148 L72,144 Z" fill="url(#rsRed)" stroke="#9E1A33" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M132,112 L162,148 L128,144 Z" fill="url(#rsRed)" stroke="#9E1A33" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Rocket fuselage -->
+  <path d="M100,24 C132,56 136,104 128,152 L72,152 C64,104 68,56 100,24 Z" fill="url(#rsBody)" stroke="#5A6E7D" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Red nose cone -->
+  <path d="M100,24 C118,42 124,56 126,68 L74,68 C76,56 82,42 100,24 Z" fill="url(#rsRed)" stroke="#9E1A33" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Porthole window -->
+  <circle cx="100" cy="100" r="18" fill="#7CCBF5" stroke="#4590C9" stroke-width="4.5"/>
+  <circle cx="94" cy="94" r="5" fill="#FFFFFF" opacity="0.8"/>
+</svg>

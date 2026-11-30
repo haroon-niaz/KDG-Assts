@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="tsWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF2D6"/>
+      <stop offset="65%" stop-color="#FFFBF0"/>
+      <stop offset="100%" stop-color="#FFE0C2"/>
+    </linearGradient>
+    <linearGradient id="tsFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CF9C6B"/>
+      <stop offset="30%" stop-color="#E8BC90"/>
+      <stop offset="100%" stop-color="#D4A272"/>
+    </linearGradient>
+    <linearGradient id="tsWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAD9B2"/>
+      <stop offset="100%" stop-color="#C48A54"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="600" height="780" fill="url(#tsWall)"/>
+  <!-- Subtle playful wall polka dots -->
+  <g fill="#FFB8DC" opacity="0.35">
+    <circle cx="70" cy="210" r="12"/><circle cx="240" cy="180" r="10"/><circle cx="360" cy="180" r="10"/>
+    <circle cx="530" cy="210" r="12"/><circle cx="300" cy="290" r="12"/><circle cx="300" cy="430" r="10"/>
+  </g>
+  <!-- Warm wooden toy shop floor & star rug -->
+  <rect x="0" y="780" width="600" height="220" fill="url(#tsFloor)"/>
+  <path d="M0,828 L600,828 M0,882 L600,882 M0,936 L600,936" stroke="#B88352" stroke-width="2.5"/>
+  <rect x="0" y="780" width="600" height="24" fill="#6B425B" opacity="0.16"/>
+  <rect x="0" y="766" width="600" height="16" fill="#FFFFFF"/>
+  <ellipse cx="300" cy="884" rx="205" ry="56" fill="#7CCBF5" stroke="#FFFFFF" stroke-width="6"/>
+  <ellipse cx="300" cy="884" rx="154" ry="38" fill="#FFF7D6"/>
+  <!-- Rainbow scalloped toy shop awning -->
+  <path d="M0,0 L120,0 L120,96 Q60,124 0,96 Z" fill="#FF7EB6"/>
+  <path d="M120,0 L240,0 L240,96 Q180,124 120,96 Z" fill="#FFE066"/>
+  <path d="M240,0 L360,0 L360,96 Q300,124 240,96 Z" fill="#7CCBF5"/>
+  <path d="M360,0 L480,0 L480,96 Q420,124 360,96 Z" fill="#8EE3BE"/>
+  <path d="M480,0 L600,0 L600,96 Q540,124 480,96 Z" fill="#C9A0FF"/>
+  <!-- Hanging star sign (center) -->
+  <polygon points="300,144 316,184 358,184 324,208 336,248 300,224 264,248 276,208 242,184 284,184" fill="#FFE675" stroke="#D49A14" stroke-width="5"/>
+  <!-- Left wooden toy shelf -->
+  <rect x="26" y="258" width="166" height="432" rx="16" fill="#FFFFFF" stroke="#FFB8DC" stroke-width="6"/>
+  <rect x="36" y="356" width="146" height="12" rx="4" fill="url(#tsWood)"/>
+  <rect x="36" y="472" width="146" height="12" rx="4" fill="url(#tsWood)"/>
+  <rect x="36" y="586" width="146" height="12" rx="4" fill="url(#tsWood)"/>
+  <!-- Mini toys on left shelf (teddy, blocks, ball, duck) -->
+  <circle cx="80" cy="330" r="22" fill="#D49B6A" stroke="#8C542B" stroke-width="2.5"/>
+  <circle cx="64" cy="312" r="8" fill="#D49B6A"/><circle cx="96" cy="312" r="8" fill="#D49B6A"/>
+  <circle cx="142" cy="332" r="22" fill="#FF7EB6" stroke="#B83B70" stroke-width="2.5"/>
+  <path d="M124,332 Q142,318 160,332" fill="none" stroke="#FFE675" stroke-width="5"/>
+  <rect x="52" y="432" width="36" height="38" rx="6" fill="#7CCBF5" stroke="#3B87B3" stroke-width="2.5"/>
+  <rect x="92" y="432" width="36" height="38" rx="6" fill="#FFE066" stroke="#B88312" stroke-width="2.5"/>
+  <rect x="72" y="396" width="36" height="36" rx="6" fill="#FF8FC7" stroke="#B83B70" stroke-width="2.5"/>
+  <rect x="50" y="544" width="116" height="40" rx="10" fill="#B8F0DA" stroke="#45916D" stroke-width="2.5"/>
+  <!-- Right wooden toy shelf -->
+  <rect x="408" y="258" width="166" height="432" rx="16" fill="#FFFFFF" stroke="#9CCBF5" stroke-width="6"/>
+  <rect x="418" y="356" width="146" height="12" rx="4" fill="url(#tsWood)"/>
+  <rect x="418" y="472" width="146" height="12" rx="4" fill="url(#tsWood)"/>
+  <rect x="418" y="586" width="146" height="12" rx="4" fill="url(#tsWood)"/>
+  <!-- Mini toys on right shelf (rocket, gift boxes, plush bunny) -->
+  <polygon points="462,294 480,322 444,322" fill="#FF4F6B"/>
+  <rect x="448" y="322" width="28" height="32" rx="4" fill="#FFFFFF" stroke="#4FA3F7" stroke-width="2.5"/>
+  <circle cx="526" cy="330" r="20" fill="#FFE6F2" stroke="#C44D87" stroke-width="2.5"/>
+  <ellipse cx="518" cy="304" rx="6" ry="16" fill="#FFE6F2" stroke="#C44D87" stroke-width="2"/>
+  <ellipse cx="534" cy="304" rx="6" ry="16" fill="#FFE6F2" stroke="#C44D87" stroke-width="2"/>
+  <rect x="434" y="426" width="44" height="44" rx="8" fill="#C9A0FF" stroke="#7A4DBA" stroke-width="2.5"/>
+  <rect x="492" y="432" width="54" height="38" rx="8" fill="#FFE675" stroke="#B88312" stroke-width="2.5"/>
+  <rect x="432" y="544" width="116" height="40" rx="10" fill="#FFD6E7" stroke="#C44D87" stroke-width="2.5"/>
+</svg>

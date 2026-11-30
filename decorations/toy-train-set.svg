@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="ttRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF8599"/><stop offset="100%" stop-color="#E03854"/>
+    </linearGradient>
+    <linearGradient id="ttBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8FD4FF"/><stop offset="100%" stop-color="#3B87C4"/>
+    </linearGradient>
+  </defs>
+  <!-- Cute steam puffs -->
+  <circle cx="54" cy="48" r="12" fill="#FFFFFF" stroke="#D9E8F2" stroke-width="2"/>
+  <circle cx="72" cy="36" r="15" fill="#FFFFFF" stroke="#D9E8F2" stroke-width="2"/>
+  <!-- Smokestack & boiler -->
+  <rect x="44" y="66" width="18" height="32" rx="4" fill="#FFE066" stroke="#B88312" stroke-width="2.5"/>
+  <rect x="34" y="92" width="76" height="52" rx="12" fill="url(#ttRed)" stroke="#A81E3A" stroke-width="3"/>
+  <!-- Cabin -->
+  <rect x="104" y="62" width="60" height="82" rx="10" fill="url(#ttBlue)" stroke="#266494" stroke-width="3"/>
+  <rect x="98" y="52" width="72" height="14" rx="6" fill="#FFE066" stroke="#B88312" stroke-width="2.5"/>
+  <rect x="116" y="76" width="36" height="28" rx="6" fill="#FFFDF5" stroke="#266494" stroke-width="2.5"/>
+  <!-- Cowcatcher -->
+  <polygon points="34,122 18,144 36,144" fill="#FFE066" stroke="#B88312" stroke-width="2.5"/>
+  <!-- Wheels -->
+  <circle cx="56" cy="152" r="16" fill="#FFE066" stroke="#B88312" stroke-width="3.5"/>
+  <circle cx="56" cy="152" r="6" fill="#FF4769"/>
+  <circle cx="96" cy="152" r="16" fill="#FFE066" stroke="#B88312" stroke-width="3.5"/>
+  <circle cx="96" cy="152" r="6" fill="#FF4769"/>
+  <circle cx="144" cy="148" r="20" fill="#FFE066" stroke="#B88312" stroke-width="3.5"/>
+  <circle cx="144" cy="148" r="7" fill="#FF4769"/>
+</svg>

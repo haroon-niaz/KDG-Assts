@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="rhWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF0D6"/><stop offset="100%" stop-color="#E6B884"/>
+    </linearGradient>
+  </defs>
+  <!-- Curved wooden rocker -->
+  <path d="M26,154 Q100,186 174,154" fill="none" stroke="#C4844D" stroke-width="12" stroke-linecap="round"/>
+  <!-- Legs -->
+  <line x1="68" y1="126" x2="54" y2="162" stroke="#D9A36C" stroke-width="11" stroke-linecap="round"/>
+  <line x1="132" y1="126" x2="146" y2="162" stroke="#D9A36C" stroke-width="11" stroke-linecap="round"/>
+  <!-- Fluffy pink tail & mane -->
+  <path d="M142,102 Q172,96 168,126 Q154,126 144,114 Z" fill="#FF8FC7" stroke="#B83B70" stroke-width="2.5"/>
+  <!-- Horse body & saddle -->
+  <ellipse cx="104" cy="112" rx="44" ry="24" fill="url(#rhWood)" stroke="#A66A35" stroke-width="3"/>
+  <path d="M84,90 Q104,104 124,90 L120,118 Q104,124 88,118 Z" fill="#FF7EB6" stroke="#B83B70" stroke-width="2.5"/>
+  <!-- Neck & head -->
+  <path d="M68,108 L56,54 L80,58 L86,104 Z" fill="url(#rhWood)" stroke="#A66A35" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="52" cy="60" rx="22" ry="15" fill="url(#rhWood)" stroke="#A66A35" stroke-width="3" transform="rotate(-18 52 60)"/>
+  <path d="M74,48 Q92,62 84,88" fill="none" stroke="#FF8FC7" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="54" cy="54" r="3.5" fill="#3D2616"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="dhRoof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFAAD4"/><stop offset="100%" stop-color="#E04F94"/>
+    </linearGradient>
+    <linearGradient id="dhWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF7FB"/><stop offset="100%" stop-color="#F7D6E8"/>
+    </linearGradient>
+  </defs>
+  <!-- Chimney -->
+  <rect x="132" y="34" width="18" height="36" rx="4" fill="#FFE066" stroke="#B88312" stroke-width="2.5"/>
+  <!-- House body -->
+  <rect x="42" y="82" width="116" height="92" rx="8" fill="url(#dhWall)" stroke="#C44D87" stroke-width="3.5"/>
+  <!-- Pitched pink roof -->
+  <polygon points="24,86 100,26 176,86" fill="url(#dhRoof)" stroke="#B83B70" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Heart attic window -->
+  <circle cx="100" cy="64" r="11" fill="#BCE8FF" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- Windows & arched door -->
+  <rect x="54" y="100" width="28" height="28" rx="5" fill="#BCE8FF" stroke="#FFFFFF" stroke-width="3.5"/>
+  <rect x="118" y="100" width="28" height="28" rx="5" fill="#BCE8FF" stroke="#FFFFFF" stroke-width="3.5"/>
+  <path d="M84,174 L84,136 A16,16 0 0,1 116,136 L116,174 Z" fill="#C9A0FF" stroke="#7A4DBA" stroke-width="3"/>
+  <circle cx="108" cy="154" r="3" fill="#FFE675"/>
+</svg>

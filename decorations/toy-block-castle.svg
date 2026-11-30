@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bcBlue" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9EE0FF"/><stop offset="100%" stop-color="#4594CF"/></linearGradient>
+    <linearGradient id="bcYel" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF099"/><stop offset="100%" stop-color="#E6A819"/></linearGradient>
+    <linearGradient id="bcPink" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFB8DC"/><stop offset="100%" stop-color="#E05297"/></linearGradient>
+    <linearGradient id="bcMint" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B8F5DA"/><stop offset="100%" stop-color="#45A87E"/></linearGradient>
+  </defs>
+  <!-- Bottom row wooden blocks -->
+  <rect x="30" y="124" width="44" height="48" rx="6" fill="url(#bcBlue)" stroke="#2F6E9E" stroke-width="3"/>
+  <rect x="78" y="124" width="44" height="48" rx="6" fill="url(#bcYel)" stroke="#B88312" stroke-width="3"/>
+  <rect x="126" y="124" width="44" height="48" rx="6" fill="url(#bcMint)" stroke="#2E7D54" stroke-width="3"/>
+  <!-- Arch doorway -->
+  <path d="M90,172 L90,148 A10,10 0 0,1 110,148 L110,172 Z" fill="#FFFFFF"/>
+  <!-- Middle tower blocks -->
+  <rect x="36" y="80" width="32" height="44" rx="5" fill="url(#bcPink)" stroke="#B83B70" stroke-width="3"/>
+  <rect x="82" y="72" width="36" height="52" rx="5" fill="#C9A0FF" stroke="#7A4DBA" stroke-width="3"/>
+  <rect x="132" y="80" width="32" height="44" rx="5" fill="url(#bcPink)" stroke="#B83B70" stroke-width="3"/>
+  <!-- Triangle castle roofs -->
+  <polygon points="30,80 52,48 74,80" fill="url(#bcYel)" stroke="#B88312" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="74,72 100,32 126,72" fill="url(#bcPink)" stroke="#B83B70" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="126,80 148,48 170,80" fill="url(#bcYel)" stroke="#B88312" stroke-width="3" stroke-linejoin="round"/>
+</svg>

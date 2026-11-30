@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="fbWicker" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAD496"/><stop offset="100%" stop-color="#C4843D"/>
+    </linearGradient>
+  </defs>
+  <!-- Basket handle -->
+  <path d="M46,104 Q100,20 154,104" fill="none" stroke="#B87A35" stroke-width="10" stroke-linecap="round"/>
+  <!-- Colorful fruits (bananas, grapes, orange, apple) -->
+  <path d="M56,96 Q74,56 106,72 Q86,86 78,104 Z" fill="#FFE666" stroke="#B88312" stroke-width="2.5"/>
+  <circle cx="132" cy="84" r="10" fill="#A674E8" stroke="#683BA8" stroke-width="2"/>
+  <circle cx="144" cy="92" r="10" fill="#B684FA" stroke="#683BA8" stroke-width="2"/>
+  <circle cx="122" cy="94" r="10" fill="#925CD6" stroke="#683BA8" stroke-width="2"/>
+  <circle cx="102" cy="96" r="20" fill="#FF9E3D" stroke="#BD5A12" stroke-width="2.5"/>
+  <circle cx="68" cy="98" r="18" fill="#FF4769" stroke="#A81E3A" stroke-width="2.5"/>
+  <!-- Wicker basket -->
+  <path d="M32,102 L168,102 L148,168 Q100,178 52,168 Z" fill="url(#fbWicker)" stroke="#8F5D32" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="26" y="96" width="148" height="14" rx="7" fill="url(#fbWicker)" stroke="#8F5D32" stroke-width="3"/>
+  <line x1="46" y1="132" x2="154" y2="132" stroke="#A66A24" stroke-width="3"/>
+  <line x1="52" y1="152" x2="148" y2="152" stroke="#A66A24" stroke-width="3"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="upBody" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="70%" stop-color="#FFF0F8"/><stop offset="100%" stop-color="#E8CCE0"/>
+    </radialGradient>
+  </defs>
+  <!-- Rainbow fluffy tail -->
+  <path d="M134,132 Q170,118 164,152 Q150,158 134,146 Z" fill="#C9A0FF" stroke="#7A4DBA" stroke-width="2.5"/>
+  <path d="M136,138 Q162,130 158,150" fill="none" stroke="#FF8FC7" stroke-width="5" stroke-linecap="round"/>
+  <!-- Seated plush body -->
+  <ellipse cx="100" cy="138" rx="40" ry="36" fill="url(#upBody)" stroke="#C996BA" stroke-width="3"/>
+  <ellipse cx="76" cy="166" rx="15" ry="11" fill="#FFB8DC" stroke="#B84B82" stroke-width="2.5"/>
+  <ellipse cx="124" cy="166" rx="15" ry="11" fill="#FFB8DC" stroke="#B84B82" stroke-width="2.5"/>
+  <!-- Golden unicorn horn & ears -->
+  <polygon points="100,16 90,52 110,52" fill="#FFE675" stroke="#B88312" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="66,58 76,34 88,56" fill="url(#upBody)" stroke="#C996BA" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="134,58 124,34 112,56" fill="url(#upBody)" stroke="#C996BA" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Pastel rainbow mane tuft -->
+  <circle cx="88" cy="52" r="10" fill="#FF8FC7"/>
+  <circle cx="102" cy="48" r="10" fill="#7CCBF5"/>
+  <circle cx="114" cy="52" r="10" fill="#C9A0FF"/>
+  <!-- Smiling unicorn head -->
+  <circle cx="100" cy="84" r="36" fill="url(#upBody)" stroke="#C996BA" stroke-width="3"/>
+  <ellipse cx="100" cy="96" rx="22" ry="14" fill="#FFE6F2"/>
+  <circle cx="84" cy="78" r="5" fill="#4A2B4F"/><circle cx="82.5" cy="76.5" r="1.8" fill="#FFFFFF"/>
+  <circle cx="116" cy="78" r="5" fill="#4A2B4F"/><circle cx="114.5" cy="76.5" r="1.8" fill="#FFFFFF"/>
+  <path d="M93,98 Q100,104 107,98" fill="none" stroke="#B84B82" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

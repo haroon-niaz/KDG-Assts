@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="scMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#9EB0BD"/>
+    </linearGradient>
+  </defs>
+  <!-- Groceries peeking out of basket -->
+  <rect x="64" y="50" width="24" height="40" rx="5" fill="#7CCBF5" stroke="#3B87B3" stroke-width="2.5"/>
+  <ellipse cx="106" cy="64" rx="22" ry="14" fill="#F2C27B" stroke="#B87A35" stroke-width="2.5" transform="rotate(-18 106 64)"/>
+  <circle cx="136" cy="72" r="15" fill="#FF4F6B" stroke="#A81E3A" stroke-width="2.5"/>
+  <circle cx="92" cy="78" r="14" fill="#6CCB5F" stroke="#2E7D36" stroke-width="2.5"/>
+  <!-- Cart handle & basket frame -->
+  <path d="M24,52 L44,52 L64,132 L156,132 L172,72 L52,72" fill="url(#scMetal)" fill-opacity="0.5" stroke="#6E828F" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="20" y1="52" x2="40" y2="52" stroke="#FF5FA2" stroke-width="10" stroke-linecap="round"/>
+  <!-- Basket grid lines -->
+  <line x1="58" y1="92" x2="166" y2="92" stroke="#758894" stroke-width="3"/>
+  <line x1="62" y1="112" x2="160" y2="112" stroke="#758894" stroke-width="3"/>
+  <line x1="86" y1="72" x2="90" y2="132" stroke="#758894" stroke-width="3"/>
+  <line x1="118" y1="72" x2="118" y2="132" stroke="#758894" stroke-width="3"/>
+  <line x1="146" y1="72" x2="140" y2="132" stroke="#758894" stroke-width="3"/>
+  <!-- Lower frame & wheels -->
+  <path d="M64,132 L58,150 L154,150" fill="none" stroke="#6E828F" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="72" cy="166" r="13" fill="#FF7EB6" stroke="#B83B70" stroke-width="3"/>
+  <circle cx="72" cy="166" r="4.5" fill="#FFFFFF"/>
+  <circle cx="144" cy="166" r="13" fill="#FF7EB6" stroke="#B83B70" stroke-width="3"/>
+  <circle cx="144" cy="166" r="4.5" fill="#FFFFFF"/>
+</svg>

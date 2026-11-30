@@ -1,5 +1,5 @@
 {
-    "version":  37,
+    "version":  38,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -6994,6 +6994,16 @@
                             "id":  "waterfall-jungle-lagoon",
                             "name":  "Jungle waterfall",
                             "file":  "backgrounds/waterfall-jungle-lagoon.svg"
+                        },
+                        {
+                            "id":  "grocery-supermarket",
+                            "name":  "Grocery store",
+                            "file":  "backgrounds/grocery-supermarket.svg"
+                        },
+                        {
+                            "id":  "wonderland-toy-shop",
+                            "name":  "Toy shop",
+                            "file":  "backgrounds/wonderland-toy-shop.svg"
                         }
                     ],
     "faceStickers":  [
@@ -7498,11 +7508,71 @@
                             "id":  "indoor-bonsai-plant",
                             "name":  "Blossom tree plant",
                             "file":  "decorations/indoor-bonsai-plant.svg"
+                        },
+                        {
+                            "id":  "grocery-shopping-cart",
+                            "name":  "Shopping cart",
+                            "file":  "decorations/grocery-shopping-cart.svg"
+                        },
+                        {
+                            "id":  "grocery-veggie-crate",
+                            "name":  "Veggie crate",
+                            "file":  "decorations/grocery-veggie-crate.svg"
+                        },
+                        {
+                            "id":  "grocery-fruit-stand",
+                            "name":  "Fruit basket",
+                            "file":  "decorations/grocery-fruit-stand.svg"
+                        },
+                        {
+                            "id":  "grocery-milk-cheese",
+                            "name":  "Milk \u0026 bread",
+                            "file":  "decorations/grocery-milk-cheese.svg"
+                        },
+                        {
+                            "id":  "grocery-checkout-belt",
+                            "name":  "Checkout counter",
+                            "file":  "decorations/grocery-checkout-belt.svg"
+                        },
+                        {
+                            "id":  "grocery-scale",
+                            "name":  "Fruit scale",
+                            "file":  "decorations/grocery-scale.svg"
+                        },
+                        {
+                            "id":  "toy-rocking-horse",
+                            "name":  "Rocking horse",
+                            "file":  "decorations/toy-rocking-horse.svg"
+                        },
+                        {
+                            "id":  "toy-train-set",
+                            "name":  "Toy train",
+                            "file":  "decorations/toy-train-set.svg"
+                        },
+                        {
+                            "id":  "toy-unicorn-plush",
+                            "name":  "Unicorn plush",
+                            "file":  "decorations/toy-unicorn-plush.svg"
+                        },
+                        {
+                            "id":  "toy-dollhouse-mini",
+                            "name":  "Mini dollhouse",
+                            "file":  "decorations/toy-dollhouse-mini.svg"
+                        },
+                        {
+                            "id":  "toy-block-castle",
+                            "name":  "Block castle",
+                            "file":  "decorations/toy-block-castle.svg"
+                        },
+                        {
+                            "id":  "toy-rocket-ship",
+                            "name":  "Toy rocket",
+                            "file":  "decorations/toy-rocket-ship.svg"
                         }
                     ],
     "whatsNew":  {
-                     "title":  "Jungle \u0026 Indoor Plants!",
-                     "say":  "Roar! Explore the Sunny Jungle and Waterfall Lagoon with cute animals, palm trees, mossy stones, and indoor plants!",
+                     "title":  "Grocery Store \u0026 Toy Shop!",
+                     "say":  "Let us go shopping! Explore the new Grocery Store and Toy Shop with shopping carts, fruits, unicorns, trains, and rockets!",
                      "items":  [
                                    "tower-princess-gown",
                                    "frost-palace-gown",
@@ -7512,9 +7582,9 @@
                                    "crystal-snowflake-tiara"
                                ],
                      "backgrounds":  [
+                                         "grocery-supermarket",
+                                         "wonderland-toy-shop",
                                          "sunny-jungle-clearing",
-                                         "waterfall-jungle-lagoon",
-                                         "fashion-boutique-shop",
                                          "ice-cream-parlor"
                                      ],
                      "challenges":  [
