@@ -1,5 +1,5 @@
 {
-    "version":  38,
+    "version":  39,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -7689,6 +7689,116 @@
                      "background":  "wedding-stage"
                  }
              ],
+    "worldQuests":  [
+                        {
+                            "id":  "ota-dh-study",
+                            "world":  "dollhouse",
+                            "prompt":  "Homework corner! Place a study desk and a bookshelf or lamp!",
+                            "cheer":  "Super smart study corner! You earned 2 stars!",
+                            "targetCount":  2,
+                            "keywords":  [
+                                             "desk",
+                                             "book",
+                                             "lamp",
+                                             "clock"
+                                         ]
+                        },
+                        {
+                            "id":  "ota-dh-teaparty",
+                            "world":  "dollhouse",
+                            "prompt":  "Tea party time! Set out a tea table and 2 yummy treats!",
+                            "cheer":  "Best tea party ever! You earned 2 stars!",
+                            "targetCount":  3,
+                            "keywords":  [
+                                             "tea",
+                                             "table",
+                                             "cupcake",
+                                             "cake",
+                                             "pancake",
+                                             "fruit",
+                                             "smoothie"
+                                         ]
+                        },
+                        {
+                            "id":  "ota-sh-healthy",
+                            "world":  "shops",
+                            "prompt":  "Healthy shopping! Put 3 fresh fruits, veggies, or milk in the store!",
+                            "cheer":  "Healthy foods make you strong! You earned 2 stars!",
+                            "targetCount":  3,
+                            "keywords":  [
+                                             "veggie",
+                                             "fruit",
+                                             "milk",
+                                             "scale",
+                                             "cart"
+                                         ]
+                        },
+                        {
+                            "id":  "ota-sh-boutique",
+                            "world":  "shops",
+                            "prompt":  "Open the fashion boutique with a dress rack and shopping bags!",
+                            "cheer":  "Stylish boutique! You earned 2 stars!",
+                            "targetCount":  2,
+                            "keywords":  [
+                                             "shop",
+                                             "register",
+                                             "dress",
+                                             "bag",
+                                             "counter"
+                                         ]
+                        },
+                        {
+                            "id":  "ota-jg-water",
+                            "world":  "jungle",
+                            "prompt":  "Jungle river! Place 2 animals and 1 mossy stone or palm tree!",
+                            "cheer":  "Splash! What a happy jungle river! You earned 2 stars!",
+                            "targetCount":  3,
+                            "keywords":  [
+                                             "lion",
+                                             "elephant",
+                                             "giraffe",
+                                             "monkey",
+                                             "parrot",
+                                             "panda",
+                                             "stone",
+                                             "palm",
+                                             "bridge"
+                                         ]
+                        },
+                        {
+                            "id":  "ota-jg-bloom",
+                            "world":  "jungle",
+                            "prompt":  "Flower garden! Plant 3 colorful flowers or indoor plants!",
+                            "cheer":  "So colorful and sunny! Bees love flowers! 2 stars!",
+                            "targetCount":  3,
+                            "keywords":  [
+                                             "flower",
+                                             "hibiscus",
+                                             "plant",
+                                             "bonsai",
+                                             "cactus",
+                                             "butterfly"
+                                         ]
+                        }
+                    ],
+    "objectFacts":  {
+                        "sundae":  "Ice cream sundae! Cold, sweet, and topped with a shiny cherry!",
+                        "milkshake":  "Berry milkshake! Blended with fresh strawberries and cold milk!",
+                        "cone":  "Waffle cones! Count the scoops: one, two, three!",
+                        "cash":  "Cash register! Beep beep! Counting money is fun math!",
+                        "rack":  "Dress rack! Hanging clothes neatly keeps your room tidy!",
+                        "horse":  "Rocking horse! Rock back and forth, giddy up!",
+                        "castle":  "Block castle! Stacking blocks helps you build tall towers!",
+                        "lunchbox":  "Cute lunchbox! Healthy lunch gives you energy at school!",
+                        "trophy":  "Gold star trophy! You are a superstar learner!",
+                        "art":  "Art craft table! Mixing red and yellow makes orange!",
+                        "toaster":  "Kitchen toaster! Pop! Warm golden toast for breakfast!",
+                        "mixer":  "Pink kitchen mixer! Whirr! Mixing batter for yummy cupcakes!",
+                        "bonsai":  "Blossom tree plant! A tiny pink tree that grows in a pot!",
+                        "cactus":  "Cute cactus plant! Cacti store water inside so they need very little rain!",
+                        "monstera":  "Monstera plant! Look at its big, shiny green leaves!",
+                        "bunk":  "Cozy bunk bed! Climb the wooden ladder up to the top bed!"
+                    },
     "refreshFiles":  [
 
                      ]
