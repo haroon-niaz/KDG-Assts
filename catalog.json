@@ -1,5 +1,5 @@
 {
-    "version":  40,
+    "version":  41,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -7571,8 +7571,8 @@
                         }
                     ],
     "whatsNew":  {
-                     "title":  "Grocery Store \u0026 Toy Shop!",
-                     "say":  "Let us go shopping! Explore the new Grocery Store and Toy Shop with shopping carts, fruits, unicorns, trains, and rockets!",
+                     "title":  "3D Perspective Dream House!",
+                     "say":  "Wow! Your Dream House rooms and furniture now have real 3D perspective depth!",
                      "items":  [
                                    "tower-princess-gown",
                                    "frost-palace-gown",
@@ -7800,6 +7800,14 @@
                         "bunk":  "Cozy bunk bed! Climb the wooden ladder up to the top bed!"
                     },
     "refreshFiles":  [
-
+                         "backgrounds/dollhouse-bedroom.svg",
+                         "backgrounds/dollhouse-kitchen.svg",
+                         "backgrounds/dollhouse-living-room.svg",
+                         "backgrounds/sunny-school-classroom.svg",
+                         "decorations/cozy-sofa.svg",
+                         "decorations/dollhouse-study-desk.svg",
+                         "decorations/kitchen-sink-counter.svg",
+                         "decorations/kitchen-stove.svg",
+                         "decorations/mini-fridge.svg"
                      ]
 }

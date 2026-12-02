@@ -1,45 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
   <defs>
-    <linearGradient id="ksCab" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#D2F7E6"/>
-      <stop offset="100%" stop-color="#8BD9B8"/>
-    </linearGradient>
-    <linearGradient id="ksDoor" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#C8F0DF"/>
-    </linearGradient>
-    <linearGradient id="ksChrome" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#D9E4EB"/>
-      <stop offset="45%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#7D919E"/>
-    </linearGradient>
-    <radialGradient id="ksBubble" cx="35%" cy="30%" r="65%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="70%" stop-color="#C9EEFF" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#70C2F0" stop-opacity="0.9"/>
-    </radialGradient>
+    <linearGradient id="ks3Cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D2F7E6"/><stop offset="100%" stop-color="#7AD4AF"/></linearGradient>
+    <linearGradient id="ks3Side" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7AD4AF"/><stop offset="100%" stop-color="#4A9E7D"/></linearGradient>
+    <linearGradient id="ks3Top" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#E6EFEA"/></linearGradient>
+    <linearGradient id="ks3Chrome" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#D9E4EB"/><stop offset="50%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#758894"/></linearGradient>
   </defs>
-  <!-- Beveled mint cabinet -->
-  <rect x="24" y="84" width="152" height="92" rx="10" fill="url(#ksCab)" stroke="#4E9978" stroke-width="3.5"/>
-  <rect x="34" y="100" width="60" height="66" rx="6" fill="url(#ksDoor)" stroke="#4E9978" stroke-width="2.5"/>
-  <rect x="106" y="100" width="60" height="66" rx="6" fill="url(#ksDoor)" stroke="#4E9978" stroke-width="2.5"/>
-  <circle cx="84" cy="133" r="5" fill="#F2B84B" stroke="#B87E1E" stroke-width="1.5"/>
-  <circle cx="116" cy="133" r="5" fill="#F2B84B" stroke="#B87E1E" stroke-width="1.5"/>
-  <!-- Under-counter cast shadow -->
-  <rect x="26" y="92" width="148" height="6" fill="#3D755C" opacity="0.2"/>
-  <!-- Glossy marble countertop -->
-  <rect x="18" y="76" width="164" height="16" rx="7" fill="#FFFFFF" stroke="#B8A99A" stroke-width="3"/>
-  <line x1="26" y1="81" x2="174" y2="81" stroke="#FFF9F2" stroke-width="3"/>
-  <!-- Sink basin -->
-  <rect x="64" y="74" width="72" height="10" rx="4" fill="#A6DDFC" stroke="#4D8FB8" stroke-width="2"/>
-  <!-- Chrome curved faucet -->
-  <path d="M100,76 L100,44 Q100,28 116,28 Q128,28 128,44" fill="none" stroke="#6E828F" stroke-width="9" stroke-linecap="round"/>
-  <path d="M100,76 L100,44 Q100,28 116,28 Q128,28 128,44" fill="none" stroke="url(#ksChrome)" stroke-width="5.5" stroke-linecap="round"/>
-  <!-- Glossy soap bottle & iridescent bubbles -->
-  <rect x="36" y="54" width="16" height="22" rx="5" fill="#FF8FC7" stroke="#C44D87" stroke-width="2"/>
-  <rect x="39" y="57" width="4" height="14" rx="2" fill="#FFFFFF" opacity="0.6"/>
-  <line x1="44" y1="54" x2="44" y2="46" stroke="#C44D87" stroke-width="3"/>
-  <circle cx="84" cy="60" r="8.5" fill="url(#ksBubble)" stroke="#6ABAE8" stroke-width="1.5"/>
-  <circle cx="112" cy="54" r="6.5" fill="url(#ksBubble)" stroke="#6ABAE8" stroke-width="1.5"/>
-  <circle cx="96" cy="45" r="5.5" fill="url(#ksBubble)" stroke="#6ABAE8" stroke-width="1.5"/>
+  <!-- 3D Right Side Depth Plane -->
+  <polygon points="160,82 178,68 178,162 160,176" fill="url(#ks3Side)" stroke="#3D8568" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- 3D Perspective Marble Countertop -->
+  <polygon points="18,82 36,66 180,66 162,82" fill="url(#ks3Top)" stroke="#A8B8B0" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Recessed 3D Stainless Sink Basin -->
+  <polygon points="64,78 72,70 132,70 126,78" fill="#8FD4FF" stroke="#4D8FB8" stroke-width="2"/>
+  <!-- Front Cabinet & Beveled Doors -->
+  <rect x="20" y="82" width="142" height="94" rx="6" fill="url(#ks3Cab)" stroke="#3D8568" stroke-width="3"/>
+  <rect x="30" y="96" width="56" height="68" rx="5" fill="#EEFCF5" stroke="#4E9978" stroke-width="2"/>
+  <rect x="96" y="96" width="56" height="68" rx="5" fill="#EEFCF5" stroke="#4E9978" stroke-width="2"/>
+  <circle cx="78" cy="130" r="4.5" fill="#F2B84B" stroke="#B87E1E" stroke-width="1.5"/>
+  <circle cx="104" cy="130" r="4.5" fill="#F2B84B" stroke="#B87E1E" stroke-width="1.5"/>
+  <!-- Curved Chrome Faucet -->
+  <path d="M100,72 L100,42 Q100,26 116,26 Q128,26 128,42" fill="none" stroke="#6E828F" stroke-width="8.5" stroke-linecap="round"/>
+  <path d="M100,72 L100,42 Q100,26 116,26 Q128,26 128,42" fill="none" stroke="url(#ks3Chrome)" stroke-width="5" stroke-linecap="round"/>
+  <rect x="38" y="50" width="14" height="22" rx="4" fill="#FF8FC7" stroke="#B83B70" stroke-width="2"/>
+  <circle cx="88" cy="56" r="7" fill="#E0F7FF" stroke="#6ABAE8" stroke-width="1.5"/>
+  <circle cx="114" cy="50" r="5.5" fill="#E0F7FF" stroke="#6ABAE8" stroke-width="1.5"/>
 </svg>

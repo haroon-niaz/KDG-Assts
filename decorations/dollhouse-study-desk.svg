@@ -1,34 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
   <defs>
-    <linearGradient id="sdTop" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFB8DC"/>
-      <stop offset="100%" stop-color="#E862A4"/>
-    </linearGradient>
-    <linearGradient id="sdCab" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFE8F2"/>
-      <stop offset="100%" stop-color="#F7B8D4"/>
-    </linearGradient>
+    <linearGradient id="sd3Top" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFD6EB"/><stop offset="100%" stop-color="#F285BA"/></linearGradient>
+    <linearGradient id="sd3Side" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E6A6C4"/><stop offset="100%" stop-color="#C4789C"/></linearGradient>
+    <linearGradient id="sd3Front" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF0F7"/><stop offset="100%" stop-color="#F7C6DD"/></linearGradient>
   </defs>
-  <rect x="28" y="100" width="14" height="76" rx="5" fill="#EB9CB4" stroke="#B85C78" stroke-width="3"/>
-  <rect x="124" y="100" width="48" height="76" rx="8" fill="url(#sdCab)" stroke="#B85C78" stroke-width="3.5"/>
-  <rect x="132" y="110" width="32" height="26" rx="5" fill="#FFFFFF" stroke="#D97C98" stroke-width="2"/>
-  <circle cx="148" cy="123" r="4.5" fill="#FFE066" stroke="#B88312" stroke-width="1.5"/>
-  <rect x="132" y="142" width="32" height="26" rx="5" fill="#FFFFFF" stroke="#D97C98" stroke-width="2"/>
-  <circle cx="148" cy="155" r="4.5" fill="#FFE066" stroke="#B88312" stroke-width="1.5"/>
-  <!-- Desktop with bevel highlight -->
-  <rect x="20" y="90" width="160" height="16" rx="8" fill="url(#sdTop)" stroke="#B8427C" stroke-width="3.5"/>
-  <line x1="28" y1="95" x2="172" y2="95" stroke="#FFFFFF" stroke-width="2.5" opacity="0.6"/>
-  <!-- Notebook -->
-  <rect x="74" y="76" width="46" height="14" rx="3" fill="#FFFFFF" stroke="#7A4DBA" stroke-width="2.5"/>
-  <line x1="97" y1="76" x2="97" y2="90" stroke="#7A4DBA" stroke-width="2"/>
-  <!-- Glowing desk lamp -->
-  <circle cx="62" cy="56" r="18" fill="#FFF59D" opacity="0.45"/>
-  <rect x="34" y="82" width="26" height="8" rx="4" fill="#FFE066" stroke="#B88312" stroke-width="2"/>
-  <path d="M47,82 L40,56 L58,46" fill="none" stroke="#B88312" stroke-width="4" stroke-linecap="round"/>
-  <polygon points="50,38 72,48 58,64 44,52" fill="url(#sdTop)" stroke="#B8427C" stroke-width="2.5"/>
-  <!-- Glossy pencil cup -->
-  <rect x="138" y="64" width="22" height="26" rx="5" fill="#7CCBF5" stroke="#3B87B3" stroke-width="2.5"/>
-  <rect x="142" y="67" width="4" height="18" rx="2" fill="#FFFFFF" opacity="0.5"/>
-  <rect x="142" y="48" width="5" height="18" rx="2" fill="#FFE066"/>
-  <rect x="150" y="50" width="5" height="16" rx="2" fill="#FF7EB6"/>
+  <!-- 3D Desk legs & right drawer side depth -->
+  <rect x="28" y="102" width="12" height="72" rx="4" fill="#C4789C"/>
+  <rect x="44" y="96" width="10" height="66" rx="4" fill="#A65E80"/>
+  <polygon points="164,102 180,90 180,164 164,176" fill="url(#sd3Side)" stroke="#9E4B72" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="116" y="102" width="48" height="74" rx="6" fill="url(#sd3Front)" stroke="#9E4B72" stroke-width="3"/>
+  <rect x="124" y="112" width="32" height="24" rx="4" fill="#FFFFFF" stroke="#D97C98" stroke-width="2"/>
+  <circle cx="140" cy="124" r="4" fill="#FFE066" stroke="#B88312" stroke-width="1.5"/>
+  <rect x="124" y="142" width="32" height="24" rx="4" fill="#FFFFFF" stroke="#D97C98" stroke-width="2"/>
+  <circle cx="140" cy="154" r="4" fill="#FFE066" stroke="#B88312" stroke-width="1.5"/>
+  <!-- 3D Perspective Desktop Surface + Front Edge -->
+  <polygon points="18,92 38,76 184,76 168,92" fill="url(#sd3Top)" stroke="#B8427C" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="18" y="92" width="150" height="12" rx="4" fill="#E862A4" stroke="#9E3668" stroke-width="2.5"/>
+  <!-- Open notebook & glowing lamp sitting on 3D desktop -->
+  <polygon points="74,88 84,78 126,78 118,88" fill="#FFFFFF" stroke="#7A4DBA" stroke-width="2"/>
+  <circle cx="58" cy="54" r="16" fill="#FFF59D" opacity="0.45"/>
+  <ellipse cx="46" cy="84" rx="13" ry="5" fill="#FFE066" stroke="#B88312" stroke-width="2"/>
+  <path d="M46,82 L40,56 L58,46" fill="none" stroke="#B88312" stroke-width="3.5" stroke-linecap="round"/>
+  <polygon points="50,38 70,48 56,62 44,50" fill="#FF7EB6" stroke="#B83B70" stroke-width="2"/>
+  <rect x="142" y="58" width="20" height="24" rx="5" fill="#7CCBF5" stroke="#3B87B3" stroke-width="2"/>
+  <line x1="148" y1="44" x2="148" y2="58" stroke="#FFE066" stroke-width="4" stroke-linecap="round"/>
+  <line x1="156" y1="46" x2="156" y2="58" stroke="#FF7EB6" stroke-width="4" stroke-linecap="round"/>
 </svg>

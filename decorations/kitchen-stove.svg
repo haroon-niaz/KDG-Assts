@@ -1,22 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
   <defs>
-    <linearGradient id="u153_g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F37682"/><stop offset="55%" stop-color="#EF4B5B"/><stop offset="100%" stop-color="#BF3C49"/></linearGradient>
-    <linearGradient id="u153_g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF9EA9"/><stop offset="55%" stop-color="#FF7F8E"/><stop offset="100%" stop-color="#CC6672"/></linearGradient>
-    <linearGradient id="u153_g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE178"/><stop offset="55%" stop-color="#FFD84D"/><stop offset="100%" stop-color="#CCAD3E"/></linearGradient>
-    <linearGradient id="u153_g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B3EAD1"/><stop offset="55%" stop-color="#9BE3C3"/><stop offset="100%" stop-color="#7CB69C"/></linearGradient>
-    <linearGradient id="u153_g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF7E0"/><stop offset="55%" stop-color="#FFF4D6"/><stop offset="100%" stop-color="#CCC3AB"/></linearGradient>
+    <linearGradient id="stFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#D9E4EB"/>
+    </linearGradient>
+    <linearGradient id="stTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B7C8A"/><stop offset="100%" stop-color="#3E4B57"/>
+    </linearGradient>
+    <linearGradient id="stGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A5568"/><stop offset="55%" stop-color="#262D38"/><stop offset="100%" stop-color="#14181F"/>
+    </linearGradient>
+    <linearGradient id="stSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8D6DF"/><stop offset="100%" stop-color="#9EB0BD"/>
+    </linearGradient>
   </defs>
-  <!-- Cooking pot on top of stove -->
-  <rect x="66" y="42" width="68" height="32" rx="8" fill="url(#u153_g0)" stroke="#9E2330" stroke-width="3.5"/>
-  <rect x="58" y="34" width="84" height="12" rx="6" fill="url(#u153_g1)" stroke="#9E2330" stroke-width="3"/>
-  <circle cx="100" cy="28" r="6" fill="url(#u153_g2)" stroke="#9E2330" stroke-width="2.5"/>
-  <!-- Pastel stove & oven body -->
-  <rect x="34" y="74" width="132" height="106" rx="14" fill="url(#u153_g3)" stroke="#2D8A65" stroke-width="4"/>
-  <!-- Oven knobs -->
-  <circle cx="62" cy="92" r="7" fill="#FFFFFF" stroke="#2D8A65" stroke-width="2.5"/>
-  <circle cx="100" cy="92" r="7" fill="#FFFFFF" stroke="#2D8A65" stroke-width="2.5"/>
-  <circle cx="138" cy="92" r="7" fill="#FFFFFF" stroke="#2D8A65" stroke-width="2.5"/>
-  <!-- Oven window -->
-  <rect x="52" y="110" width="96" height="54" rx="10" fill="url(#u153_g4)" stroke="#2D8A65" stroke-width="3.5"/>
-  <line x1="68" y1="118" x2="132" y2="118" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <!-- 3D Perspective Side Depth Plane -->
+  <polygon points="154,68 174,56 174,162 154,176" fill="url(#stSide)" stroke="#758894" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- 3D Perspective Stovetop Surface -->
+  <polygon points="28,68 48,52 174,52 154,68" fill="url(#stTop)" stroke="#2E3842" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Glowing perspective burners -->
+  <ellipse cx="74" cy="60" rx="18" ry="6" fill="#222830" stroke="#FF8533" stroke-width="2"/>
+  <ellipse cx="128" cy="60" rx="18" ry="6" fill="#222830" stroke="#FF8533" stroke-width="2"/>
+  <!-- Front enamel stove cabinet -->
+  <rect x="28" y="68" width="126" height="108" rx="6" fill="url(#stFront)" stroke="#758894" stroke-width="3"/>
+  <!-- Control knob strip -->
+  <rect x="34" y="74" width="114" height="20" rx="4" fill="#EDF3F7" stroke="#BCCAD4" stroke-width="1.5"/>
+  <circle cx="52" cy="84" r="5" fill="#FF6FA8" stroke="#B83B70" stroke-width="1.5"/>
+  <circle cx="72" cy="84" r="5" fill="#FF6FA8" stroke="#B83B70" stroke-width="1.5"/>
+  <circle cx="110" cy="84" r="5" fill="#4FA3F7" stroke="#2F6E9E" stroke-width="1.5"/>
+  <circle cx="130" cy="84" r="5" fill="#4FA3F7" stroke="#2F6E9E" stroke-width="1.5"/>
+  <!-- Chrome oven handle -->
+  <rect x="46" y="102" width="90" height="7" rx="3.5" fill="#9EB0BD" stroke="#5A6E7D" stroke-width="1.5"/>
+  <!-- Dark glass oven door with realistic diagonal reflection -->
+  <rect x="42" y="114" width="98" height="48" rx="6" fill="url(#stGlass)" stroke="#5A6E7D" stroke-width="2.5"/>
+  <polygon points="48,118 76,118 54,158 46,158" fill="#FFFFFF" opacity="0.22"/>
+  <polygon points="84,118 96,118 74,158 62,158" fill="#FFFFFF" opacity="0.14"/>
 </svg>

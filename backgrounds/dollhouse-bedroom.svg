@@ -1,79 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
   <defs>
-    <linearGradient id="bwall" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#E7D6FF"/>
-      <stop offset="60%" stop-color="#F7F0FF"/>
-      <stop offset="100%" stop-color="#DFC8FF"/>
+    <linearGradient id="br3Ceil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2E8FF"/><stop offset="100%" stop-color="#DEC9FF"/>
     </linearGradient>
-    <linearGradient id="bfloor" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#D4A67A"/>
-      <stop offset="28%" stop-color="#ECC7A0"/>
-      <stop offset="100%" stop-color="#D9AC80"/>
+    <linearGradient id="br3Back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5EEFF"/><stop offset="100%" stop-color="#E2CEFF"/>
     </linearGradient>
-    <linearGradient id="bcanopy" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#E3C7FF"/>
-      <stop offset="100%" stop-color="#B98BF0"/>
+    <linearGradient id="br3Left" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C9B0F0"/><stop offset="100%" stop-color="#DFCEFA"/>
     </linearGradient>
-    <linearGradient id="bnight" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#353E85"/>
-      <stop offset="100%" stop-color="#6F7DD1"/>
+    <linearGradient id="br3Right" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DFCEFA"/><stop offset="100%" stop-color="#BEA2EB"/>
     </linearGradient>
-    <linearGradient id="bmoonbeam" x1="0" y1="0" x2="0.4" y2="1">
-      <stop offset="0%" stop-color="#E6ECFF" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#E6ECFF" stop-opacity="0"/>
+    <linearGradient id="br3Floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BD8C5E"/><stop offset="30%" stop-color="#DEB082"/><stop offset="100%" stop-color="#ECC79E"/>
     </linearGradient>
-    <radialGradient id="brug" cx="50%" cy="45%" r="55%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="75%" stop-color="#FFF0F8"/>
-      <stop offset="100%" stop-color="#E4CDF7"/>
+    <linearGradient id="br3Night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D3578"/><stop offset="100%" stop-color="#6B79CC"/>
+    </linearGradient>
+    <radialGradient id="br3Rug" cx="50%" cy="48%" r="54%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="72%" stop-color="#FFF0F8"/><stop offset="100%" stop-color="#D9BEF7"/>
     </radialGradient>
   </defs>
-  <rect x="0" y="0" width="600" height="780" fill="url(#bwall)"/>
-  <!-- Soft striped wallpaper -->
+  <polygon points="0,0 600,0 515,120 85,120" fill="url(#br3Ceil)"/>
+  <polygon points="0,0 85,120 85,730 0,835" fill="url(#br3Left)"/>
+  <polygon points="600,0 515,120 515,730 600,835" fill="url(#br3Right)"/>
+  <rect x="85" y="120" width="430" height="610" fill="url(#br3Back)"/>
+  <!-- Subtle vertical wallpaper stripes on back wall -->
   <g fill="#FFFFFF" opacity="0.28">
-    <rect x="40" y="0" width="40" height="780"/>
-    <rect x="160" y="0" width="40" height="780"/>
-    <rect x="280" y="0" width="40" height="780"/>
-    <rect x="400" y="0" width="40" height="780"/>
-    <rect x="520" y="0" width="40" height="780"/>
+    <rect x="115" y="120" width="34" height="610"/><rect x="195" y="120" width="34" height="610"/>
+    <rect x="275" y="120" width="34" height="610"/><rect x="355" y="120" width="34" height="610"/>
+    <rect x="435" y="120" width="34" height="610"/>
   </g>
-  <!-- Room corner depth shading -->
-  <rect x="0" y="0" width="46" height="780" fill="#7D58A8" opacity="0.12"/>
-  <rect x="554" y="0" width="46" height="780" fill="#7D58A8" opacity="0.12"/>
-  <!-- Warm oak floor with plank lines & baseboard shadow -->
-  <rect x="0" y="780" width="600" height="220" fill="url(#bfloor)"/>
-  <path d="M0,828 L600,828 M0,882 L600,882 M0,936 L600,936" stroke="#C49364" stroke-width="2.5"/>
-  <rect x="0" y="780" width="600" height="26" fill="#5A396B" opacity="0.18"/>
-  <rect x="0" y="766" width="600" height="16" fill="#FFFFFF"/>
-  <!-- 3D plush cloud rug with floor contact shadow -->
-  <ellipse cx="300" cy="894" rx="205" ry="58" fill="#6B427A" opacity="0.16"/>
-  <ellipse cx="300" cy="882" rx="195" ry="56" fill="url(#brug)" stroke="#D9BEF7" stroke-width="5"/>
-  <ellipse cx="210" cy="872" rx="75" ry="38" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="390" cy="872" rx="75" ry="38" fill="#FFFFFF" opacity="0.85"/>
-  <ellipse cx="300" cy="882" rx="145" ry="34" fill="#FFF7FB"/>
-  <!-- Starry arched window + moonlight beam -->
-  <path d="M52,326 L52,184 A68,68 0 0,1 188,184 L188,326 Z" fill="#6B427A" opacity="0.18"/>
-  <path d="M46,320 L46,180 A68,68 0 0,1 182,180 L182,320 Z" fill="url(#bnight)" stroke="#FFFFFF" stroke-width="10"/>
-  <path d="M138,162 A24,24 0 1,1 114,194 A18,18 0 1,0 138,162 Z" fill="#FFE66D"/>
-  <circle cx="88" cy="178" r="4" fill="#FFF9C4"/>
-  <circle cx="102" cy="210" r="3" fill="#FFF9C4"/>
-  <circle cx="146" cy="222" r="4" fill="#FFF9C4"/>
-  <line x1="114" y1="112" x2="114" y2="320" stroke="#FFFFFF" stroke-width="6"/>
-  <line x1="46" y1="224" x2="182" y2="224" stroke="#FFFFFF" stroke-width="6"/>
-  <polygon points="46,324 182,324 310,870 70,870" fill="url(#bmoonbeam)"/>
-  <!-- Velvet shaded canopy swag -->
-  <path d="M0,10 L600,10 L600,118 Q450,166 300,106 Q150,166 0,118 Z" fill="#6B427A" opacity="0.18"/>
-  <path d="M0,0 L600,0 L600,108 Q450,156 300,96 Q150,156 0,108 Z" fill="url(#bcanopy)" stroke="#9B6ED4" stroke-width="4"/>
-  <path d="M0,96 Q150,144 300,84 Q450,144 600,96" fill="none" stroke="#FFE066" stroke-width="4.5"/>
-  <!-- Glowing gold stars -->
-  <line x1="150" y1="120" x2="150" y2="176" stroke="#E0A52B" stroke-width="2.5"/>
-  <polygon points="150,162 155,174 168,174 158,182 162,194 150,186 138,194 142,182 132,174 145,174" fill="#FFE675" stroke="#C99214" stroke-width="2"/>
-  <line x1="450" y1="120" x2="450" y2="168" stroke="#E0A52B" stroke-width="2.5"/>
-  <polygon points="450,154 455,166 468,166 458,174 462,186 450,178 438,186 442,174 432,166 445,166" fill="#FFE675" stroke="#C99214" stroke-width="2"/>
-  <!-- Framed rainbow art with drop shadow -->
-  <rect x="430" y="206" width="124" height="114" rx="14" fill="#6B427A" opacity="0.18"/>
-  <rect x="424" y="198" width="124" height="114" rx="14" fill="#FFFFFF" stroke="#FFB0D6" stroke-width="6"/>
-  <path d="M446,282 A40,40 0 0,1 526,282" fill="none" stroke="#FF7EB6" stroke-width="9" stroke-linecap="round"/>
-  <path d="M456,282 A30,30 0 0,1 516,282" fill="none" stroke="#FFD84D" stroke-width="8" stroke-linecap="round"/>
-  <path d="M466,282 A20,20 0 0,1 506,282" fill="none" stroke="#7CCBF5" stroke-width="8" stroke-linecap="round"/>
+  <!-- Perspective honey-oak floor -->
+  <polygon points="85,730 515,730 600,835 600,1000 0,1000 0,835" fill="url(#br3Floor)"/>
+  <g stroke="#9E6E42" stroke-width="2" opacity="0.5">
+    <line x1="156" y1="730" x2="40" y2="1000"/><line x1="228" y1="730" x2="180" y2="1000"/>
+    <line x1="300" y1="730" x2="300" y2="1000"/><line x1="372" y1="730" x2="420" y2="1000"/>
+    <line x1="444" y1="730" x2="560" y2="1000"/>
+    <line x1="56" y1="768" x2="544" y2="768"/><line x1="24" y1="812" x2="576" y2="812"/>
+    <line x1="0" y1="870" x2="600" y2="870"/><line x1="0" y1="940" x2="600" y2="940"/>
+  </g>
+  <polygon points="85,730 515,730 538,766 62,766" fill="#4A2E6B" opacity="0.2"/>
+  <polygon points="0,818 85,716 85,732 0,838" fill="#FFFFFF"/>
+  <rect x="85" y="716" width="430" height="16" fill="#FFFFFF"/>
+  <polygon points="600,818 515,716 515,732 600,838" fill="#F5EEFF"/>
+  <!-- Recessed 3D arched starry window -->
+  <path d="M124,412 L124,258 A64,64 0 0,1 252,258 L252,412 Z" fill="#B69CE0"/>
+  <path d="M134,406 L134,262 A54,54 0 0,1 242,262 L242,406 Z" fill="url(#br3Night)" stroke="#FFFFFF" stroke-width="9"/>
+  <path d="M208,248 A20,20 0 1,1 186,276 A15,15 0 1,0 208,248 Z" fill="#FFE66D"/>
+  <circle cx="164" cy="264" r="3.5" fill="#FFF9C4"/><circle cx="216" cy="296" r="3.5" fill="#FFF9C4"/>
+  <line x1="188" y1="208" x2="188" y2="406" stroke="#FFFFFF" stroke-width="5"/>
+  <line x1="134" y1="312" x2="242" y2="312" stroke="#FFFFFF" stroke-width="5"/>
+  <rect x="116" y="406" width="144" height="14" rx="5" fill="#FFFFFF"/>
+  <!-- 3D Canopy drapes across back wall top -->
+  <path d="M85,120 L515,120 L515,176 Q405,216 300,168 Q195,216 85,176 Z" fill="#C9A0FF" stroke="#9B6ED4" stroke-width="3.5"/>
+  <path d="M85,168 Q195,208 300,160 Q405,208 515,168" fill="none" stroke="#FFE675" stroke-width="4"/>
+  <!-- Framed rainbow art on back-right -->
+  <rect x="342" y="250" width="122" height="114" rx="14" fill="#6B427A" opacity="0.18"/>
+  <rect x="334" y="242" width="122" height="114" rx="14" fill="#FFFFFF" stroke="#FFB0D6" stroke-width="6"/>
+  <path d="M356,324 A38,38 0 0,1 432,324" fill="none" stroke="#FF7EB6" stroke-width="9" stroke-linecap="round"/>
+  <path d="M366,324 A28,28 0 0,1 422,324" fill="none" stroke="#FFD84D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M376,324 A18,18 0 0,1 412,324" fill="none" stroke="#7CCBF5" stroke-width="8" stroke-linecap="round"/>
+  <!-- 3D plush cloud rug -->
+  <ellipse cx="300" cy="886" rx="205" ry="56" fill="#4A2E6B" opacity="0.18"/>
+  <ellipse cx="300" cy="874" rx="196" ry="54" fill="url(#br3Rug)" stroke="#D9BEF7" stroke-width="5"/>
 </svg>
