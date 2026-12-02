@@ -1,5 +1,5 @@
 {
-    "version":  41,
+    "version":  42,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -7568,38 +7568,62 @@
                             "id":  "toy-rocket-ship",
                             "name":  "Toy rocket",
                             "file":  "decorations/toy-rocket-ship.svg"
+                        },
+                        {
+                            "id":  "garden-mango-tree",
+                            "name":  "Mango tree",
+                            "file":  "decorations/garden-mango-tree.svg",
+                            "defaultColor":  "#46B83B"
+                        },
+                        {
+                            "id":  "garden-apple-tree",
+                            "name":  "Apple tree",
+                            "file":  "decorations/garden-apple-tree.svg",
+                            "defaultColor":  "#E62E2E"
+                        },
+                        {
+                            "id":  "garden-cherry-blossom-tree",
+                            "name":  "Cherry blossom tree",
+                            "file":  "decorations/garden-cherry-blossom-tree.svg",
+                            "defaultColor":  "#FF8AC2"
+                        },
+                        {
+                            "id":  "garden-sunflower-patch",
+                            "name":  "Sunflower patch",
+                            "file":  "decorations/garden-sunflower-patch.svg",
+                            "defaultColor":  "#FFBE0B"
+                        },
+                        {
+                            "id":  "garden-rose-bush",
+                            "name":  "Rose bush",
+                            "file":  "decorations/garden-rose-bush.svg",
+                            "defaultColor":  "#E82C5E"
+                        },
+                        {
+                            "id":  "garden-solar-lamp",
+                            "name":  "Solar garden lamp",
+                            "file":  "decorations/garden-solar-lamp.svg",
+                            "defaultColor":  "#38BDF8"
+                        },
+                        {
+                            "id":  "garden-fountain",
+                            "name":  "Garden fountain",
+                            "file":  "decorations/garden-fountain.svg",
+                            "defaultColor":  "#38BDF8"
+                        },
+                        {
+                            "id":  "indoor-fiddle-leaf-tree",
+                            "name":  "Fiddle-leaf tree",
+                            "file":  "decorations/indoor-fiddle-leaf-tree.svg",
+                            "defaultColor":  "#46B83B"
                         }
                     ],
     "whatsNew":  {
-                     "title":  "3D Perspective Dream House!",
-                     "say":  "Wow! Your Dream House rooms and furniture now have real 3D perspective depth!",
-                     "items":  [
-                                   "tower-princess-gown",
-                                   "frost-palace-gown",
-                                   "midnight-carriage-gown",
-                                   "apple-cottage-gown",
-                                   "golden-sun-tiara",
-                                   "crystal-snowflake-tiara"
-                               ],
-                     "backgrounds":  [
-                                         "grocery-supermarket",
-                                         "wonderland-toy-shop",
-                                         "sunny-jungle-clearing",
-                                         "ice-cream-parlor"
-                                     ],
-                     "challenges":  [
-                                        "little-chef",
-                                        "blue-day",
-                                        "green-day",
-                                        "pink-day",
-                                        "purple-day"
-                                    ],
-                     "habits":  [
-                                    "tidy-toys",
-                                    "pack-school-bag",
-                                    "sharing-friends",
-                                    "doctor-visit"
-                                ]
+                     "title":  "Lush Garden Trees \u0026 Mega House Shop!",
+                     "notes":  [
+                                   "8 new 2.5D plants, fruit trees, cherry blossom, rose bush, solar lamp \u0026 fountain!",
+                                   "Expanded Dream House Shop with 3+ items in every category for every room!"
+                               ]
                  },
     "sets":  [
                  {

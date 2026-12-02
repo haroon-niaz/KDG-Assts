@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#3B2314" stop-opacity="0.28"/><stop offset="100%" stop-color="#3B2314" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pot" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#F7EDE2"/><stop offset="55%" stop-color="#E3CFC0"/><stop offset="100%" stop-color="#C2A590"/></linearGradient>
+    <linearGradient id="lf1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7AE55B"/><stop offset="100%" stop-color="#2A8A31"/></linearGradient>
+    <linearGradient id="lf2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#52C443"/><stop offset="100%" stop-color="#1E6B24"/></linearGradient>
+  </defs>
+  <ellipse cx="100" cy="186" rx="38" ry="9" fill="url(#sh)"/>
+  <!-- Ceramic pot -->
+  <polygon points="70,136 130,136 122,184 78,184" fill="url(#pot)"/>
+  <ellipse cx="100" cy="136" rx="30" ry="7" fill="#6D452B"/>
+  <rect x="66" y="130" width="68" height="10" rx="5" fill="#FFF7F0" stroke="#D1B7A3" stroke-width="2"/>
+  <!-- Slender woody stem -->
+  <path d="M100,136 Q98,98 100,52" stroke="#7A4A28" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M100,104 L76,88 M100,92 L124,78 M100,72 L78,56" stroke="#7A4A28" stroke-width="4" stroke-linecap="round"/>
+  <!-- Big glossy fiddle-leaf blades -->
+  <ellipse cx="64" cy="96" rx="22" ry="15" fill="url(#lf2)" transform="rotate(-24 64 96)"/>
+  <ellipse cx="136" cy="92" rx="22" ry="15" fill="url(#lf2)" transform="rotate(24 136 92)"/>
+  <ellipse cx="70" cy="62" rx="24" ry="16" fill="url(#lf1)" transform="rotate(-30 70 62)"/>
+  <ellipse cx="130" cy="60" rx="24" ry="16" fill="url(#lf1)" transform="rotate(30 130 60)"/>
+  <ellipse cx="100" cy="40" rx="18" ry="26" fill="url(#lf1)"/>
+  <ellipse cx="100" cy="84" rx="20" ry="16" fill="url(#lf1)"/>
+  <!-- Leaf veins -->
+  <path d="M100,24 L100,56 M60,56 L82,68 M140,54 L118,66" stroke="#B7F59E" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#1E3A1E" stop-opacity="0.32"/><stop offset="100%" stop-color="#1E3A1E" stop-opacity="0"/></radialGradient>
+    <radialGradient id="bHi" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#6DD952"/><stop offset="55%" stop-color="#329932"/><stop offset="100%" stop-color="#1B6121"/></radialGradient>
+    <radialGradient id="bDk" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#43AD3E"/><stop offset="60%" stop-color="#227327"/><stop offset="100%" stop-color="#144719"/></radialGradient>
+    <radialGradient id="rRed" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FF94B2"/><stop offset="50%" stop-color="#E82C5E"/><stop offset="100%" stop-color="#9E1138"/></radialGradient>
+    <radialGradient id="rPnk" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFE0EC"/><stop offset="50%" stop-color="#FF6BA3"/><stop offset="100%" stop-color="#C9346E"/></radialGradient>
+  </defs>
+  <ellipse cx="100" cy="180" rx="68" ry="13" fill="url(#sh)"/>
+  <!-- Lush rounded bush -->
+  <circle cx="52" cy="142" r="34" fill="url(#bDk)"/>
+  <circle cx="148" cy="142" r="34" fill="url(#bDk)"/>
+  <circle cx="100" cy="146" r="42" fill="url(#bDk)"/>
+  <circle cx="68" cy="116" r="36" fill="url(#bHi)"/>
+  <circle cx="132" cy="116" r="36" fill="url(#bHi)"/>
+  <circle cx="100" cy="96" r="38" fill="url(#bHi)"/>
+  <circle cx="100" cy="134" r="38" fill="url(#bHi)"/>
+  <!-- Roses -->
+  <g><circle cx="66" cy="116" r="13" fill="url(#rRed)"/><path d="M60,116 Q66,108 72,116 Q66,122 62,116" fill="none" stroke="#FFD6E4" stroke-width="2.2" stroke-linecap="round"/></g>
+  <g><circle cx="102" cy="88" r="14" fill="url(#rPnk)"/><path d="M96,88 Q102,80 108,88 Q102,94 98,88" fill="none" stroke="#FFF0F6" stroke-width="2.2" stroke-linecap="round"/></g>
+  <g><circle cx="136" cy="114" r="13" fill="url(#rRed)"/><path d="M130,114 Q136,106 142,114 Q136,120 132,114" fill="none" stroke="#FFD6E4" stroke-width="2.2" stroke-linecap="round"/></g>
+  <g><circle cx="92" cy="138" r="13.5" fill="url(#rRed)"/><path d="M86,138 Q92,130 98,138 Q92,144 88,138" fill="none" stroke="#FFD6E4" stroke-width="2.2" stroke-linecap="round"/></g>
+  <g><circle cx="128" cy="148" r="12" fill="url(#rPnk)"/><path d="M123,148 Q128,141 133,148" fill="none" stroke="#FFF0F6" stroke-width="2" stroke-linecap="round"/></g>
+  <g><circle cx="52" cy="148" r="11.5" fill="url(#rPnk)"/><path d="M47,148 Q52,142 57,148" fill="none" stroke="#FFF0F6" stroke-width="2" stroke-linecap="round"/></g>
+</svg>

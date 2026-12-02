@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#1E3A1E" stop-opacity="0.32"/><stop offset="100%" stop-color="#1E3A1E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="trunk" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#A86B3C"/><stop offset="55%" stop-color="#7D4A26"/><stop offset="100%" stop-color="#532E14"/></linearGradient>
+    <radialGradient id="leafHi" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#7BE356"/><stop offset="55%" stop-color="#3BA836"/><stop offset="100%" stop-color="#1F6D25"/></radialGradient>
+    <radialGradient id="leafDk" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#4EC240"/><stop offset="60%" stop-color="#27822A"/><stop offset="100%" stop-color="#17521C"/></radialGradient>
+    <radialGradient id="mango" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFF078"/><stop offset="55%" stop-color="#FFB319"/><stop offset="100%" stop-color="#E85D04"/></radialGradient>
+  </defs>
+  <ellipse cx="100" cy="184" rx="52" ry="12" fill="url(#sh)"/>
+  <!-- Trunk & roots -->
+  <path d="M88,108 Q90,148 76,182 Q100,188 124,182 Q110,148 112,108 Z" fill="url(#trunk)"/>
+  <path d="M96,112 L72,88 M104,112 L128,90" stroke="#6E3E1D" stroke-width="8" stroke-linecap="round"/>
+  <!-- Back canopy -->
+  <circle cx="62" cy="88" r="34" fill="url(#leafDk)"/>
+  <circle cx="138" cy="88" r="34" fill="url(#leafDk)"/>
+  <circle cx="100" cy="100" r="38" fill="url(#leafDk)"/>
+  <!-- Front sunlit canopy -->
+  <circle cx="72" cy="68" r="35" fill="url(#leafHi)"/>
+  <circle cx="128" cy="68" r="35" fill="url(#leafHi)"/>
+  <circle cx="100" cy="52" r="38" fill="url(#leafHi)"/>
+  <circle cx="100" cy="78" r="34" fill="url(#leafHi)"/>
+  <!-- Golden mangoes -->
+  <g><path d="M70,74 C64,74 60,82 62,90 C64,97 73,98 76,92 C79,86 76,74 70,74 Z" fill="url(#mango)"/><ellipse cx="67" cy="80" rx="2.5" ry="4" fill="#FFFBE0" opacity="0.7"/></g>
+  <g><path d="M126,64 C120,64 116,72 118,80 C120,87 129,88 132,82 C135,76 132,64 126,64 Z" fill="url(#mango)"/><ellipse cx="123" cy="70" rx="2.5" ry="4" fill="#FFFBE0" opacity="0.7"/></g>
+  <g><path d="M102,84 C96,84 92,92 94,100 C96,107 105,108 108,102 C111,96 108,84 102,84 Z" fill="url(#mango)"/><ellipse cx="99" cy="90" rx="2.5" ry="4" fill="#FFFBE0" opacity="0.7"/></g>
+  <g><path d="M92,42 C86,42 82,50 84,58 C86,65 95,66 98,60 C101,54 98,42 92,42 Z" fill="url(#mango)"/><ellipse cx="89" cy="48" rx="2" ry="3.5" fill="#FFFBE0" opacity="0.7"/></g>
+  <g><path d="M138,94 C132,94 129,101 131,108 C133,114 141,115 144,109 C146,104 144,94 138,94 Z" fill="url(#mango)"/><ellipse cx="135" cy="99" rx="2" ry="3.5" fill="#FFFBE0" opacity="0.7"/></g>
+  <!-- Grass tufts -->
+  <path d="M70,182 Q75,170 80,182 Q84,173 88,182" fill="#46B83B"/>
+  <path d="M112,182 Q117,171 122,182 Q126,174 130,182" fill="#46B83B"/>
+</svg>

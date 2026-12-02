@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#1E3A1E" stop-opacity="0.32"/><stop offset="100%" stop-color="#1E3A1E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tr" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#9E6238"/><stop offset="55%" stop-color="#724120"/><stop offset="100%" stop-color="#4A2811"/></linearGradient>
+    <radialGradient id="c1" cx="35%" cy="28%" r="70%"><stop offset="0%" stop-color="#8CE861"/><stop offset="55%" stop-color="#45B53B"/><stop offset="100%" stop-color="#227528"/></radialGradient>
+    <radialGradient id="c2" cx="35%" cy="28%" r="70%"><stop offset="0%" stop-color="#58C449"/><stop offset="60%" stop-color="#2A872D"/><stop offset="100%" stop-color="#18541E"/></radialGradient>
+    <radialGradient id="ap" cx="32%" cy="28%" r="70%"><stop offset="0%" stop-color="#FF8A8A"/><stop offset="45%" stop-color="#E62E2E"/><stop offset="100%" stop-color="#991414"/></radialGradient>
+  </defs>
+  <ellipse cx="100" cy="184" rx="50" ry="11" fill="url(#sh)"/>
+  <path d="M89,106 Q91,148 79,182 Q100,187 121,182 Q109,148 111,106 Z" fill="url(#tr)"/>
+  <circle cx="58" cy="92" r="32" fill="url(#c2)"/>
+  <circle cx="142" cy="92" r="32" fill="url(#c2)"/>
+  <circle cx="100" cy="102" r="36" fill="url(#c2)"/>
+  <circle cx="68" cy="70" r="34" fill="url(#c1)"/>
+  <circle cx="132" cy="70" r="34" fill="url(#c1)"/>
+  <circle cx="100" cy="48" r="37" fill="url(#c1)"/>
+  <circle cx="100" cy="78" r="33" fill="url(#c1)"/>
+  <!-- Shiny red apples -->
+  <g><circle cx="72" cy="76" r="10" fill="url(#ap)"/><ellipse cx="69" cy="72" rx="3" ry="2" fill="#FFF" opacity="0.65"/><path d="M72,66 Q75,61 79,63" stroke="#2D7A22" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+  <g><circle cx="124" cy="64" r="10" fill="url(#ap)"/><ellipse cx="121" cy="60" rx="3" ry="2" fill="#FFF" opacity="0.65"/><path d="M124,54 Q127,49 131,51" stroke="#2D7A22" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+  <g><circle cx="102" cy="92" r="10" fill="url(#ap)"/><ellipse cx="99" cy="88" rx="3" ry="2" fill="#FFF" opacity="0.65"/><path d="M102,82 Q105,77 109,79" stroke="#2D7A22" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+  <g><circle cx="96" cy="46" r="9.5" fill="url(#ap)"/><ellipse cx="93" cy="42" rx="2.8" ry="1.8" fill="#FFF" opacity="0.65"/></g>
+  <g><circle cx="136" cy="96" r="9.5" fill="url(#ap)"/><ellipse cx="133" cy="92" rx="2.8" ry="1.8" fill="#FFF" opacity="0.65"/></g>
+  <g><circle cx="62" cy="102" r="9" fill="url(#ap)"/><ellipse cx="59" cy="98" rx="2.5" ry="1.8" fill="#FFF" opacity="0.65"/></g>
+  <!-- Fallen apple -->
+  <circle cx="128" cy="180" r="7" fill="url(#ap)"/><ellipse cx="126" cy="177" rx="2" ry="1.4" fill="#FFF" opacity="0.6"/>
+</svg>

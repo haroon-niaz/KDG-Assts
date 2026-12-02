@@ -1,5 +1,5 @@
 {
-    "version":  2,
+    "version":  3,
     "houseShop":  [
                       {
                           "id":  "inv-mixer",
@@ -234,7 +234,7 @@
                           "powerCost":  4,
                           "isElectric":  true,
                           "kind":  "highPower",
-                          "lesson":  "Careful! This cheap lamp uses LOTS of electricity â€” 4 coins every day if left on!",
+                          "lesson":  "Careful! This cheap lamp uses LOTS of electricity Ã¢â‚¬â€ 4 coins every day if left on!",
                           "rooms":  [
                                         "living",
                                         "bedroom",
@@ -264,7 +264,7 @@
                           "powerCost":  5,
                           "isElectric":  true,
                           "kind":  "highPower",
-                          "lesson":  "High power stove! Uses 5 coins of energy if left on â€” remember to switch it off!",
+                          "lesson":  "High power stove! Uses 5 coins of energy if left on Ã¢â‚¬â€ remember to switch it off!",
                           "rooms":  [
                                         "kitchen"
                                     ]
@@ -308,7 +308,7 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "fun",
-                          "lesson":  "Party time! Balloons are fun spending â€” they earn 0 coins.",
+                          "lesson":  "Party time! Balloons are fun spending Ã¢â‚¬â€ they earn 0 coins.",
                           "rooms":  [
                                         "living",
                                         "bedroom",
@@ -325,6 +325,508 @@
                           "isElectric":  false,
                           "kind":  "fun",
                           "lesson":  "Yummy treat! Treats are fun once in a while, and earn 0 coins.",
+                          "rooms":  [
+                                        "kitchen",
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "inv-mango-tree",
+                          "name":  "Mango tree",
+                          "file":  "decorations/garden-mango-tree.svg",
+                          "price":  14,
+                          "dailyIncome":  4,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Sweet investment! Your mango tree grows 4 coins every morning!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "inv-apple-tree",
+                          "name":  "Apple tree",
+                          "file":  "decorations/garden-apple-tree.svg",
+                          "price":  14,
+                          "dailyIncome":  4,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Yummy harvest! Your apple tree earns 4 coins every morning!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "inv-blender",
+                          "name":  "Smoothie maker",
+                          "file":  "decorations/kitchen-blender.svg",
+                          "price":  12,
+                          "dailyIncome":  4,
+                          "powerCost":  1,
+                          "isElectric":  true,
+                          "kind":  "invest",
+                          "lesson":  "Healthy business! Making smoothies earns 4 coins every morning!",
+                          "rooms":  [
+                                        "kitchen"
+                                    ]
+                      },
+                      {
+                          "id":  "inv-easel",
+                          "name":  "Painting easel",
+                          "file":  "decorations/easel-board.svg",
+                          "price":  13,
+                          "dailyIncome":  4,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Creative investment! Painting art earns 4 coins every morning!",
+                          "rooms":  [
+                                        "living",
+                                        "study",
+                                        "bedroom"
+                                    ]
+                      },
+                      {
+                          "id":  "inv-globe",
+                          "name":  "World globe",
+                          "file":  "decorations/globe.svg",
+                          "price":  11,
+                          "dailyIncome":  3,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Explore the world! Learning geography earns 3 coins every morning!",
+                          "rooms":  [
+                                        "living",
+                                        "study"
+                                    ]
+                      },
+                      {
+                          "id":  "inv-art-table",
+                          "name":  "Craft table",
+                          "file":  "decorations/school-art-table.svg",
+                          "price":  15,
+                          "dailyIncome":  4,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Smart crafts! Making cool projects earns 4 coins every morning!",
+                          "rooms":  [
+                                        "study",
+                                        "living"
+                                    ]
+                      },
+                      {
+                          "id":  "eco-fiddle-tree",
+                          "name":  "Fiddle-leaf tree",
+                          "file":  "decorations/indoor-fiddle-leaf-tree.svg",
+                          "price":  11,
+                          "dailyIncome":  2,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Fresh indoor air! Tall green trees cool your room and earn 2 coins!",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom",
+                                        "study"
+                                    ]
+                      },
+                      {
+                          "id":  "eco-cherry-tree",
+                          "name":  "Cherry blossom",
+                          "file":  "decorations/garden-cherry-blossom-tree.svg",
+                          "price":  14,
+                          "dailyIncome":  2,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Nature beauty! Trees make clean oxygen and earn 2 eco coins!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "eco-sunflowers",
+                          "name":  "Sunflower patch",
+                          "file":  "decorations/garden-sunflower-patch.svg",
+                          "price":  9,
+                          "dailyIncome":  2,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Sunny eco garden! Sunflowers help bees and earn 2 coins!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "eco-solar-lamp",
+                          "name":  "Solar lamp",
+                          "file":  "decorations/garden-solar-lamp.svg",
+                          "price":  12,
+                          "dailyIncome":  1,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Free sun power! Solar lamps shine bright with ZERO electric bill!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "eco-hanging-plant",
+                          "name":  "Hanging plant",
+                          "file":  "decorations/indoor-hanging-plant.svg",
+                          "price":  8,
+                          "dailyIncome":  1,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Green saver! Hanging plants keep the air fresh and earn 1 coin!",
+                          "rooms":  [
+                                        "kitchen",
+                                        "living",
+                                        "bedroom"
+                                    ]
+                      },
+                      {
+                          "id":  "eco-cactus",
+                          "name":  "Mini cactus",
+                          "file":  "decorations/indoor-cactus-plant.svg",
+                          "price":  7,
+                          "dailyIncome":  1,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Water saver! Cactus plants need tiny water and earn 1 coin!",
+                          "rooms":  [
+                                        "kitchen",
+                                        "study",
+                                        "bedroom"
+                                    ]
+                      },
+                      {
+                          "id":  "eco-bamboo",
+                          "name":  "Bamboo grove",
+                          "file":  "decorations/jungle-bamboo-clump.svg",
+                          "price":  10,
+                          "dailyIncome":  2,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Fast-growing green! Bamboo cleans the air and earns 2 coins!",
+                          "rooms":  [
+                                        "garden",
+                                        "living"
+                                    ]
+                      },
+                      {
+                          "id":  "eco-flower-plant",
+                          "name":  "Window flowers",
+                          "file":  "decorations/dollhouse-flower-plant.svg",
+                          "price":  8,
+                          "dailyIncome":  1,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Happy blooms! Potted flowers brighten your home and earn 1 coin!",
+                          "rooms":  [
+                                        "kitchen",
+                                        "living",
+                                        "bedroom"
+                                    ]
+                      },
+                      {
+                          "id":  "home-princess-bed",
+                          "name":  "Princess bed",
+                          "file":  "decorations/princess-bed.svg",
+                          "price":  14,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Royal dreams! A cozy princess bed makes bedtime special!",
+                          "rooms":  [
+                                        "bedroom"
+                                    ]
+                      },
+                      {
+                          "id":  "home-vanity",
+                          "name":  "Vanity mirror",
+                          "file":  "decorations/vanity-mirror.svg",
+                          "price":  11,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Looking great! A tidy vanity keeps your bedroom organized!",
+                          "rooms":  [
+                                        "bedroom"
+                                    ]
+                      },
+                      {
+                          "id":  "home-window-bench",
+                          "name":  "Window bench",
+                          "file":  "decorations/dollhouse-window-bench.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Cozy corner! A sunny window seat is great for reading!",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom",
+                                        "study"
+                                    ]
+                      },
+                      {
+                          "id":  "home-pantry",
+                          "name":  "Kitchen pantry",
+                          "file":  "decorations/kitchen-pantry-shelf.svg",
+                          "price":  11,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Neat kitchen! A tidy pantry keeps healthy snacks ready!",
+                          "rooms":  [
+                                        "kitchen"
+                                    ]
+                      },
+                      {
+                          "id":  "home-teapot",
+                          "name":  "Tea set",
+                          "file":  "decorations/kitchen-teapot-set.svg",
+                          "price":  8,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Warm hospitality! Share a cozy cup of tea with family!",
+                          "rooms":  [
+                                        "kitchen",
+                                        "living"
+                                    ]
+                      },
+                      {
+                          "id":  "home-whiteboard",
+                          "name":  "Study board",
+                          "file":  "decorations/school-whiteboard.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Great ideas! Write your goals and drawings on your study board!",
+                          "rooms":  [
+                                        "study"
+                                    ]
+                      },
+                      {
+                          "id":  "home-cat-clock",
+                          "name":  "Cat wall clock",
+                          "file":  "decorations/dollhouse-cat-clock.svg",
+                          "price":  8,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Right on time! Knowing the time helps you finish chores!",
+                          "rooms":  [
+                                        "study",
+                                        "living",
+                                        "bedroom"
+                                    ]
+                      },
+                      {
+                          "id":  "home-garden-bench",
+                          "name":  "Garden bench",
+                          "file":  "decorations/bench.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Peaceful rest! Sit outside and enjoy the fresh garden breeze!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "home-fountain",
+                          "name":  "Garden fountain",
+                          "file":  "decorations/garden-fountain.svg",
+                          "price":  14,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Splashy calm! Birds love drinking from your garden fountain!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "home-rose-bush",
+                          "name":  "Rose bush",
+                          "file":  "decorations/garden-rose-bush.svg",
+                          "price":  9,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Smells lovely! Blooming roses make your garden colorful!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "home-hibiscus",
+                          "name":  "Hibiscus bush",
+                          "file":  "decorations/jungle-hibiscus-bush.svg",
+                          "price":  9,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Tropical flowers! Butterflies love bright hibiscus blossoms!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "home-garden-tree",
+                          "name":  "Shade tree",
+                          "file":  "decorations/tree.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Cool shade! Big trees keep your garden comfortable on sunny days!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "fun-train",
+                          "name":  "Toy train",
+                          "file":  "decorations/toy-train-set.svg",
+                          "price":  11,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Choo choo! Toy trains are super fun treats, earning 0 coins.",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom",
+                                        "study"
+                                    ]
+                      },
+                      {
+                          "id":  "fun-block-castle",
+                          "name":  "Block castle",
+                          "file":  "decorations/toy-block-castle.svg",
+                          "price":  9,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Fun building! Toy blocks are playful treats, earning 0 coins.",
+                          "rooms":  [
+                                        "study",
+                                        "bedroom",
+                                        "living"
+                                    ]
+                      },
+                      {
+                          "id":  "fun-rocking-horse",
+                          "name":  "Rocking horse",
+                          "file":  "decorations/toy-rocking-horse.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Yeehaw! Fun toys make us giggle, and earn 0 coins.",
+                          "rooms":  [
+                                        "bedroom",
+                                        "living"
+                                    ]
+                      },
+                      {
+                          "id":  "fun-cupcake-stand",
+                          "name":  "Cupcake stand",
+                          "file":  "decorations/cupcake-stand.svg",
+                          "price":  9,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Sweet treat! Cupcakes are yummy fun spending, earning 0 coins.",
+                          "rooms":  [
+                                        "kitchen",
+                                        "living"
+                                    ]
+                      },
+                      {
+                          "id":  "fun-birthday-cake",
+                          "name":  "Birthday cake",
+                          "file":  "decorations/birthday-cake.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Happy celebration! Party cakes are fun treats, earning 0 coins.",
+                          "rooms":  [
+                                        "kitchen",
+                                        "living"
+                                    ]
+                      },
+                      {
+                          "id":  "fun-pancakes",
+                          "name":  "Pancake stack",
+                          "file":  "decorations/kitchen-pancake-stack.svg",
+                          "price":  7,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Yummy breakfast treat! Fun treats earn 0 coins.",
+                          "rooms":  [
+                                        "kitchen"
+                                    ]
+                      },
+                      {
+                          "id":  "fun-garden-swing",
+                          "name":  "Garden swing",
+                          "file":  "decorations/swing.svg",
+                          "price":  11,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Wheee! Swinging high is super fun, earning 0 coins.",
+                          "rooms":  [
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "fun-milkshake",
+                          "name":  "Berry milkshake",
+                          "file":  "decorations/icecream-milkshake.svg",
+                          "price":  7,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Cool sip! Milkshakes are sweet fun treats, earning 0 coins.",
                           "rooms":  [
                                         "kitchen",
                                         "garden"

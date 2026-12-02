@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#1E293B" stop-opacity="0.32"/><stop offset="100%" stop-color="#1E293B" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pole" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#5B6E82"/><stop offset="50%" stop-color="#334155"/><stop offset="100%" stop-color="#1E293B"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFBE0"/><stop offset="55%" stop-color="#FFE066"/><stop offset="100%" stop-color="#FF9F1C" stop-opacity="0.2"/></radialGradient>
+    <linearGradient id="solar" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#1D4ED8"/></linearGradient>
+  </defs>
+  <ellipse cx="100" cy="186" rx="34" ry="8" fill="url(#sh)"/>
+  <!-- Warm lantern aura -->
+  <circle cx="100" cy="70" r="44" fill="url(#glow)" opacity="0.55"/>
+  <!-- Base & Post -->
+  <ellipse cx="100" cy="182" rx="22" ry="7" fill="url(#pole)"/>
+  <rect x="93" y="96" width="14" height="84" rx="4" fill="url(#pole)"/>
+  <ellipse cx="100" cy="96" rx="18" ry="5" fill="#475569"/>
+  <!-- Lantern glass body -->
+  <polygon points="78,52 122,52 115,94 85,94" fill="#FFF7C2" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="72" rx="12" ry="14" fill="#FFFDF0"/>
+  <!-- Cap + Solar Panel -->
+  <polygon points="70,52 130,52 118,34 82,34" fill="#334155"/>
+  <polygon points="84,36 116,36 122,48 78,48" fill="url(#solar)"/>
+  <line x1="100" y1="36" x2="100" y2="48" stroke="#BAE6FD" stroke-width="1.5"/>
+  <line x1="81" y1="42" x2="119" y2="42" stroke="#BAE6FD" stroke-width="1.5"/>
+  <circle cx="100" cy="30" r="6" fill="#475569"/>
+  <!-- Little eco leaf on base -->
+  <ellipse cx="116" cy="176" rx="10" ry="5" fill="#3DBE4B" transform="rotate(-20 116 176)"/>
+</svg>
