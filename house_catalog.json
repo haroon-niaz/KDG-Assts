@@ -1,5 +1,5 @@
 {
-    "version":  1,
+    "version":  2,
     "houseShop":  [
                       {
                           "id":  "inv-mixer",
@@ -10,7 +10,10 @@
                           "powerCost":  1,
                           "isElectric":  true,
                           "kind":  "invest",
-                          "lesson":  "Smart investment! Baking cupcakes earns 5 coins every morning!"
+                          "lesson":  "Smart investment! Baking cupcakes earns 5 coins every morning!",
+                          "rooms":  [
+                                        "kitchen"
+                                    ]
                       },
                       {
                           "id":  "inv-icecream-cart",
@@ -21,7 +24,10 @@
                           "powerCost":  1,
                           "isElectric":  true,
                           "kind":  "invest",
-                          "lesson":  "Great business! Your ice cream cart earns 6 coins every morning!"
+                          "lesson":  "Great business! Your ice cream cart earns 6 coins every morning!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
                       },
                       {
                           "id":  "inv-fruit-basket",
@@ -32,7 +38,11 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "invest",
-                          "lesson":  "Growing investment! Fresh fruits earn 3 coins every morning!"
+                          "lesson":  "Growing investment! Fresh fruits earn 3 coins every morning!",
+                          "rooms":  [
+                                        "garden",
+                                        "kitchen"
+                                    ]
                       },
                       {
                           "id":  "inv-study-desk",
@@ -43,7 +53,11 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "invest",
-                          "lesson":  "Investing in learning! Studying earns 4 bonus coins every morning!"
+                          "lesson":  "Investing in learning! Studying earns 4 bonus coins every morning!",
+                          "rooms":  [
+                                        "study",
+                                        "bedroom"
+                                    ]
                       },
                       {
                           "id":  "inv-bookshelf",
@@ -54,7 +68,12 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "invest",
-                          "lesson":  "Reading makes you smarter! Your bookshelf earns 3 coins every morning!"
+                          "lesson":  "Reading makes you smarter! Your bookshelf earns 3 coins every morning!",
+                          "rooms":  [
+                                        "living",
+                                        "study",
+                                        "bedroom"
+                                    ]
                       },
                       {
                           "id":  "inv-palm-tree",
@@ -65,7 +84,10 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "invest",
-                          "lesson":  "Nature investment! Your coconut tree grows 3 coins every morning!"
+                          "lesson":  "Nature investment! Your coconut tree grows 3 coins every morning!",
+                          "rooms":  [
+                                        "garden"
+                                    ]
                       },
                       {
                           "id":  "eco-led-lamp",
@@ -76,7 +98,12 @@
                           "powerCost":  1,
                           "isElectric":  true,
                           "kind":  "eco",
-                          "lesson":  "Eco saver! LED lamps shine bright and cost only 1 coin of power!"
+                          "lesson":  "Eco saver! LED lamps shine bright and cost only 1 coin of power!",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom",
+                                        "study"
+                                    ]
                       },
                       {
                           "id":  "eco-fridge",
@@ -87,7 +114,10 @@
                           "powerCost":  1,
                           "isElectric":  true,
                           "kind":  "eco",
-                          "lesson":  "Energy-efficient fridge! Keeps food fresh with almost zero power waste!"
+                          "lesson":  "Energy-efficient fridge! Keeps food fresh with almost zero power waste!",
+                          "rooms":  [
+                                        "kitchen"
+                                    ]
                       },
                       {
                           "id":  "eco-monstera",
@@ -98,7 +128,13 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "eco",
-                          "lesson":  "Green saver! Plants keep rooms naturally cool and earn 2 coins!"
+                          "lesson":  "Green saver! Plants keep rooms naturally cool and earn 2 coins!",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom",
+                                        "study",
+                                        "garden"
+                                    ]
                       },
                       {
                           "id":  "eco-bonsai",
@@ -109,7 +145,26 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "eco",
-                          "lesson":  "Clean green energy! Indoor plants make fresh air and earn 2 coins!"
+                          "lesson":  "Clean green energy! Indoor plants make fresh air and earn 2 coins!",
+                          "rooms":  [
+                                        "living",
+                                        "study",
+                                        "garden"
+                                    ]
+                      },
+                      {
+                          "id":  "home-sofa",
+                          "name":  "Cozy sofa",
+                          "file":  "decorations/cozy-sofa.svg",
+                          "price":  12,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "So comfy! A cozy sofa makes your living room welcoming!",
+                          "rooms":  [
+                                        "living"
+                                    ]
                       },
                       {
                           "id":  "home-armchair",
@@ -120,7 +175,12 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "comfort",
-                          "lesson":  "Cozy comfort! Every living room needs a comfy seat!"
+                          "lesson":  "Cozy comfort! Every living room needs a comfy seat!",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom",
+                                        "study"
+                                    ]
                       },
                       {
                           "id":  "home-bunk-bed",
@@ -131,7 +191,10 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "comfort",
-                          "lesson":  "Sweet dreams! A cozy bed makes your bedroom happy!"
+                          "lesson":  "Sweet dreams! A cozy bed makes your bedroom happy!",
+                          "rooms":  [
+                                        "bedroom"
+                                    ]
                       },
                       {
                           "id":  "home-sink",
@@ -142,7 +205,10 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "comfort",
-                          "lesson":  "Clean home! Always turn off the tap to save water too!"
+                          "lesson":  "Clean home! Always turn off the tap to save water too!",
+                          "rooms":  [
+                                        "kitchen"
+                                    ]
                       },
                       {
                           "id":  "home-table",
@@ -153,7 +219,11 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "comfort",
-                          "lesson":  "Family dinner! A warm table brings everyone together!"
+                          "lesson":  "Family dinner! A warm table brings everyone together!",
+                          "rooms":  [
+                                        "kitchen",
+                                        "living"
+                                    ]
                       },
                       {
                           "id":  "pwr-old-lamp",
@@ -164,7 +234,12 @@
                           "powerCost":  4,
                           "isElectric":  true,
                           "kind":  "highPower",
-                          "lesson":  "Careful! This cheap lamp uses LOTS of electricity — 4 coins every day if left on!"
+                          "lesson":  "Careful! This cheap lamp uses LOTS of electricity â€” 4 coins every day if left on!",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom",
+                                        "study"
+                                    ]
                       },
                       {
                           "id":  "pwr-toaster",
@@ -175,7 +250,10 @@
                           "powerCost":  4,
                           "isElectric":  true,
                           "kind":  "highPower",
-                          "lesson":  "High power! Turn it off when not toasting, or it adds 4 coins to your power bill!"
+                          "lesson":  "High power! Turn it off when not toasting, or it adds 4 coins to your power bill!",
+                          "rooms":  [
+                                        "kitchen"
+                                    ]
                       },
                       {
                           "id":  "pwr-stove",
@@ -186,7 +264,10 @@
                           "powerCost":  5,
                           "isElectric":  true,
                           "kind":  "highPower",
-                          "lesson":  "High power stove! Uses 5 coins of energy if left on — remember to switch it off!"
+                          "lesson":  "High power stove! Uses 5 coins of energy if left on â€” remember to switch it off!",
+                          "rooms":  [
+                                        "kitchen"
+                                    ]
                       },
                       {
                           "id":  "fun-unicorn",
@@ -197,7 +278,11 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "fun",
-                          "lesson":  "So cute to play with! Toys are fun treats, but they earn 0 coins."
+                          "lesson":  "So cute to play with! Toys are fun treats, but they earn 0 coins.",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom"
+                                    ]
                       },
                       {
                           "id":  "fun-rocket",
@@ -208,7 +293,11 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "fun",
-                          "lesson":  "Blast off! Fun toys make us smile, just remember to save for investments too!"
+                          "lesson":  "Blast off! Fun toys make us smile, just remember to save for investments too!",
+                          "rooms":  [
+                                        "bedroom",
+                                        "study"
+                                    ]
                       },
                       {
                           "id":  "fun-balloons",
@@ -219,7 +308,12 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "fun",
-                          "lesson":  "Party time! Balloons are fun spending — they earn 0 coins."
+                          "lesson":  "Party time! Balloons are fun spending â€” they earn 0 coins.",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom",
+                                        "garden"
+                                    ]
                       },
                       {
                           "id":  "fun-sundae",
@@ -230,7 +324,11 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "fun",
-                          "lesson":  "Yummy treat! Treats are fun once in a while, and earn 0 coins."
+                          "lesson":  "Yummy treat! Treats are fun once in a while, and earn 0 coins.",
+                          "rooms":  [
+                                        "kitchen",
+                                        "garden"
+                                    ]
                       }
                   ],
     "chores":  [
