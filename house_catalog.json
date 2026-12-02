@@ -1,0 +1,354 @@
+{
+    "version":  1,
+    "houseShop":  [
+                      {
+                          "id":  "inv-mixer",
+                          "name":  "Bakery mixer",
+                          "file":  "decorations/kitchen-mixer.svg",
+                          "price":  15,
+                          "dailyIncome":  5,
+                          "powerCost":  1,
+                          "isElectric":  true,
+                          "kind":  "invest",
+                          "lesson":  "Smart investment! Baking cupcakes earns 5 coins every morning!"
+                      },
+                      {
+                          "id":  "inv-icecream-cart",
+                          "name":  "Ice cream cart",
+                          "file":  "decorations/icecream-freezer-cart.svg",
+                          "price":  20,
+                          "dailyIncome":  6,
+                          "powerCost":  1,
+                          "isElectric":  true,
+                          "kind":  "invest",
+                          "lesson":  "Great business! Your ice cream cart earns 6 coins every morning!"
+                      },
+                      {
+                          "id":  "inv-fruit-basket",
+                          "name":  "Fruit garden",
+                          "file":  "decorations/grocery-fruit-stand.svg",
+                          "price":  10,
+                          "dailyIncome":  3,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Growing investment! Fresh fruits earn 3 coins every morning!"
+                      },
+                      {
+                          "id":  "inv-study-desk",
+                          "name":  "Study desk",
+                          "file":  "decorations/dollhouse-study-desk.svg",
+                          "price":  14,
+                          "dailyIncome":  4,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Investing in learning! Studying earns 4 bonus coins every morning!"
+                      },
+                      {
+                          "id":  "inv-bookshelf",
+                          "name":  "Story bookshelf",
+                          "file":  "decorations/dollhouse-bookshelf.svg",
+                          "price":  12,
+                          "dailyIncome":  3,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Reading makes you smarter! Your bookshelf earns 3 coins every morning!"
+                      },
+                      {
+                          "id":  "inv-palm-tree",
+                          "name":  "Coconut palm",
+                          "file":  "decorations/jungle-palm-tree.svg",
+                          "price":  12,
+                          "dailyIncome":  3,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Nature investment! Your coconut tree grows 3 coins every morning!"
+                      },
+                      {
+                          "id":  "eco-led-lamp",
+                          "name":  "Eco LED lamp",
+                          "file":  "decorations/dollhouse-night-lamp.svg",
+                          "price":  14,
+                          "dailyIncome":  0,
+                          "powerCost":  1,
+                          "isElectric":  true,
+                          "kind":  "eco",
+                          "lesson":  "Eco saver! LED lamps shine bright and cost only 1 coin of power!"
+                      },
+                      {
+                          "id":  "eco-fridge",
+                          "name":  "Eco mini fridge",
+                          "file":  "decorations/mini-fridge.svg",
+                          "price":  18,
+                          "dailyIncome":  1,
+                          "powerCost":  1,
+                          "isElectric":  true,
+                          "kind":  "eco",
+                          "lesson":  "Energy-efficient fridge! Keeps food fresh with almost zero power waste!"
+                      },
+                      {
+                          "id":  "eco-monstera",
+                          "name":  "Cool air plant",
+                          "file":  "decorations/indoor-monstera-plant.svg",
+                          "price":  8,
+                          "dailyIncome":  2,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Green saver! Plants keep rooms naturally cool and earn 2 coins!"
+                      },
+                      {
+                          "id":  "eco-bonsai",
+                          "name":  "Blossom plant",
+                          "file":  "decorations/indoor-bonsai-plant.svg",
+                          "price":  10,
+                          "dailyIncome":  2,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Clean green energy! Indoor plants make fresh air and earn 2 coins!"
+                      },
+                      {
+                          "id":  "home-armchair",
+                          "name":  "Comfy armchair",
+                          "file":  "decorations/dollhouse-armchair.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Cozy comfort! Every living room needs a comfy seat!"
+                      },
+                      {
+                          "id":  "home-bunk-bed",
+                          "name":  "Cozy bunk bed",
+                          "file":  "decorations/dollhouse-bunk-bed.svg",
+                          "price":  12,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Sweet dreams! A cozy bed makes your bedroom happy!"
+                      },
+                      {
+                          "id":  "home-sink",
+                          "name":  "Kitchen sink",
+                          "file":  "decorations/kitchen-sink-counter.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Clean home! Always turn off the tap to save water too!"
+                      },
+                      {
+                          "id":  "home-table",
+                          "name":  "Dining table",
+                          "file":  "decorations/kitchen-dining-table.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Family dinner! A warm table brings everyone together!"
+                      },
+                      {
+                          "id":  "pwr-old-lamp",
+                          "name":  "Power-hungry lamp",
+                          "file":  "decorations/floor-lamp.svg",
+                          "price":  5,
+                          "dailyIncome":  0,
+                          "powerCost":  4,
+                          "isElectric":  true,
+                          "kind":  "highPower",
+                          "lesson":  "Careful! This cheap lamp uses LOTS of electricity — 4 coins every day if left on!"
+                      },
+                      {
+                          "id":  "pwr-toaster",
+                          "name":  "High-power toaster",
+                          "file":  "decorations/kitchen-toaster.svg",
+                          "price":  6,
+                          "dailyIncome":  0,
+                          "powerCost":  4,
+                          "isElectric":  true,
+                          "kind":  "highPower",
+                          "lesson":  "High power! Turn it off when not toasting, or it adds 4 coins to your power bill!"
+                      },
+                      {
+                          "id":  "pwr-stove",
+                          "name":  "Big power stove",
+                          "file":  "decorations/kitchen-stove.svg",
+                          "price":  7,
+                          "dailyIncome":  0,
+                          "powerCost":  5,
+                          "isElectric":  true,
+                          "kind":  "highPower",
+                          "lesson":  "High power stove! Uses 5 coins of energy if left on — remember to switch it off!"
+                      },
+                      {
+                          "id":  "fun-unicorn",
+                          "name":  "Unicorn plush",
+                          "file":  "decorations/toy-unicorn-plush.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "So cute to play with! Toys are fun treats, but they earn 0 coins."
+                      },
+                      {
+                          "id":  "fun-rocket",
+                          "name":  "Toy rocket",
+                          "file":  "decorations/toy-rocket-ship.svg",
+                          "price":  12,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Blast off! Fun toys make us smile, just remember to save for investments too!"
+                      },
+                      {
+                          "id":  "fun-balloons",
+                          "name":  "Party balloons",
+                          "file":  "decorations/balloons.svg",
+                          "price":  6,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Party time! Balloons are fun spending — they earn 0 coins."
+                      },
+                      {
+                          "id":  "fun-sundae",
+                          "name":  "Ice cream sundae",
+                          "file":  "decorations/icecream-sundae-glass.svg",
+                          "price":  8,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Yummy treat! Treats are fun once in a while, and earn 0 coins."
+                      }
+                  ],
+    "chores":  [
+                   "Watered the garden plants! +5 coins!",
+                   "Tidied up the toys! +5 coins!",
+                   "Helped set the dinner table! +5 coins!",
+                   "Read a storybook! +5 coins!",
+                   "Turned off unused plugs! +5 coins!",
+                   "Sorted the recycling bin! +5 coins!"
+               ],
+    "worldQuests":  [
+                        {
+                            "id":  "ota-dh-study",
+                            "world":  "dollhouse",
+                            "prompt":  "Homework corner! Place a study desk and a bookshelf or lamp!",
+                            "cheer":  "Super smart study corner! You earned 2 stars!",
+                            "targetCount":  2,
+                            "keywords":  [
+                                             "desk",
+                                             "book",
+                                             "lamp",
+                                             "clock"
+                                         ]
+                        },
+                        {
+                            "id":  "ota-dh-teaparty",
+                            "world":  "dollhouse",
+                            "prompt":  "Tea party time! Set out a tea table and 2 yummy treats!",
+                            "cheer":  "Best tea party ever! You earned 2 stars!",
+                            "targetCount":  3,
+                            "keywords":  [
+                                             "tea",
+                                             "table",
+                                             "cupcake",
+                                             "cake",
+                                             "pancake",
+                                             "fruit",
+                                             "smoothie"
+                                         ]
+                        },
+                        {
+                            "id":  "ota-sh-healthy",
+                            "world":  "shops",
+                            "prompt":  "Healthy shopping! Put 3 fresh fruits, veggies, or milk in the store!",
+                            "cheer":  "Healthy foods make you strong! You earned 2 stars!",
+                            "targetCount":  3,
+                            "keywords":  [
+                                             "veggie",
+                                             "fruit",
+                                             "milk",
+                                             "scale",
+                                             "cart"
+                                         ]
+                        },
+                        {
+                            "id":  "ota-sh-boutique",
+                            "world":  "shops",
+                            "prompt":  "Open the fashion boutique with a dress rack and shopping bags!",
+                            "cheer":  "Stylish boutique! You earned 2 stars!",
+                            "targetCount":  2,
+                            "keywords":  [
+                                             "shop",
+                                             "register",
+                                             "dress",
+                                             "bag",
+                                             "counter"
+                                         ]
+                        },
+                        {
+                            "id":  "ota-jg-water",
+                            "world":  "jungle",
+                            "prompt":  "Jungle river! Place 2 animals and 1 mossy stone or palm tree!",
+                            "cheer":  "Splash! What a happy jungle river! You earned 2 stars!",
+                            "targetCount":  3,
+                            "keywords":  [
+                                             "lion",
+                                             "elephant",
+                                             "giraffe",
+                                             "monkey",
+                                             "parrot",
+                                             "panda",
+                                             "stone",
+                                             "palm",
+                                             "bridge"
+                                         ]
+                        },
+                        {
+                            "id":  "ota-jg-bloom",
+                            "world":  "jungle",
+                            "prompt":  "Flower garden! Plant 3 colorful flowers or indoor plants!",
+                            "cheer":  "So colorful and sunny! Bees love flowers! 2 stars!",
+                            "targetCount":  3,
+                            "keywords":  [
+                                             "flower",
+                                             "hibiscus",
+                                             "plant",
+                                             "bonsai",
+                                             "cactus",
+                                             "butterfly"
+                                         ]
+                        }
+                    ],
+    "objectFacts":  {
+                        "sundae":  "Ice cream sundae! Cold, sweet, and topped with a shiny cherry!",
+                        "milkshake":  "Berry milkshake! Blended with fresh strawberries and cold milk!",
+                        "cone":  "Waffle cones! Count the scoops: one, two, three!",
+                        "cash":  "Cash register! Beep beep! Counting money is fun math!",
+                        "rack":  "Dress rack! Hanging clothes neatly keeps your room tidy!",
+                        "horse":  "Rocking horse! Rock back and forth, giddy up!",
+                        "castle":  "Block castle! Stacking blocks helps you build tall towers!",
+                        "lunchbox":  "Cute lunchbox! Healthy lunch gives you energy at school!",
+                        "trophy":  "Gold star trophy! You are a superstar learner!",
+                        "art":  "Art craft table! Mixing red and yellow makes orange!",
+                        "toaster":  "Kitchen toaster! Pop! Warm golden toast for breakfast!",
+                        "mixer":  "Pink kitchen mixer! Whirr! Mixing batter for yummy cupcakes!",
+                        "bonsai":  "Blossom tree plant! A tiny pink tree that grows in a pot!",
+                        "cactus":  "Cute cactus plant! Cacti store water inside so they need very little rain!",
+                        "monstera":  "Monstera plant! Look at its big, shiny green leaves!",
+                        "bunk":  "Cozy bunk bed! Climb the wooden ladder up to the top bed!"
+                    }
+}
