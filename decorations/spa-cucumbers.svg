@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="cu" cx="40%" cy="35%" r="65%"><stop offset="0%" stop-color="#E9FCD9"/><stop offset="65%" stop-color="#A5E887"/><stop offset="100%" stop-color="#4CAF50"/></radialGradient>
+  </defs>
+  <!-- Left cucumber slice -->
+  <g transform="translate(68,104)">
+    <circle r="48" fill="#2E7D32"/>
+    <circle r="41" fill="url(#cu)"/>
+    <g fill="#E8F5E9">
+      <ellipse cx="0" cy="-16" rx="4" ry="9"/><ellipse cx="0" cy="16" rx="4" ry="9"/>
+      <ellipse cx="-16" cy="0" rx="9" ry="4"/><ellipse cx="16" cy="0" rx="9" ry="4"/>
+      <ellipse cx="-11" cy="-11" rx="4" ry="8" transform="rotate(-45 -11 -11)"/>
+      <ellipse cx="11" cy="-11" rx="4" ry="8" transform="rotate(45 11 -11)"/>
+    </g>
+  </g>
+  <!-- Right cucumber slice -->
+  <g transform="translate(132,96)">
+    <circle r="48" fill="#2E7D32"/>
+    <circle r="41" fill="url(#cu)"/>
+    <g fill="#E8F5E9">
+      <ellipse cx="0" cy="-16" rx="4" ry="9"/><ellipse cx="0" cy="16" rx="4" ry="9"/>
+      <ellipse cx="-16" cy="0" rx="9" ry="4"/><ellipse cx="16" cy="0" rx="9" ry="4"/>
+      <ellipse cx="-11" cy="11" rx="4" ry="8" transform="rotate(45 -11 11)"/>
+      <ellipse cx="11" cy="11" rx="4" ry="8" transform="rotate(-45 11 11)"/>
+    </g>
+    <circle cx="-18" cy="-22" r="5" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+</svg>

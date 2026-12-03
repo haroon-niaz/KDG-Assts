@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="sp" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFF282"/><stop offset="60%" stop-color="#FFD036"/><stop offset="100%" stop-color="#E69B00"/></radialGradient>
+    <radialGradient id="bub" cx="32%" cy="28%" r="70%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#D9F6FF"/><stop offset="100%" stop-color="#7DD3FC"/></radialGradient>
+  </defs>
+  <rect x="42" y="64" width="116" height="84" rx="28" fill="url(#sp)" stroke="#D98A00" stroke-width="4"/>
+  <circle cx="72" cy="96" r="7" fill="#E69B00" opacity="0.55"/>
+  <circle cx="104" cy="112" r="8" fill="#E69B00" opacity="0.5"/>
+  <circle cx="128" cy="92" r="6" fill="#E69B00" opacity="0.55"/>
+  <circle cx="84" cy="126" r="5" fill="#E69B00" opacity="0.5"/>
+  <circle cx="132" cy="126" r="6" fill="#E69B00" opacity="0.45"/>
+  <!-- Fluffy Soap Bubbles -->
+  <circle cx="56" cy="58" r="20" fill="url(#bub)" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="96" cy="48" r="24" fill="url(#bub)" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="140" cy="60" r="18" fill="url(#bub)" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="158" cy="92" r="13" fill="url(#bub)" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="88" cy="40" r="6" fill="#FFFFFF" opacity="0.9"/>
+</svg>

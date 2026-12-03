@@ -1,5 +1,5 @@
 {
-    "version":  3,
+    "version":  4,
     "houseShop":  [
                       {
                           "id":  "inv-mixer",
@@ -234,7 +234,7 @@
                           "powerCost":  4,
                           "isElectric":  true,
                           "kind":  "highPower",
-                          "lesson":  "Careful! This cheap lamp uses LOTS of electricity Ã¢â‚¬â€ 4 coins every day if left on!",
+                          "lesson":  "Careful! This cheap lamp uses LOTS of electricity ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â 4 coins every day if left on!",
                           "rooms":  [
                                         "living",
                                         "bedroom",
@@ -264,7 +264,7 @@
                           "powerCost":  5,
                           "isElectric":  true,
                           "kind":  "highPower",
-                          "lesson":  "High power stove! Uses 5 coins of energy if left on Ã¢â‚¬â€ remember to switch it off!",
+                          "lesson":  "High power stove! Uses 5 coins of energy if left on ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â remember to switch it off!",
                           "rooms":  [
                                         "kitchen"
                                     ]
@@ -308,7 +308,7 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "fun",
-                          "lesson":  "Party time! Balloons are fun spending Ã¢â‚¬â€ they earn 0 coins.",
+                          "lesson":  "Party time! Balloons are fun spending ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â they earn 0 coins.",
                           "rooms":  [
                                         "living",
                                         "bedroom",
@@ -950,5 +950,33 @@
                         "cactus":  "Cute cactus plant! Cacti store water inside so they need very little rain!",
                         "monstera":  "Monstera plant! Look at its big, shiny green leaves!",
                         "bunk":  "Cozy bunk bed! Climb the wooden ladder up to the top bed!"
-                    }
+                    },
+    "spaMasks":  [
+                     {
+                         "id":  "strawberry",
+                         "name":  "Strawberry",
+                         "color":  "#FF7EB6",
+                         "cheer":  "Sweet strawberry glow!"
+                     },
+                     {
+                         "id":  "avocado",
+                         "name":  "Avocado",
+                         "color":  "#6CCB5F",
+                         "cheer":  "Fresh green avocado glow!"
+                     },
+                     {
+                         "id":  "honey",
+                         "name":  "Honey",
+                         "color":  "#FFC93C",
+                         "cheer":  "Golden honey glow!"
+                     },
+                     {
+                         "id":  "berry",
+                         "name":  "Blueberry",
+                         "color":  "#A674E8",
+                         "cheer":  "Magic berry glow!"
+                     }
+                 ],
+    "spaRewardCoins":  15,
+    "spaBonusCoins":  5
 }

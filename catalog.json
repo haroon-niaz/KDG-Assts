@@ -1,5 +1,5 @@
 {
-    "version":  42,
+    "version":  43,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -7004,6 +7004,12 @@
                             "id":  "wonderland-toy-shop",
                             "name":  "Toy shop",
                             "file":  "backgrounds/wonderland-toy-shop.svg"
+                        },
+                        {
+                            "id":  "princess-spa-room",
+                            "name":  "Princess Spa",
+                            "file":  "backgrounds/princess-spa-room.svg",
+                            "defaultColor":  "#E6FAF5"
                         }
                     ],
     "faceStickers":  [
@@ -7616,13 +7622,43 @@
                             "name":  "Fiddle-leaf tree",
                             "file":  "decorations/indoor-fiddle-leaf-tree.svg",
                             "defaultColor":  "#46B83B"
+                        },
+                        {
+                            "id":  "spa-sponge",
+                            "name":  "Spa sponge",
+                            "file":  "decorations/spa-sponge.svg",
+                            "defaultColor":  "#FFD036"
+                        },
+                        {
+                            "id":  "spa-shower",
+                            "name":  "Spa shower",
+                            "file":  "decorations/spa-shower.svg",
+                            "defaultColor":  "#FF9CC8"
+                        },
+                        {
+                            "id":  "spa-mask-bowl",
+                            "name":  "Fruit mask bowl",
+                            "file":  "decorations/spa-mask-bowl.svg",
+                            "defaultColor":  "#FF5FA2"
+                        },
+                        {
+                            "id":  "spa-cucumbers",
+                            "name":  "Cucumber slices",
+                            "file":  "decorations/spa-cucumbers.svg",
+                            "defaultColor":  "#6CCB5F"
+                        },
+                        {
+                            "id":  "spa-dryer",
+                            "name":  "Salon hair dryer",
+                            "file":  "decorations/spa-dryer.svg",
+                            "defaultColor":  "#FF9CC8"
                         }
                     ],
     "whatsNew":  {
-                     "title":  "Lush Garden Trees \u0026 Mega House Shop!",
+                     "title":  "Princess Spa Salon — Play \u0026 Earn!",
                      "notes":  [
-                                   "8 new 2.5D plants, fruit trees, cherry blossom, rose bush, solar lamp \u0026 fountain!",
-                                   "Expanded Dream House Shop with 3+ items in every category for every room!"
+                                   "New OTA Princess Spa Room \u0026 5 interactive 2.5D spa tools!",
+                                   "Serve happy spa friends, add optional Makeup \u0026 Nails, and earn Dream House coins!"
                                ]
                  },
     "sets":  [

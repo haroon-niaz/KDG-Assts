@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bwl" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFF5FA"/><stop offset="60%" stop-color="#E2D4EC"/><stop offset="100%" stop-color="#BFA8D1"/></linearGradient>
+    <radialGradient id="crm" cx="40%" cy="35%" r="65%"><stop offset="0%" stop-color="#FFB8D9"/><stop offset="100%" stop-color="#FF5FA2"/></radialGradient>
+  </defs>
+  <!-- Applicator brush -->
+  <path d="M126,104 L164,38" stroke="#D99B58" stroke-width="11" stroke-linecap="round"/>
+  <rect x="150" y="34" width="22" height="16" rx="4" transform="rotate(-60 161 42)" fill="#FF5FA2"/>
+  <!-- Cream mound -->
+  <ellipse cx="96" cy="108" rx="56" ry="26" fill="url(#crm)"/>
+  <path d="M72,96 Q96,74 122,96" fill="url(#crm)"/>
+  <!-- Ceramic Bowl -->
+  <path d="M34,110 Q36,168 96,168 Q156,168 158,110 Z" fill="url(#bwl)" stroke="#A68BB8" stroke-width="3"/>
+  <ellipse cx="96" cy="110" rx="62" ry="15" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <!-- Cute strawberry heart accent -->
+  <circle cx="96" cy="140" r="10" fill="#FF5FA2"/>
+  <circle cx="92" cy="136" r="3" fill="#FFF" opacity="0.7"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="dr" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FF9CC8"/><stop offset="100%" stop-color="#E64A8D"/></linearGradient>
+    <linearGradient id="nz" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFD54F"/><stop offset="100%" stop-color="#FF9F1C"/></linearGradient>
+  </defs>
+  <!-- Handle -->
+  <rect x="64" y="96" width="26" height="70" rx="13" transform="rotate(14 77 131)" fill="url(#dr)"/>
+  <!-- Body -->
+  <path d="M40,66 C40,48 56,42 78,44 L134,54 L134,102 L78,108 C56,110 40,98 40,80 Z" fill="url(#dr)" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- Nozzle -->
+  <rect x="132" y="54" width="22" height="48" rx="6" fill="url(#nz)"/>
+  <!-- Back vent -->
+  <circle cx="62" cy="76" r="16" fill="#C2185B"/>
+  <circle cx="62" cy="76" r="10" fill="#FF8AC2"/>
+  <!-- Sparkle breeze lines -->
+  <path d="M162,64 Q176,60 186,66" stroke="#FFD54F" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M164,78 Q178,78 190,78" stroke="#7DD3FC" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M162,92 Q176,96 186,90" stroke="#FFD54F" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

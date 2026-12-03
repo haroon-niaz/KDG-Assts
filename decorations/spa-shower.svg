@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="hd" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FF9CC8"/><stop offset="100%" stop-color="#E64A8D"/></linearGradient>
+    <linearGradient id="drop" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#BAE6FD"/><stop offset="100%" stop-color="#0EA5E9"/></linearGradient>
+  </defs>
+  <!-- Handle -->
+  <path d="M40,42 L106,82" stroke="#E64A8D" stroke-width="18" stroke-linecap="round"/>
+  <path d="M40,42 L106,82" stroke="#FFB8D9" stroke-width="6" stroke-linecap="round"/>
+  <!-- Shower Head -->
+  <ellipse cx="122" cy="92" rx="40" ry="20" transform="rotate(-32 122 92)" fill="url(#hd)" stroke="#FFFFFF" stroke-width="3"/>
+  <ellipse cx="126" cy="98" rx="34" ry="13" transform="rotate(-32 126 98)" fill="#FFF0F7"/>
+  <!-- Water droplets -->
+  <g fill="url(#drop)">
+    <path d="M98,128 C94,136 96,144 102,144 C108,144 110,136 106,128 Z"/>
+    <path d="M122,136 C118,145 120,154 126,154 C132,154 134,145 130,136 Z"/>
+    <path d="M148,124 C144,132 146,140 152,140 C158,140 160,132 156,124 Z"/>
+    <path d="M108,158 C104,166 106,174 112,174 C118,174 120,166 116,158 Z"/>
+    <path d="M138,162 C134,170 136,178 142,178 C148,178 150,170 146,162 Z"/>
+  </g>
+</svg>
