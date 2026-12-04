@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="cp" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="{{light}}"/><stop offset="50%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="sh" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
+  <!-- Sleeves peeking under cape -->
+  <path d="M108,230 L80,298 L98,302 L120,240 Z" fill="{{dark}}" stroke="{{dark}}" stroke-width="2"/>
+  <path d="M192,230 L220,298 L202,302 L180,240 Z" fill="{{dark}}" stroke="{{dark}}" stroke-width="2"/>
+  <!-- Flared A-line wool coat skirt -->
+  <path d="M114,230 L186,230 L228,448 Q150,472 72,448 Z" fill="url(#cp)" stroke="{{dark}}" stroke-width="2.4"/>
+  <!-- Soft wool vertical drape highlights -->
+  <path d="M126,280 L108,452 M174,280 L192,452" stroke="{{light}}" stroke-width="4" opacity="0.35" stroke-linecap="round"/>
+  <!-- Elegant draped wool shoulder capelet -->
+  <path d="M122,172 Q150,186 178,172 C214,186 232,226 226,274 Q188,288 150,276 Q112,288 74,274 C68,226 86,186 122,172 Z" fill="url(#sh)" stroke="{{dark}}" stroke-width="2.4"/>
+  <!-- Cozy fleece collar & gold frog clasp -->
+  <path d="M118,174 Q150,196 182,174 Q176,162 150,170 Q124,162 118,174 Z" fill="#FFF7F0" stroke="#D1C4B8" stroke-width="2"/>
+  <line x1="136" y1="196" x2="164" y2="196" stroke="#F2C230" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="136" cy="196" r="4.5" fill="#F2C230"/><circle cx="164" cy="196" r="4.5" fill="#F2C230"/>
+  <!-- Hem wool trim -->
+  <path d="M72,440 Q150,464 228,440" fill="none" stroke="{{light}}" stroke-width="5" opacity="0.5"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="tb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="{{light}}"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <!-- Left knee-high boot -->
+  <path d="M114,440 L146,440 L146,544 Q146,558 124,558 L104,558 Q96,558 98,546 Q100,536 114,532 Z" fill="url(#tb)" stroke="{{dark}}" stroke-width="2.4"/>
+  <rect x="98" y="551" width="48" height="8" rx="4" fill="#3A2820"/>
+  <!-- Folded knitted wool top cuff & trim -->
+  <rect x="110" y="428" width="40" height="20" rx="8" fill="#FFF8F0" stroke="#CBB8A6" stroke-width="2"/>
+  <line x1="120" y1="431" x2="120" y2="445" stroke="#CBB8A6" stroke-width="1.8"/>
+  <line x1="130" y1="431" x2="130" y2="445" stroke="#CBB8A6" stroke-width="1.8"/>
+  <line x1="140" y1="431" x2="140" y2="445" stroke="#CBB8A6" stroke-width="1.8"/>
+  <g stroke="#FFF8F0" stroke-width="2" stroke-linecap="round">
+    <line x1="124" y1="464" x2="136" y2="472"/><line x1="136" y1="464" x2="124" y2="472"/>
+    <line x1="124" y1="482" x2="136" y2="490"/><line x1="136" y1="482" x2="124" y2="490"/>
+  </g>
+  <!-- Right knee-high boot -->
+  <path d="M154,440 L186,440 L186,532 Q200,536 202,546 Q204,558 196,558 L176,558 Q154,558 154,544 Z" fill="url(#tb)" stroke="{{dark}}" stroke-width="2.4"/>
+  <rect x="154" y="551" width="48" height="8" rx="4" fill="#3A2820"/>
+  <rect x="150" y="428" width="40" height="20" rx="8" fill="#FFF8F0" stroke="#CBB8A6" stroke-width="2"/>
+  <line x1="160" y1="431" x2="160" y2="445" stroke="#CBB8A6" stroke-width="1.8"/>
+  <line x1="170" y1="431" x2="170" y2="445" stroke="#CBB8A6" stroke-width="1.8"/>
+  <line x1="180" y1="431" x2="180" y2="445" stroke="#CBB8A6" stroke-width="1.8"/>
+  <g stroke="#FFF8F0" stroke-width="2" stroke-linecap="round">
+    <line x1="164" y1="464" x2="176" y2="472"/><line x1="176" y1="464" x2="164" y2="472"/>
+    <line x1="164" y1="482" x2="176" y2="490"/><line x1="176" y1="482" x2="164" y2="490"/>
+  </g>
+</svg>

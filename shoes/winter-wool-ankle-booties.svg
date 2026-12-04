@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="ab" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="{{light}}"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <!-- Left wool-cuff ankle bootie -->
+  <path d="M116,500 L144,500 L144,544 Q144,556 122,556 L104,556 Q96,556 98,546 Q100,536 116,532 Z" fill="url(#ab)" stroke="{{dark}}" stroke-width="2.2"/>
+  <rect x="130" y="550" width="14" height="10" rx="2" fill="#3A2820"/>
+  <rect x="98" y="552" width="34" height="6" rx="3" fill="#3A2820"/>
+  <!-- Folded ribbed knit wool cuff -->
+  <rect x="112" y="490" width="36" height="16" rx="7" fill="#FFF5EB" stroke="#CBB8A6" stroke-width="2"/>
+  <line x1="122" y1="492" x2="122" y2="504" stroke="#CBB8A6" stroke-width="1.6"/>
+  <line x1="134" y1="492" x2="134" y2="504" stroke="#CBB8A6" stroke-width="1.6"/>
+  <rect x="114" y="516" width="30" height="5" rx="2" fill="{{dark}}"/><circle cx="122" cy="518.5" r="3" fill="#F2C230"/>
+  <!-- Right wool-cuff ankle bootie -->
+  <path d="M156,500 L184,500 L184,532 Q200,536 202,546 Q204,556 196,556 L178,556 Q156,556 156,544 Z" fill="url(#ab)" stroke="{{dark}}" stroke-width="2.2"/>
+  <rect x="156" y="550" width="14" height="10" rx="2" fill="#3A2820"/>
+  <rect x="168" y="552" width="34" height="6" rx="3" fill="#3A2820"/>
+  <rect x="152" y="490" width="36" height="16" rx="7" fill="#FFF5EB" stroke="#CBB8A6" stroke-width="2"/>
+  <line x1="164" y1="492" x2="164" y2="504" stroke="#CBB8A6" stroke-width="1.6"/>
+  <line x1="176" y1="492" x2="176" y2="504" stroke="#CBB8A6" stroke-width="1.6"/>
+  <rect x="156" y="516" width="30" height="5" rx="2" fill="{{dark}}"/><circle cx="178" cy="518.5" r="3" fill="#F2C230"/>
+</svg>

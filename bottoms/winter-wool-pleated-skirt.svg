@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="sk" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="{{light}}"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <!-- Warm knit winter tights -->
+  <path d="M118,390 L144,390 L142,538 L120,538 Z" fill="#FFF5F8" stroke="#D8C8D4" stroke-width="1.8"/>
+  <path d="M156,390 L182,390 L180,538 L158,538 Z" fill="#FFF5F8" stroke="#D8C8D4" stroke-width="1.8"/>
+  <!-- Box-pleated wool skirt -->
+  <path d="M114,296 L186,296 L212,414 Q150,430 88,414 Z" fill="url(#sk)" stroke="{{dark}}" stroke-width="2.4"/>
+  <!-- Crisp wool pleats -->
+  <g stroke="{{dark}}" stroke-width="2.2" opacity="0.55">
+    <line x1="128" y1="312" x2="112" y2="416"/><line x1="150" y1="312" x2="150" y2="422"/><line x1="172" y1="312" x2="188" y2="416"/>
+  </g>
+  <g stroke="{{light}}" stroke-width="2" opacity="0.45">
+    <line x1="138" y1="314" x2="130" y2="418"/><line x1="162" y1="314" x2="170" y2="418"/>
+  </g>
+  <!-- Waistband with gold clasp -->
+  <rect x="112" y="294" width="76" height="16" rx="5" fill="{{dark}}"/>
+  <rect x="142" y="294" width="16" height="16" rx="4" fill="#F2C230" stroke="#9E6E00" stroke-width="1.6"/>
+</svg>

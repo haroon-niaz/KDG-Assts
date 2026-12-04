@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="b1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FF9CC8"/><stop offset="100%" stop-color="#E64A8D"/></linearGradient>
+    <linearGradient id="b2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#90E0EF"/><stop offset="100%" stop-color="#38A3D1"/></linearGradient>
+    <linearGradient id="b3" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFE082"/><stop offset="100%" stop-color="#F5A623"/></linearGradient>
+  </defs>
+  <ellipse cx="100" cy="178" rx="68" ry="11" fill="#3A2246" opacity="0.25"/>
+  <rect x="34" y="132" width="132" height="38" rx="16" fill="url(#b2)" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="40" y="96" width="120" height="38" rx="16" fill="url(#b1)" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="48" y="60" width="104" height="38" rx="16" fill="url(#b3)" stroke="#FFFFFF" stroke-width="3"/>
+  <g fill="#FFFFFF" opacity="0.9">
+    <circle cx="44" cy="151" r="4"/><circle cx="156" cy="151" r="4"/>
+    <circle cx="50" cy="115" r="4"/><circle cx="150" cy="115" r="4"/>
+    <circle cx="58" cy="79" r="4"/><circle cx="142" cy="79" r="4"/>
+  </g>
+</svg>

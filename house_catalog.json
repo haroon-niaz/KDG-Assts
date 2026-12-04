@@ -1,5 +1,5 @@
 {
-    "version":  4,
+    "version":  5,
     "houseShop":  [
                       {
                           "id":  "inv-mixer",
@@ -234,7 +234,7 @@
                           "powerCost":  4,
                           "isElectric":  true,
                           "kind":  "highPower",
-                          "lesson":  "Careful! This cheap lamp uses LOTS of electricity ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â 4 coins every day if left on!",
+                          "lesson":  "Careful! This cheap lamp uses LOTS of electricity ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â 4 coins every day if left on!",
                           "rooms":  [
                                         "living",
                                         "bedroom",
@@ -264,7 +264,7 @@
                           "powerCost":  5,
                           "isElectric":  true,
                           "kind":  "highPower",
-                          "lesson":  "High power stove! Uses 5 coins of energy if left on ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â remember to switch it off!",
+                          "lesson":  "High power stove! Uses 5 coins of energy if left on ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â remember to switch it off!",
                           "rooms":  [
                                         "kitchen"
                                     ]
@@ -308,7 +308,7 @@
                           "powerCost":  0,
                           "isElectric":  false,
                           "kind":  "fun",
-                          "lesson":  "Party time! Balloons are fun spending ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â they earn 0 coins.",
+                          "lesson":  "Party time! Balloons are fun spending ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â they earn 0 coins.",
                           "rooms":  [
                                         "living",
                                         "bedroom",
@@ -831,6 +831,201 @@
                                         "kitchen",
                                         "garden"
                                     ]
+                      },
+                      {
+                          "id":  "inv-cocoa-stand",
+                          "name":  "Hot cocoa stand",
+                          "file":  "decorations/winter-hot-cocoa-stand.svg",
+                          "price":  16,
+                          "dailyIncome":  5,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Warm winter business! Selling hot cocoa earns 5 coins every morning!",
+                          "rooms":  [
+                                        "garden",
+                                        "kitchen"
+                                    ],
+                          "motion":  "steam"
+                      },
+                      {
+                          "id":  "inv-knit-loom",
+                          "name":  "Knitting basket",
+                          "file":  "decorations/winter-knit-loom.svg",
+                          "price":  12,
+                          "dailyIncome":  3,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Cozy craft! Knitting warm wool scarves earns 3 coins every morning!",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom",
+                                        "study"
+                                    ],
+                          "motion":  "breath"
+                      },
+                      {
+                          "id":  "inv-winter-pine",
+                          "name":  "Star pine tree",
+                          "file":  "decorations/winter-pine-nursery.svg",
+                          "price":  14,
+                          "dailyIncome":  4,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "invest",
+                          "lesson":  "Winter magic! Your sparkling pine tree earns 4 coins every morning!",
+                          "rooms":  [
+                                        "garden",
+                                        "living"
+                                    ],
+                          "motion":  "sway"
+                      },
+                      {
+                          "id":  "eco-snow-lantern",
+                          "name":  "Snow solar lamp",
+                          "file":  "decorations/winter-solar-lantern.svg",
+                          "price":  12,
+                          "dailyIncome":  1,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Clean winter glow! Solar snow lanterns shine with ZERO electric bill!",
+                          "rooms":  [
+                                        "garden",
+                                        "living"
+                                    ],
+                          "motion":  "glow"
+                      },
+                      {
+                          "id":  "eco-wool-blankets",
+                          "name":  "Wool blankets",
+                          "file":  "decorations/winter-thermo-blanket.svg",
+                          "price":  9,
+                          "dailyIncome":  2,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Smart eco warmth! Cozy wool blankets keep you warm without using heaters!",
+                          "rooms":  [
+                                        "bedroom",
+                                        "living",
+                                        "study"
+                                    ],
+                          "motion":  "breath"
+                      },
+                      {
+                          "id":  "eco-winter-holly",
+                          "name":  "Winter holly",
+                          "file":  "decorations/winter-holly-planter.svg",
+                          "price":  8,
+                          "dailyIncome":  2,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "eco",
+                          "lesson":  "Evergreen saver! Winter holly stays bright and earns 2 eco coins!",
+                          "rooms":  [
+                                        "living",
+                                        "kitchen",
+                                        "garden"
+                                    ],
+                          "motion":  "sway"
+                      },
+                      {
+                          "id":  "home-fireplace",
+                          "name":  "Cozy fireplace",
+                          "file":  "decorations/winter-fireplace.svg",
+                          "price":  15,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Toasty warm! A cozy fireplace makes winter nights magical!",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom"
+                                    ],
+                          "motion":  "glow"
+                      },
+                      {
+                          "id":  "home-cocoa-mug",
+                          "name":  "Hot cocoa mug",
+                          "file":  "decorations/winter-cocoa-mug.svg",
+                          "price":  7,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Yummy warm cocoa with marshmallows for a chilly day!",
+                          "rooms":  [
+                                        "kitchen",
+                                        "living",
+                                        "study"
+                                    ],
+                          "motion":  "steam"
+                      },
+                      {
+                          "id":  "home-snowflake-pouf",
+                          "name":  "Snowflake pouf",
+                          "file":  "decorations/winter-snowflake-pouf.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "comfort",
+                          "lesson":  "Soft snowy seat! Perfect for curling up with a winter story!",
+                          "rooms":  [
+                                        "living",
+                                        "bedroom",
+                                        "study"
+                                    ],
+                          "motion":  "breath"
+                      },
+                      {
+                          "id":  "fun-snowman",
+                          "name":  "Smiling snowman",
+                          "file":  "decorations/winter-snowman.svg",
+                          "price":  9,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Frosty fun! Building a snowman makes everyone giggle, earning 0 coins.",
+                          "rooms":  [
+                                        "garden"
+                                    ],
+                          "motion":  "rock"
+                      },
+                      {
+                          "id":  "fun-snow-sled",
+                          "name":  "Snow sled",
+                          "file":  "decorations/winter-sled.svg",
+                          "price":  10,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Wheee! Sledding in the snow is a super fun treat, earning 0 coins.",
+                          "rooms":  [
+                                        "garden"
+                                    ],
+                          "motion":  "rock"
+                      },
+                      {
+                          "id":  "fun-gingerbread",
+                          "name":  "Gingerbread house",
+                          "file":  "decorations/winter-gingerbread-house.svg",
+                          "price":  11,
+                          "dailyIncome":  0,
+                          "powerCost":  0,
+                          "isElectric":  false,
+                          "kind":  "fun",
+                          "lesson":  "Sweet winter treat! Gingerbread houses are fun spending, earning 0 coins.",
+                          "rooms":  [
+                                        "kitchen",
+                                        "living"
+                                    ],
+                          "motion":  "breath"
                       }
                   ],
     "chores":  [

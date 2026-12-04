@@ -1,5 +1,5 @@
 {
-    "version":  43,
+    "version":  44,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -5197,6 +5197,246 @@
                                      "gold",
                                      "white"
                                  ]
+                  },
+                  {
+                      "id":  "winter-princess-coat",
+                      "name":  "Winter princess coat",
+                      "slot":  "dress",
+                      "file":  "dresses/winter-princess-coat.svg",
+                      "bounds":  [
+                                     56,
+                                     166,
+                                     244,
+                                     504
+                                 ],
+                      "colors":  [
+                                     "sky",
+                                     "pink",
+                                     "maroon",
+                                     "purple",
+                                     "white",
+                                     "navy"
+                                 ]
+                  },
+                  {
+                      "id":  "winter-knit-sweater",
+                      "name":  "Snowflake knit sweater",
+                      "slot":  "top",
+                      "file":  "tops/winter-knit-sweater.svg",
+                      "bounds":  [
+                                     76,
+                                     160,
+                                     224,
+                                     316
+                                 ],
+                      "colors":  [
+                                     "red",
+                                     "pink",
+                                     "blue",
+                                     "mint",
+                                     "purple",
+                                     "white"
+                                 ]
+                  },
+                  {
+                      "id":  "winter-pom-beanie",
+                      "name":  "Pom-pom beanie",
+                      "slot":  "hat",
+                      "file":  "hats/winter-pom-beanie.svg",
+                      "bounds":  [
+                                     90,
+                                     4,
+                                     210,
+                                     88
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "red",
+                                     "sky",
+                                     "purple",
+                                     "white",
+                                     "yellow"
+                                 ]
+                  },
+                  {
+                      "id":  "winter-fur-boots",
+                      "name":  "Fur snow boots",
+                      "slot":  "shoes",
+                      "file":  "shoes/winter-fur-boots.svg",
+                      "bounds":  [
+                                     96,
+                                     466,
+                                     204,
+                                     560
+                                 ],
+                      "colors":  [
+                                     "purple",
+                                     "pink",
+                                     "brown",
+                                     "sky",
+                                     "red",
+                                     "black"
+                                 ]
+                  },
+                  {
+                      "id":  "winter-wool-trench-coat",
+                      "name":  "Wool trench coat",
+                      "slot":  "dress",
+                      "file":  "dresses/winter-wool-trench-coat.svg",
+                      "bounds":  [
+                                     68,
+                                     174,
+                                     232,
+                                     480
+                                 ],
+                      "colors":  [
+                                     "khaki",
+                                     "brown",
+                                     "maroon",
+                                     "navy",
+                                     "black",
+                                     "rose"
+                                 ]
+                  },
+                  {
+                      "id":  "winter-cape-wool-coat",
+                      "name":  "Parisian wool cape",
+                      "slot":  "dress",
+                      "file":  "dresses/winter-cape-wool-coat.svg",
+                      "bounds":  [
+                                     68,
+                                     162,
+                                     232,
+                                     474
+                                 ],
+                      "colors":  [
+                                     "maroon",
+                                     "navy",
+                                     "rose",
+                                     "emerald",
+                                     "purple",
+                                     "black"
+                                 ]
+                  },
+                  {
+                      "id":  "winter-tartan-wool-dress",
+                      "name":  "Tartan wool dress",
+                      "slot":  "dress",
+                      "file":  "dresses/winter-tartan-wool-dress.svg",
+                      "bounds":  [
+                                     74,
+                                     174,
+                                     226,
+                                     446
+                                 ],
+                      "colors":  [
+                                     "emerald",
+                                     "red",
+                                     "navy",
+                                     "maroon",
+                                     "purple",
+                                     "brown"
+                                 ]
+                  },
+                  {
+                      "id":  "winter-wool-cardigan",
+                      "name":  "Cable-knit cardigan",
+                      "slot":  "top",
+                      "file":  "tops/winter-wool-cardigan.svg",
+                      "bounds":  [
+                                     76,
+                                     162,
+                                     224,
+                                     326
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "peach",
+                                     "sky",
+                                     "lilac",
+                                     "white",
+                                     "maroon"
+                                 ]
+                  },
+                  {
+                      "id":  "winter-wool-poncho",
+                      "name":  "Cashmere wool poncho",
+                      "slot":  "top",
+                      "file":  "tops/winter-wool-poncho.svg",
+                      "bounds":  [
+                                     62,
+                                     158,
+                                     238,
+                                     352
+                                 ],
+                      "colors":  [
+                                     "purple",
+                                     "maroon",
+                                     "khaki",
+                                     "teal",
+                                     "rose",
+                                     "navy"
+                                 ]
+                  },
+                  {
+                      "id":  "winter-wool-pleated-skirt",
+                      "name":  "Wool pleated skirt",
+                      "slot":  "bottom",
+                      "file":  "bottoms/winter-wool-pleated-skirt.svg",
+                      "bounds":  [
+                                     86,
+                                     292,
+                                     214,
+                                     540
+                                 ],
+                      "colors":  [
+                                     "navy",
+                                     "maroon",
+                                     "brown",
+                                     "purple",
+                                     "emerald",
+                                     "black"
+                                 ]
+                  },
+                  {
+                      "id":  "winter-wool-ankle-booties",
+                      "name":  "Wool ankle booties",
+                      "slot":  "shoes",
+                      "file":  "shoes/winter-wool-ankle-booties.svg",
+                      "bounds":  [
+                                     96,
+                                     488,
+                                     204,
+                                     562
+                                 ],
+                      "colors":  [
+                                     "brown",
+                                     "khaki",
+                                     "black",
+                                     "maroon",
+                                     "rose",
+                                     "navy"
+                                 ]
+                  },
+                  {
+                      "id":  "winter-tall-wool-boots",
+                      "name":  "Knee-high wool boots",
+                      "slot":  "shoes",
+                      "file":  "shoes/winter-tall-wool-boots.svg",
+                      "bounds":  [
+                                     96,
+                                     426,
+                                     204,
+                                     562
+                                 ],
+                      "colors":  [
+                                     "black",
+                                     "brown",
+                                     "maroon",
+                                     "navy",
+                                     "purple",
+                                     "khaki"
+                                 ]
                   }
               ],
     "hairStyles":  [
@@ -7010,6 +7250,24 @@
                             "name":  "Princess Spa",
                             "file":  "backgrounds/princess-spa-room.svg",
                             "defaultColor":  "#E6FAF5"
+                        },
+                        {
+                            "id":  "winter-snow-wonderland",
+                            "name":  "Snow Wonderland",
+                            "file":  "backgrounds/winter-snow-wonderland.svg",
+                            "defaultColor":  "#A5D8FF"
+                        },
+                        {
+                            "id":  "winter-cozy-cabin",
+                            "name":  "Cozy Cabin",
+                            "file":  "backgrounds/winter-cozy-cabin.svg",
+                            "defaultColor":  "#D99B58"
+                        },
+                        {
+                            "id":  "winter-ice-castle",
+                            "name":  "Ice Castle",
+                            "file":  "backgrounds/winter-ice-castle.svg",
+                            "defaultColor":  "#5C6BC0"
                         }
                     ],
     "faceStickers":  [
@@ -7652,13 +7910,85 @@
                             "name":  "Salon hair dryer",
                             "file":  "decorations/spa-dryer.svg",
                             "defaultColor":  "#FF9CC8"
+                        },
+                        {
+                            "id":  "winter-hot-cocoa-stand",
+                            "name":  "Hot cocoa stand",
+                            "file":  "decorations/winter-hot-cocoa-stand.svg",
+                            "defaultColor":  "#EF4B5B"
+                        },
+                        {
+                            "id":  "winter-knit-loom",
+                            "name":  "Knitting basket",
+                            "file":  "decorations/winter-knit-loom.svg",
+                            "defaultColor":  "#FF9CC8"
+                        },
+                        {
+                            "id":  "winter-pine-nursery",
+                            "name":  "Star pine tree",
+                            "file":  "decorations/winter-pine-nursery.svg",
+                            "defaultColor":  "#227A4B"
+                        },
+                        {
+                            "id":  "winter-solar-lantern",
+                            "name":  "Snow solar lamp",
+                            "file":  "decorations/winter-solar-lantern.svg",
+                            "defaultColor":  "#38BDF8"
+                        },
+                        {
+                            "id":  "winter-thermo-blanket",
+                            "name":  "Wool blankets",
+                            "file":  "decorations/winter-thermo-blanket.svg",
+                            "defaultColor":  "#FF9CC8"
+                        },
+                        {
+                            "id":  "winter-holly-planter",
+                            "name":  "Winter holly",
+                            "file":  "decorations/winter-holly-planter.svg",
+                            "defaultColor":  "#196635"
+                        },
+                        {
+                            "id":  "winter-fireplace",
+                            "name":  "Cozy fireplace",
+                            "file":  "decorations/winter-fireplace.svg",
+                            "defaultColor":  "#E06D53"
+                        },
+                        {
+                            "id":  "winter-cocoa-mug",
+                            "name":  "Hot cocoa mug",
+                            "file":  "decorations/winter-cocoa-mug.svg",
+                            "defaultColor":  "#FF5FA2"
+                        },
+                        {
+                            "id":  "winter-snowflake-pouf",
+                            "name":  "Snowflake pouf",
+                            "file":  "decorations/winter-snowflake-pouf.svg",
+                            "defaultColor":  "#7DD3FC"
+                        },
+                        {
+                            "id":  "winter-snowman",
+                            "name":  "Smiling snowman",
+                            "file":  "decorations/winter-snowman.svg",
+                            "defaultColor":  "#FFFFFF"
+                        },
+                        {
+                            "id":  "winter-sled",
+                            "name":  "Snow sled",
+                            "file":  "decorations/winter-sled.svg",
+                            "defaultColor":  "#EF4B5B"
+                        },
+                        {
+                            "id":  "winter-gingerbread-house",
+                            "name":  "Gingerbread house",
+                            "file":  "decorations/winter-gingerbread-house.svg",
+                            "defaultColor":  "#D99B58"
                         }
                     ],
     "whatsNew":  {
-                     "title":  "Princess Spa Salon — Play \u0026 Earn!",
+                     "title":  "Winter Wonderland \u0026 Wool Fashion!",
                      "notes":  [
-                                   "New OTA Princess Spa Room \u0026 5 interactive 2.5D spa tools!",
-                                   "Serve happy spa friends, add optional Makeup \u0026 Nails, and earn Dream House coins!"
+                                   "12 cozy Winter clothes: Wool Trench Coat, Parisian Cape, Tartan Dress, Cardigan, Poncho, Beanie \u0026 Wool Boots!",
+                                   "3 snowy 3D backgrounds + 12 Winter Dream House objects (Fireplace, Snowman, Cocoa Stand, Gingerbread House \u0026 more)!"
                                ]
                  },
     "sets":  [
@@ -7747,6 +8077,16 @@
                                    "bridal-flower-gajra"
                                ],
                      "background":  "wedding-stage"
+                 },
+                 {
+                     "id":  "winter-wool-chic",
+                     "name":  "Winter Chic",
+                     "items":  [
+                                   "winter-wool-trench-coat",
+                                   "winter-pom-beanie",
+                                   "winter-tall-wool-boots"
+                               ],
+                     "scene":  "winter-snow-wonderland"
                  }
              ],
     "worldQuests":  [

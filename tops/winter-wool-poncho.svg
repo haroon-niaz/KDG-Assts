@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="pn" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="{{light}}"/><stop offset="50%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <!-- Draped diamond wool poncho -->
+  <path d="M124,174 Q150,186 176,174 C216,192 238,244 234,296 L150,336 L66,296 C62,244 84,192 124,174 Z" fill="url(#pn)" stroke="{{dark}}" stroke-width="2.4"/>
+  <!-- Cozy folded turtleneck collar -->
+  <rect x="124" y="160" width="52" height="26" rx="10" fill="{{light}}" stroke="{{dark}}" stroke-width="2.2"/>
+  <!-- Horizontal Nordic wool stripe -->
+  <path d="M74,274 L150,308 L226,274" fill="none" stroke="#FFF8E7" stroke-width="7" opacity="0.88" stroke-linejoin="round"/>
+  <path d="M84,254 L150,284 L216,254" fill="none" stroke="{{dark}}" stroke-width="3" opacity="0.45" stroke-linejoin="round"/>
+  <!-- Wool fringe tassels along hem -->
+  <g stroke="{{light}}" stroke-width="3.2" stroke-linecap="round">
+    <line x1="76" y1="300" x2="72" y2="316"/><line x1="94" y1="308" x2="90" y2="324"/>
+    <line x1="112" y1="316" x2="110" y2="332"/><line x1="130" y1="324" x2="128" y2="340"/>
+    <line x1="150" y1="334" x2="150" y2="350"/>
+    <line x1="170" y1="324" x2="172" y2="340"/><line x1="188" y1="316" x2="190" y2="332"/>
+    <line x1="206" y1="308" x2="210" y2="324"/><line x1="224" y1="300" x2="228" y2="316"/>
+  </g>
+</svg>

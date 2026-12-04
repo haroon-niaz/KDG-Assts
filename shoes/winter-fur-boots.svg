@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="bt" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="{{light}}"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="fr" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#E2EBF2"/></linearGradient>
+  </defs>
+  <path d="M114,476 L146,476 L146,544 Q146,558 124,558 L106,558 Q96,558 98,546 Q100,536 114,532 Z" fill="url(#bt)" stroke="{{dark}}" stroke-width="2.5"/>
+  <rect x="98" y="550" width="48" height="8" rx="4" fill="#4A3528"/>
+  <rect x="110" y="468" width="40" height="16" rx="8" fill="url(#fr)" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M154,476 L186,476 L186,532 Q200,536 202,546 Q204,558 194,558 L176,558 Q154,558 154,544 Z" fill="url(#bt)" stroke="{{dark}}" stroke-width="2.5"/>
+  <rect x="154" y="550" width="48" height="8" rx="4" fill="#4A3528"/>
+  <rect x="150" y="468" width="40" height="16" rx="8" fill="url(#fr)" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="130" cy="496" r="4" fill="#FFFFFF"/><circle cx="170" cy="496" r="4" fill="#FFFFFF"/>
+</svg>

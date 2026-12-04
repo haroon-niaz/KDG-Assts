@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#5B9DF9"/><stop offset="55%" stop-color="#A5D8FF"/><stop offset="100%" stop-color="#E7F5FF"/></linearGradient>
+    <linearGradient id="hill1" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#CFE8FF"/></linearGradient>
+    <linearGradient id="hill2" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#F8FCFF"/><stop offset="100%" stop-color="#B8DCFA"/></linearGradient>
+    <linearGradient id="pine" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2D7D5E"/><stop offset="100%" stop-color="#194D3B"/></linearGradient>
+  </defs>
+  <rect width="600" height="1000" fill="url(#sky)"/>
+  <circle cx="480" cy="140" r="68" fill="#FFF9C4" opacity="0.45"/>
+  <circle cx="480" cy="140" r="40" fill="#FFFDE7"/>
+  <polygon points="-20,660 150,420 320,660" fill="#D0E8FF"/>
+  <polygon points="150,420 112,482 188,482" fill="#FFFFFF"/>
+  <polygon points="240,660 440,390 640,660" fill="#C2E0FC"/>
+  <polygon points="440,390 395,460 485,460" fill="#FFFFFF"/>
+  <path d="M0,690 Q180,610 380,680 Q510,720 600,670 L600,1000 L0,1000 Z" fill="url(#hill2)"/>
+  <path d="M0,760 Q220,700 420,765 Q530,795 600,760 L600,1000 L0,1000 Z" fill="url(#hill1)"/>
+  <g transform="translate(88,585)"><polygon points="0,-110 -52,20 52,20" fill="url(#pine)"/><polygon points="0,-110 -24,-52 24,-52" fill="#FFFFFF"/><polygon points="0,-55 -62,72 62,72" fill="url(#pine)"/><rect x="-12" y="72" width="24" height="36" fill="#6D452B"/></g>
+  <g transform="translate(520,605)"><polygon points="0,-100 -46,18 46,18" fill="url(#pine)"/><polygon points="0,-100 -20,-48 20,-48" fill="#FFFFFF"/><polygon points="0,-50 -56,64 56,64" fill="url(#pine)"/><rect x="-10" y="64" width="20" height="32" fill="#6D452B"/></g>
+  <g fill="#FFFFFF" opacity="0.88">
+    <circle cx="70" cy="110" r="6"/><circle cx="180" cy="80" r="4"/><circle cx="290" cy="160" r="7"/>
+    <circle cx="380" cy="95" r="5"/><circle cx="540" cy="240" r="6"/><circle cx="120" cy="290" r="5"/>
+    <circle cx="240" cy="340" r="4"/><circle cx="430" cy="290" r="6"/><circle cx="320" cy="480" r="5"/>
+  </g>
+</svg>

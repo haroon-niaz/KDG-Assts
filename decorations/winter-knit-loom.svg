@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bsk" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#E6B073"/><stop offset="100%" stop-color="#9E632D"/></linearGradient>
+    <radialGradient id="y1" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FF9CC8"/><stop offset="100%" stop-color="#D93878"/></radialGradient>
+    <radialGradient id="y2" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#90E0EF"/><stop offset="100%" stop-color="#0096C7"/></radialGradient>
+    <radialGradient id="y3" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFE066"/><stop offset="100%" stop-color="#E69B00"/></radialGradient>
+  </defs>
+  <ellipse cx="100" cy="180" rx="66" ry="11" fill="#3B2314" opacity="0.25"/>
+  <line x1="48" y1="42" x2="132" y2="128" stroke="#D99B58" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="46" cy="40" r="8" fill="#FF5FA2"/>
+  <line x1="152" y1="42" x2="68" y2="128" stroke="#D99B58" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="154" cy="40" r="8" fill="#38BDF8"/>
+  <circle cx="72" cy="108" r="28" fill="url(#y1)"/>
+  <circle cx="128" cy="108" r="28" fill="url(#y2)"/>
+  <circle cx="100" cy="96" r="26" fill="url(#y3)"/>
+  <path d="M36,112 L164,112 L150,176 Q100,186 50,176 Z" fill="url(#bsk)" stroke="#7A491E" stroke-width="3"/>
+  <rect x="30" y="106" width="140" height="14" rx="7" fill="#F3CFA0" stroke="#7A491E" stroke-width="2.5"/>
+  <line x1="56" y1="138" x2="144" y2="138" stroke="#7A491E" stroke-width="2.5" opacity="0.45"/>
+  <line x1="58" y1="158" x2="142" y2="158" stroke="#7A491E" stroke-width="2.5" opacity="0.45"/>
+</svg>

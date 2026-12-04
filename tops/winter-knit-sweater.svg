@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="sw" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="{{light}}"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M114,182 L80,298 L98,302 L124,212 Z" fill="url(#sw)" stroke="{{dark}}" stroke-width="2.5"/>
+  <path d="M186,182 L220,298 L202,302 L176,212 Z" fill="url(#sw)" stroke="{{dark}}" stroke-width="2.5"/>
+  <path d="M114,176 Q150,192 186,176 L192,306 Q150,316 108,306 Z" fill="url(#sw)" stroke="{{dark}}" stroke-width="2.5"/>
+  <rect x="128" y="162" width="44" height="22" rx="8" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
+  <rect x="108" y="294" width="84" height="14" rx="5" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
+  <g stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.92">
+    <line x1="150" y1="218" x2="150" y2="254"/><line x1="132" y1="236" x2="168" y2="236"/>
+    <line x1="137" y1="223" x2="163" y2="249"/><line x1="163" y1="223" x2="137" y2="249"/>
+  </g>
+  <circle cx="126" cy="272" r="4" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="150" cy="272" r="4" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="174" cy="272" r="4" fill="#FFFFFF" opacity="0.85"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="tt" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="{{light}}"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <!-- Long wool sleeves -->
+  <path d="M114,182 L80,294 L97,298 L124,210 Z" fill="url(#tt)" stroke="{{dark}}" stroke-width="2.2"/>
+  <path d="M186,182 L220,294 L203,298 L176,210 Z" fill="url(#tt)" stroke="{{dark}}" stroke-width="2.2"/>
+  <!-- Tailored winter dress body -->
+  <path d="M116,178 Q150,190 184,178 L188,266 L224,422 Q150,444 76,422 L112,266 Z" fill="url(#tt)" stroke="{{dark}}" stroke-width="2.4"/>
+  <!-- Tartan plaid wool check lines -->
+  <g stroke="{{dark}}" stroke-width="3.5" opacity="0.32">
+    <line x1="128" y1="268" x2="104" y2="426"/><line x1="150" y1="268" x2="150" y2="432"/><line x1="172" y1="268" x2="196" y2="426"/>
+    <line x1="104" y1="306" x2="196" y2="306"/><line x1="94" y1="346" x2="206" y2="346"/><line x1="84" y1="386" x2="216" y2="386"/>
+  </g>
+  <g stroke="#FFF8E7" stroke-width="1.4" opacity="0.65">
+    <line x1="138" y1="268" x2="120" y2="428"/><line x1="162" y1="268" x2="180" y2="428"/>
+    <line x1="100" y1="326" x2="200" y2="326"/><line x1="88" y1="366" x2="212" y2="366"/><line x1="80" y1="406" x2="220" y2="406"/>
+  </g>
+  <!-- Crisp cream Peter-Pan collar & cuffs -->
+  <path d="M122,178 Q136,200 150,190 Q164,200 178,178 Q150,186 122,178 Z" fill="#FFFDF8" stroke="#CBD5E1" stroke-width="1.8"/>
+  <rect x="78" y="286" width="18" height="10" rx="4" transform="rotate(16 87 291)" fill="#FFFDF8" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="204" y="286" width="18" height="10" rx="4" transform="rotate(-16 213 291)" fill="#FFFDF8" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Velvet waist ribbon & bow -->
+  <rect x="112" y="260" width="76" height="12" rx="5" fill="{{dark}}"/>
+  <circle cx="150" cy="266" r="6" fill="#F2C230"/>
+</svg>

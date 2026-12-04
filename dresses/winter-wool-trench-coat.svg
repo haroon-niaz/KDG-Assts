@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="tr" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="{{light}}"/><stop offset="48%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="lp" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="{{light}}"/><stop offset="100%" stop-color="{{color}}"/></linearGradient>
+  </defs>
+  <!-- Tailored wool sleeves -->
+  <path d="M114,182 L78,296 L97,302 L124,210 Z" fill="url(#tr)" stroke="{{dark}}" stroke-width="2.2"/>
+  <path d="M186,182 L222,296 L203,302 L176,210 Z" fill="url(#tr)" stroke="{{dark}}" stroke-width="2.2"/>
+  <rect x="78" y="284" width="20" height="9" rx="3" transform="rotate(17 88 288)" fill="{{dark}}" opacity="0.7"/>
+  <rect x="202" y="284" width="20" height="9" rx="3" transform="rotate(-17 212 288)" fill="{{dark}}" opacity="0.7"/>
+  <!-- Long flared tailored wool coat silhouette -->
+  <path d="M114,176 L150,204 L186,176 L192,262 L230,456 Q150,478 70,456 L108,262 Z" fill="url(#tr)" stroke="{{dark}}" stroke-width="2.4"/>
+  <!-- Subtle woven wool texture lines -->
+  <g stroke="{{light}}" stroke-width="1.2" opacity="0.28">
+    <line x1="108" y1="310" x2="192" y2="310"/><line x1="98" y1="340" x2="202" y2="340"/>
+    <line x1="88" y1="370" x2="212" y2="370"/><line x1="80" y1="400" x2="220" y2="400"/>
+    <line x1="74" y1="430" x2="226" y2="430"/>
+  </g>
+  <!-- Wide notched wool lapels -->
+  <polygon points="116,176 150,214 134,234 106,196" fill="url(#lp)" stroke="{{dark}}" stroke-width="2"/>
+  <polygon points="184,176 150,214 166,234 194,196" fill="url(#lp)" stroke="{{dark}}" stroke-width="2"/>
+  <!-- Center overlap seam -->
+  <line x1="150" y1="214" x2="150" y2="466" stroke="{{dark}}" stroke-width="2" opacity="0.55"/>
+  <!-- Double-breasted pearl-gold buttons -->
+  <g fill="#F3CFA0" stroke="#7A491E" stroke-width="1.4">
+    <circle cx="136" cy="236" r="4.2"/><circle cx="164" cy="236" r="4.2"/>
+    <circle cx="136" cy="256" r="4.2"/><circle cx="164" cy="256" r="4.2"/>
+    <circle cx="136" cy="300" r="4.2"/><circle cx="164" cy="300" r="4.2"/>
+  </g>
+  <!-- Tied wool waist belt & sash -->
+  <rect x="108" y="268" width="84" height="14" rx="5" fill="{{dark}}" stroke="{{dark}}" stroke-width="1.5"/>
+  <rect x="142" y="265" width="16" height="20" rx="4" fill="#F2C230" stroke="#9E6E00" stroke-width="1.8"/>
+  <path d="M138,282 L124,330 L136,334 L148,282 Z" fill="{{dark}}" opacity="0.85"/>
+  <!-- Side welt pockets -->
+  <path d="M98,332 L122,340" stroke="{{dark}}" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M202,332 L178,340" stroke="{{dark}}" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

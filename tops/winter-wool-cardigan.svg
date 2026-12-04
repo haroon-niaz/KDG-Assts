@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="cd" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="{{light}}"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <!-- Cream inner turtleneck -->
+  <path d="M130,164 L170,164 L176,204 L124,204 Z" fill="#FFF8F0" stroke="#D8CFC6" stroke-width="1.8"/>
+  <!-- Chunky knit sleeves -->
+  <path d="M114,182 L78,298 L98,304 L124,212 Z" fill="url(#cd)" stroke="{{dark}}" stroke-width="2.4"/>
+  <path d="M186,182 L222,298 L202,304 L176,212 Z" fill="url(#cd)" stroke="{{dark}}" stroke-width="2.4"/>
+  <!-- Cardigan body -->
+  <path d="M114,178 L142,184 L150,214 L158,184 L186,178 L194,316 Q150,324 106,316 Z" fill="url(#cd)" stroke="{{dark}}" stroke-width="2.4"/>
+  <!-- Cable knit braid lines -->
+  <g stroke="{{light}}" stroke-width="3" fill="none" opacity="0.55" stroke-linecap="round">
+    <path d="M126,206 Q120,222 126,238 Q132,254 126,270 Q120,286 126,302"/>
+    <path d="M174,206 Q180,222 174,238 Q168,254 174,270 Q180,286 174,302"/>
+  </g>
+  <!-- Ribbed center placket & wooden buttons -->
+  <rect x="144" y="212" width="12" height="106" rx="4" fill="{{light}}" stroke="{{dark}}" stroke-width="1.6"/>
+  <circle cx="150" cy="230" r="4" fill="#8C5222"/><circle cx="150" cy="258" r="4" fill="#8C5222"/><circle cx="150" cy="286" r="4" fill="#8C5222"/>
+  <!-- Cozy knit pockets -->
+  <rect x="114" y="274" width="24" height="24" rx="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.8"/>
+  <rect x="162" y="274" width="24" height="24" rx="6" fill="{{light}}" stroke="{{dark}}" stroke-width="1.8"/>
+</svg>

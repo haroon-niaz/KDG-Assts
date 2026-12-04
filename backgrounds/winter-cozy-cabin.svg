@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="logW" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#D99B58"/><stop offset="50%" stop-color="#B87638"/><stop offset="100%" stop-color="#8C5222"/></linearGradient>
+    <linearGradient id="sideL" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#78421A"/><stop offset="100%" stop-color="#B87638"/></linearGradient>
+    <linearGradient id="sideR" x1="100%" y1="0%" x2="0%" y2="0%"><stop offset="0%" stop-color="#78421A"/><stop offset="100%" stop-color="#B87638"/></linearGradient>
+    <linearGradient id="flr" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#E6B88A"/><stop offset="100%" stop-color="#B57B48"/></linearGradient>
+    <radialGradient id="fireG" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFE082" stop-opacity="0.75"/><stop offset="100%" stop-color="#FF8A65" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#logW)"/>
+  <polygon points="0,0 74,72 74,710 0,765" fill="url(#sideL)"/>
+  <polygon points="600,0 526,72 526,710 600,765" fill="url(#sideR)"/>
+  <polygon points="0,0 600,0 526,72 74,72" fill="#7D4920"/>
+  <g stroke="#6E3B16" stroke-width="3" opacity="0.35">
+    <line x1="74" y1="150" x2="526" y2="150"/><line x1="74" y1="240" x2="526" y2="240"/>
+    <line x1="74" y1="330" x2="526" y2="330"/><line x1="74" y1="420" x2="526" y2="420"/>
+    <line x1="74" y1="510" x2="526" y2="510"/><line x1="74" y1="600" x2="526" y2="600"/>
+  </g>
+  <rect x="175" y="160" width="250" height="210" rx="14" fill="#90CAF9" stroke="#5D3314" stroke-width="12"/>
+  <path d="M181,320 Q245,292 310,325 Q375,302 419,320 L419,364 L181,364 Z" fill="#FFFFFF"/>
+  <circle cx="230" cy="215" r="5" fill="#FFF"/><circle cx="340" cy="200" r="6" fill="#FFF"/><circle cx="290" cy="255" r="4" fill="#FFF"/>
+  <line x1="300" y1="160" x2="300" y2="370" stroke="#5D3314" stroke-width="8"/>
+  <line x1="175" y1="265" x2="425" y2="265" stroke="#5D3314" stroke-width="8"/>
+  <path d="M74,105 Q300,155 526,105" fill="none" stroke="#4A2B14" stroke-width="3"/>
+  <g fill="#FFE066">
+    <circle cx="140" cy="118" r="7"/><circle cx="220" cy="128" r="7"/><circle cx="300" cy="131" r="7"/>
+    <circle cx="380" cy="128" r="7"/><circle cx="460" cy="118" r="7"/>
+  </g>
+  <polygon points="0,765 74,710 526,710 600,765 600,1000 0,1000" fill="url(#flr)"/>
+  <ellipse cx="300" cy="845" rx="225" ry="66" fill="#D93848" stroke="#FFF3D6" stroke-width="7"/>
+  <circle cx="300" cy="700" r="140" fill="url(#fireG)"/>
+</svg>

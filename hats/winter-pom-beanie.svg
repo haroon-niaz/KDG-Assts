@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <radialGradient id="bn" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="{{light}}"/><stop offset="60%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></radialGradient>
+    <radialGradient id="pm" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#DDE7F0"/></radialGradient>
+  </defs>
+  <circle cx="150" cy="24" r="18" fill="url(#pm)" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M98,74 C98,32 122,26 150,26 C178,26 202,32 202,74 Z" fill="url(#bn)" stroke="{{dark}}" stroke-width="2.5"/>
+  <path d="M126,30 Q120,52 122,70 M150,28 L150,70 M174,30 Q180,52 178,70" stroke="{{light}}" stroke-width="2.5" fill="none" opacity="0.6"/>
+  <rect x="92" y="64" width="116" height="22" rx="11" fill="{{light}}" stroke="{{dark}}" stroke-width="2.5"/>
+  <line x1="114" y1="66" x2="114" y2="84" stroke="{{dark}}" stroke-width="2" opacity="0.4"/>
+  <line x1="138" y1="66" x2="138" y2="84" stroke="{{dark}}" stroke-width="2" opacity="0.4"/>
+  <line x1="162" y1="66" x2="162" y2="84" stroke="{{dark}}" stroke-width="2" opacity="0.4"/>
+  <line x1="186" y1="66" x2="186" y2="84" stroke="{{dark}}" stroke-width="2" opacity="0.4"/>
+</svg>

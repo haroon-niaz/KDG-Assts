@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="aur" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#283593"/><stop offset="45%" stop-color="#5C6BC0"/><stop offset="100%" stop-color="#B3E5FC"/></linearGradient>
+    <linearGradient id="ice" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#B3E5FC"/><stop offset="100%" stop-color="#4FC3F7"/></linearGradient>
+    <linearGradient id="fl" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#E1F5FE"/><stop offset="100%" stop-color="#81D4FA"/></linearGradient>
+  </defs>
+  <rect width="600" height="1000" fill="url(#aur)"/>
+  <path d="M0,210 Q180,110 340,220 Q470,300 600,170 L600,260 Q450,360 310,275 Q160,185 0,285 Z" fill="#64FFDA" opacity="0.28"/>
+  <polygon points="100,720 140,290 180,720" fill="url(#ice)" opacity="0.88"/>
+  <polygon points="420,720 460,290 500,720" fill="url(#ice)" opacity="0.88"/>
+  <polygon points="210,720 300,170 390,720" fill="url(#ice)" opacity="0.95"/>
+  <path d="M180,720 L180,450 A120,120 0 0,1 420,450 L420,720 Z" fill="#E1F5FE" stroke="#FFFFFF" stroke-width="6"/>
+  <polygon points="0,750 80,710 520,710 600,750 600,1000 0,1000" fill="url(#fl)"/>
+  <ellipse cx="300" cy="845" rx="220" ry="60" fill="#FFFFFF" opacity="0.55"/>
+  <g fill="#FFFFFF">
+    <circle cx="90" cy="100" r="4"/><circle cx="220" cy="80" r="5"/><circle cx="390" cy="110" r="4"/>
+    <circle cx="510" cy="90" r="5"/><circle cx="150" cy="190" r="3.5"/><circle cx="460" cy="210" r="3.5"/>
+  </g>
+</svg>
