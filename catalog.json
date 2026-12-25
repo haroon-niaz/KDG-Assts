@@ -5559,26 +5559,6 @@
                                  ]
                   },
                   {
-                      "id":  "mermaid-waves-hair",
-                      "name":  "Mermaid waves hair",
-                      "slot":  "hair",
-                      "file":  "hair/mermaid-waves-hair.svg",
-                      "bounds":  [
-                                     64,
-                                     52,
-                                     236,
-                                     342
-                                 ],
-                      "colors":  [
-                                     "pink",
-                                     "lilac",
-                                     "gold",
-                                     "brown",
-                                     "black",
-                                     "turquoise"
-                                 ]
-                  },
-                  {
                       "id":  "pearl-seashell-tiara",
                       "name":  "Pearl seashell tiara",
                       "slot":  "hat",
@@ -5743,6 +5723,11 @@
                            "name":  "flowing golden waves",
                            "back":  "hair/flowing-golden-waves-back.svg",
                            "front":  "hair/flowing-golden-waves-front.svg"
+                       },
+                       {
+                           "id":  "mermaid-waves-hair",
+                           "name":  "Mermaid waves",
+                           "file":  "hair/mermaid-waves-hair.svg"
                        }
                    ],
     "lipStyles":  [
@@ -8231,7 +8216,7 @@
                                         "royal-star-gown",
                                         "pearl-seashell-tiara",
                                         "iridescent-fairy-wings",
-                                        "mermaid-waves-hair",
+                                        "seashell-pearl-top",
                                         "fashion-atelier-pink"
                                     ]
                  },
@@ -8338,7 +8323,6 @@
                      "items":  [
                                    "mermaid-couture-gown",
                                    "pearl-seashell-tiara",
-                                   "mermaid-waves-hair",
                                    "mermaid-crystal-boots",
                                    "pearl-drop-earrings",
                                    "seashell-clutch-bag"
