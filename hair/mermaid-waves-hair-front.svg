@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M 96 92 C 110 54 190 54 204 92 C 186 78 166 76 150 86 C 134 76 114 78 96 92 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.8"/>
+</svg>

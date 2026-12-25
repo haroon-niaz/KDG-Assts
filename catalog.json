@@ -5727,7 +5727,8 @@
                        {
                            "id":  "mermaid-waves-hair",
                            "name":  "Mermaid waves",
-                           "file":  "hair/mermaid-waves-hair.svg"
+                           "back":  "hair/mermaid-waves-hair.svg",
+                           "front":  "hair/mermaid-waves-hair-front.svg"
                        }
                    ],
     "lipStyles":  [
