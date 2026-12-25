@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="mwHair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="{{light}}"/>
+      <stop offset="45%" stop-color="{{color}}"/>
+      <stop offset="100%" stop-color="{{dark}}"/>
+    </linearGradient>
+  </defs>
+  <!-- Flowing wavy locks behind shoulders -->
+  <path d="M 92 86 C 64 134 60 220 76 296 C 84 328 106 346 118 332 L 118 168 L 182 168 L 182 332 C 194 346 216 328 224 296 C 240 220 236 134 208 86 C 188 46 112 46 92 86 Z" fill="url(#mwHair)" stroke="{{dark}}" stroke-width="2.2"/>
+  <!-- Soft parted bangs -->
+  <path d="M 96 92 C 110 54 190 54 204 92 C 186 78 166 76 150 86 C 134 76 114 78 96 92 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.8"/>
+  <!-- Silky wave highlights -->
+  <g stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M 88 156 Q 74 202 88 250"/><path d="M 212 156 Q 226 202 212 250"/>
+  </g>
+</svg>

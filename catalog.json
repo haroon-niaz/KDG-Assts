@@ -1,5 +1,5 @@
 {
-    "version":  44,
+    "version":  45,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -5437,6 +5437,226 @@
                                      "purple",
                                      "khaki"
                                  ]
+                  },
+                  {
+                      "id":  "mermaid-couture-gown",
+                      "name":  "Mermaid couture gown",
+                      "slot":  "dress",
+                      "file":  "dresses/mermaid-couture-gown.svg",
+                      "bounds":  [
+                                     56,
+                                     174,
+                                     244,
+                                     548
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "turquoise",
+                                     "lilac",
+                                     "rose",
+                                     "sky",
+                                     "mint"
+                                 ]
+                  },
+                  {
+                      "id":  "royal-star-gown",
+                      "name":  "Royal starlight gown",
+                      "slot":  "dress",
+                      "file":  "dresses/royal-star-gown.svg",
+                      "bounds":  [
+                                     46,
+                                     174,
+                                     254,
+                                     556
+                                 ],
+                      "colors":  [
+                                     "purple",
+                                     "navy",
+                                     "rose",
+                                     "maroon",
+                                     "teal",
+                                     "gold"
+                                 ]
+                  },
+                  {
+                      "id":  "seashell-pearl-top",
+                      "name":  "Seashell pearl top",
+                      "slot":  "top",
+                      "file":  "tops/seashell-pearl-top.svg",
+                      "bounds":  [
+                                     106,
+                                     174,
+                                     194,
+                                     272
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "lilac",
+                                     "turquoise",
+                                     "coral",
+                                     "white",
+                                     "gold"
+                                 ]
+                  },
+                  {
+                      "id":  "organza-petal-skirt",
+                      "name":  "Organza petal skirt",
+                      "slot":  "bottom",
+                      "file":  "bottoms/organza-petal-skirt.svg",
+                      "bounds":  [
+                                     66,
+                                     292,
+                                     234,
+                                     474
+                                 ],
+                      "colors":  [
+                                     "lilac",
+                                     "pink",
+                                     "mint",
+                                     "sky",
+                                     "peach",
+                                     "yellow"
+                                 ]
+                  },
+                  {
+                      "id":  "mermaid-crystal-boots",
+                      "name":  "Mermaid crystal boots",
+                      "slot":  "shoes",
+                      "file":  "shoes/mermaid-crystal-boots.svg",
+                      "bounds":  [
+                                     96,
+                                     474,
+                                     204,
+                                     556
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "turquoise",
+                                     "lilac",
+                                     "silver",
+                                     "gold",
+                                     "rose"
+                                 ]
+                  },
+                  {
+                      "id":  "fairy-ribbon-sandals",
+                      "name":  "Fairy ribbon sandals",
+                      "slot":  "shoes",
+                      "file":  "shoes/fairy-ribbon-sandals.svg",
+                      "bounds":  [
+                                     98,
+                                     490,
+                                     202,
+                                     556
+                                 ],
+                      "colors":  [
+                                     "lilac",
+                                     "pink",
+                                     "gold",
+                                     "mint",
+                                     "sky",
+                                     "white"
+                                 ]
+                  },
+                  {
+                      "id":  "mermaid-waves-hair",
+                      "name":  "Mermaid waves hair",
+                      "slot":  "hair",
+                      "file":  "hair/mermaid-waves-hair.svg",
+                      "bounds":  [
+                                     64,
+                                     52,
+                                     236,
+                                     342
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "lilac",
+                                     "gold",
+                                     "brown",
+                                     "black",
+                                     "turquoise"
+                                 ]
+                  },
+                  {
+                      "id":  "pearl-seashell-tiara",
+                      "name":  "Pearl seashell tiara",
+                      "slot":  "hat",
+                      "file":  "hats/pearl-seashell-tiara.svg",
+                      "bounds":  [
+                                     106,
+                                     36,
+                                     194,
+                                     74
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "gold",
+                                     "silver",
+                                     "lilac",
+                                     "turquoise",
+                                     "white"
+                                 ]
+                  },
+                  {
+                      "id":  "iridescent-fairy-wings",
+                      "name":  "Iridescent fairy wings",
+                      "slot":  "wings",
+                      "file":  "wings/iridescent-fairy-wings.svg",
+                      "bounds":  [
+                                     24,
+                                     142,
+                                     276,
+                                     348
+                                 ],
+                      "colors":  [
+                                     "lilac",
+                                     "pink",
+                                     "turquoise",
+                                     "mint",
+                                     "sky",
+                                     "gold"
+                                 ]
+                  },
+                  {
+                      "id":  "pearl-drop-earrings",
+                      "name":  "Pearl drop earrings",
+                      "slot":  "earrings",
+                      "file":  "earrings/pearl-drop-earrings.svg",
+                      "bounds":  [
+                                     90,
+                                     120,
+                                     210,
+                                     146
+                                 ],
+                      "colors":  [
+                                     "white",
+                                     "pink",
+                                     "gold",
+                                     "lilac",
+                                     "turquoise",
+                                     "silver"
+                                 ]
+                  },
+                  {
+                      "id":  "seashell-clutch-bag",
+                      "name":  "Seashell clutch bag",
+                      "slot":  "bag",
+                      "file":  "bags/seashell-clutch-bag.svg",
+                      "bounds":  [
+                                     210,
+                                     270,
+                                     266,
+                                     348
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "gold",
+                                     "lilac",
+                                     "turquoise",
+                                     "white",
+                                     "coral"
+                                 ]
                   }
               ],
     "hairStyles":  [
@@ -7268,6 +7488,12 @@
                             "name":  "Ice Castle",
                             "file":  "backgrounds/winter-ice-castle.svg",
                             "defaultColor":  "#5C6BC0"
+                        },
+                        {
+                            "id":  "fashion-atelier-pink",
+                            "name":  "Fashion Atelier",
+                            "file":  "backgrounds/fashion-atelier-pink.svg",
+                            "defaultColor":  "#F4B4D4"
                         }
                     ],
     "faceStickers":  [
@@ -7982,14 +8208,32 @@
                             "name":  "Gingerbread house",
                             "file":  "decorations/winter-gingerbread-house.svg",
                             "defaultColor":  "#D99B58"
+                        },
+                        {
+                            "id":  "tailor-mannequin",
+                            "name":  "Tailor mannequin",
+                            "file":  "decorations/tailor-mannequin.svg",
+                            "defaultColor":  "#FF6CA8"
+                        },
+                        {
+                            "id":  "boutique-dress-rack",
+                            "name":  "Boutique dress rack",
+                            "file":  "decorations/boutique-dress-rack.svg",
+                            "defaultColor":  "#E3B94F"
                         }
                     ],
     "whatsNew":  {
-                     "title":  "Winter Wonderland \u0026 Wool Fashion!",
-                     "notes":  [
-                                   "12 cozy Winter clothes: Wool Trench Coat, Parisian Cape, Tartan Dress, Cardigan, Poncho, Beanie \u0026 Wool Boots!",
-                                   "3 snowy 3D backgrounds + 12 Winter Dream House objects (Fireplace, Snowman, Cocoa Stand, Gingerbread House \u0026 more)!"
-                               ]
+                     "version":  45,
+                     "title":  "Mermaid \u0026 Royal Atelier Pack!",
+                     "summary":  "14 brand-new 2.5D couture Mermaid, Fairy \u0026 Royal Starlight clothes, tiara, wings, pink Fashion Atelier room, and 2 cosplay sets!",
+                     "highlights":  [
+                                        "mermaid-couture-gown",
+                                        "royal-star-gown",
+                                        "pearl-seashell-tiara",
+                                        "iridescent-fairy-wings",
+                                        "mermaid-waves-hair",
+                                        "fashion-atelier-pink"
+                                    ]
                  },
     "sets":  [
                  {
@@ -8087,6 +8331,30 @@
                                    "winter-tall-wool-boots"
                                ],
                      "scene":  "winter-snow-wonderland"
+                 },
+                 {
+                     "id":  "mermaid-cosplay-set",
+                     "name":  "Pink Mermaid",
+                     "items":  [
+                                   "mermaid-couture-gown",
+                                   "pearl-seashell-tiara",
+                                   "mermaid-waves-hair",
+                                   "mermaid-crystal-boots",
+                                   "pearl-drop-earrings",
+                                   "seashell-clutch-bag"
+                               ],
+                     "scene":  "fashion-atelier-pink"
+                 },
+                 {
+                     "id":  "royal-starlight-set",
+                     "name":  "Royal Starlight",
+                     "items":  [
+                                   "royal-star-gown",
+                                   "iridescent-fairy-wings",
+                                   "fairy-ribbon-sandals",
+                                   "pearl-drop-earrings"
+                               ],
+                     "scene":  "fashion-atelier-pink"
                  }
              ],
     "worldQuests":  [

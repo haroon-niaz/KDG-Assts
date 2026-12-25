@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="rsVelvet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{{dark}}"/>
+      <stop offset="32%" stop-color="{{color}}"/>
+      <stop offset="55%" stop-color="{{light}}"/>
+      <stop offset="82%" stop-color="{{color}}"/>
+      <stop offset="100%" stop-color="{{dark}}"/>
+    </linearGradient>
+    <linearGradient id="rsGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF2A8"/>
+      <stop offset="50%" stop-color="#F2C230"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="rsTulle" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="{{color}}" stop-opacity="0.96"/>
+      <stop offset="72%" stop-color="{{light}}" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#FFEBA8" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <!-- Pearl straps -->
+  <path d="M 115 174 L 116 204 M 185 174 L 184 204" stroke="#FFF4D6" stroke-width="3.2" stroke-dasharray="1 5" stroke-linecap="round"/>
+  <!-- Flowing starry ballgown skirt -->
+  <path d="M 110 288 C 78 356 54 446 46 534 Q 150 560 254 534 C 246 446 222 356 190 288 Z" fill="url(#rsTulle)" stroke="{{dark}}" stroke-width="2.2"/>
+  <!-- Translucent layered overskirt drape -->
+  <path d="M 110 288 C 88 340 72 406 70 462 C 102 444 128 410 150 370 C 172 410 198 444 230 462 C 228 406 212 340 190 288 Z" fill="url(#rsVelvet)" fill-opacity="0.75" stroke="url(#rsGold)" stroke-width="1.6"/>
+  <!-- Velvet celestial bodice -->
+  <path d="M 108 206 Q 130 194 150 212 Q 170 194 192 206 L 188 288 L 150 308 L 112 288 Z" fill="url(#rsVelvet)" stroke="url(#rsGold)" stroke-width="2.4"/>
+  <!-- Golden crescent star brooch -->
+  <circle cx="150" cy="222" r="8" fill="url(#rsGold)"/>
+  <circle cx="153" cy="220" r="6" fill="{{dark}}"/>
+  <!-- Starlight constellations -->
+  <g fill="#FFF2A8">
+    <circle cx="116" cy="368" r="2.6"/><circle cx="132" cy="410" r="2.2"/><circle cx="104" cy="442" r="2.8"/>
+    <circle cx="186" cy="376" r="2.6"/><circle cx="170" cy="422" r="2.2"/><circle cx="204" cy="456" r="2.8"/>
+    <circle cx="150" cy="466" r="3.2"/><circle cx="128" cy="496" r="2.4"/><circle cx="176" cy="498" r="2.4"/>
+  </g>
+</svg>

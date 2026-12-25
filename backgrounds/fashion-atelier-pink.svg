@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="faWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE6F2"/>
+      <stop offset="65%" stop-color="#FAD4E6"/>
+      <stop offset="100%" stop-color="#F2BDD7"/>
+    </linearGradient>
+    <linearGradient id="faFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7C29C"/>
+      <stop offset="100%" stop-color="#C9986B"/>
+    </linearGradient>
+    <radialGradient id="faSpot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFF8E2" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFF8E2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="690" fill="url(#faWall)"/>
+  <!-- Arched sunlit boutique windows -->
+  <path d="M 70 180 A 75 75 0 0 1 220 180 L 220 560 L 70 560 Z" fill="#FFF9F0" stroke="#EBC4D8" stroke-width="8"/>
+  <path d="M 380 180 A 75 75 0 0 1 530 180 L 530 560 L 380 560 Z" fill="#FFF9F0" stroke="#EBC4D8" stroke-width="8"/>
+  <!-- Pink velvet curtains -->
+  <path d="M 55 110 L 115 110 Q 95 340 120 650 L 55 650 Z" fill="#E88EB4"/>
+  <path d="M 485 110 L 545 110 L 545 650 L 480 650 Q 505 340 485 110 Z" fill="#E88EB4"/>
+  <!-- Center gold wall panel -->
+  <rect x="242" y="150" width="116" height="420" rx="14" fill="#FDE7F2" stroke="#E8C272" stroke-width="3.5"/>
+  <!-- Warm oak floor + spotlight -->
+  <rect y="680" width="600" height="320" fill="url(#faFloor)"/>
+  <ellipse cx="300" cy="810" rx="220" ry="86" fill="url(#faSpot)"/>
+</svg>

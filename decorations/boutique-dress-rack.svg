@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Gold frame -->
+  <path d="M 32 178 L 32 42 Q 32 32 42 32 L 158 32 Q 168 32 168 42 L 168 178" fill="none" stroke="#E3B94F" stroke-width="6" stroke-linecap="round"/>
+  <line x1="22" y1="178" x2="178" y2="178" stroke="#C59632" stroke-width="6" stroke-linecap="round"/>
+  <!-- 3 pastel couture dresses on hangers -->
+  <path d="M 54 58 L 78 58 L 86 144 Q 66 152 46 144 Z" fill="#FF9CC2" stroke="#D96B96" stroke-width="2"/>
+  <path d="M 88 58 L 112 58 L 120 148 Q 100 156 80 148 Z" fill="#A8D8FF" stroke="#6BA2D6" stroke-width="2"/>
+  <path d="M 122 58 L 146 58 L 154 144 Q 134 152 114 144 Z" fill="#C8A8F0" stroke="#9270C4" stroke-width="2"/>
+</svg>

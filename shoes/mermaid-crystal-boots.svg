@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="mbGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{{dark}}"/>
+      <stop offset="45%" stop-color="{{light}}"/>
+      <stop offset="100%" stop-color="{{color}}"/>
+    </linearGradient>
+  </defs>
+  <!-- Left crystal boot -->
+  <path d="M 106 476 L 138 476 L 140 546 Q 124 558 98 552 Q 94 538 106 526 Z" fill="url(#mbGrad)" stroke="{{dark}}" stroke-width="2"/>
+  <path d="M 106 478 Q 122 486 138 478" fill="none" stroke="#FFF6FB" stroke-width="3.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+  <!-- Right crystal boot -->
+  <path d="M 162 476 L 194 476 L 194 526 Q 206 538 202 552 Q 176 558 160 546 Z" fill="url(#mbGrad)" stroke="{{dark}}" stroke-width="2"/>
+  <path d="M 162 478 Q 178 486 194 478" fill="none" stroke="#FFF6FB" stroke-width="3.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="opPetal" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="{{color}}"/>
+      <stop offset="60%" stop-color="{{light}}" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <!-- Back full organza layer -->
+  <path d="M 110 294 C 82 346 66 408 66 462 C 98 476 126 464 150 444 C 174 464 202 476 234 462 C 234 408 218 346 190 294 Z" fill="url(#opPetal)" stroke="{{dark}}" stroke-width="2"/>
+  <!-- Front scalloped fairy petals -->
+  <path d="M 110 294 C 96 340 84 378 88 416 C 110 412 132 390 150 364 C 168 390 190 412 212 416 C 216 378 204 340 190 294 Z" fill="{{color}}" fill-opacity="0.72" stroke="#F4D36A" stroke-width="1.6"/>
+  <!-- Gold shimmer veins -->
+  <g stroke="#F8DC7C" stroke-opacity="0.7" stroke-width="1.2" fill="none">
+    <path d="M 124 302 Q 110 354 98 402"/><path d="M 176 302 Q 190 354 202 402"/>
+    <path d="M 150 302 L 150 434"/>
+  </g>
+  <!-- Pearl waistband -->
+  <path d="M 109 294 Q 150 304 191 294" fill="none" stroke="#FFF6FB" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="mSatin" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{{dark}}"/>
+      <stop offset="30%" stop-color="{{light}}"/>
+      <stop offset="55%" stop-color="{{color}}"/>
+      <stop offset="82%" stop-color="{{light}}"/>
+      <stop offset="100%" stop-color="{{dark}}"/>
+    </linearGradient>
+    <linearGradient id="mFin" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="{{color}}" stop-opacity="0.92"/>
+      <stop offset="65%" stop-color="{{light}}" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="mPearl" cx="0.35" cy="0.3" r="0.65">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#FFF0F7"/>
+      <stop offset="100%" stop-color="#D8B4C8"/>
+    </radialGradient>
+  </defs>
+  <!-- Pearl shoulder straps -->
+  <g fill="url(#mPearl)" stroke="#E3C2D2" stroke-width="0.7">
+    <circle cx="116" cy="176" r="3.2"/><circle cx="116" cy="186" r="3.2"/><circle cx="117" cy="196" r="3.2"/>
+    <circle cx="184" cy="176" r="3.2"/><circle cx="184" cy="186" r="3.2"/><circle cx="183" cy="196" r="3.2"/>
+  </g>
+  <!-- Flowing translucent mermaid tail fluke -->
+  <path d="M 124 446 C 102 478 64 510 56 544 C 84 550 116 538 150 512 C 184 538 216 550 244 544 C 236 510 198 478 176 446 Z" fill="url(#mFin)" stroke="{{dark}}" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.3" fill="none">
+    <path d="M 136 462 Q 102 502 74 538"/><path d="M 144 468 Q 124 506 108 534"/>
+    <path d="M 164 462 Q 198 502 226 538"/><path d="M 156 468 Q 176 506 192 534"/>
+  </g>
+  <!-- Fitted shimmering mermaid tail skirt -->
+  <path d="M 110 292 C 102 340 110 412 124 456 Q 150 472 176 456 C 190 412 198 340 190 292 Z" fill="url(#mSatin)" stroke="{{dark}}" stroke-width="2.2"/>
+  <!-- Shimmering overlapping scales -->
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.48" stroke-width="1.4">
+    <path d="M 116 324 Q 126 334 136 324 Q 146 334 156 324 Q 166 334 176 324 Q 184 332 188 324"/>
+    <path d="M 114 344 Q 124 354 134 344 Q 144 354 154 344 Q 164 354 174 344 Q 184 354 189 344"/>
+    <path d="M 116 364 Q 126 374 136 364 Q 146 374 156 364 Q 166 374 176 364 Q 183 372 187 364"/>
+    <path d="M 119 386 Q 129 396 139 386 Q 149 396 159 386 Q 169 396 179 386"/>
+    <path d="M 122 408 Q 132 418 142 408 Q 152 418 162 408 Q 172 418 180 408"/>
+    <path d="M 125 430 Q 135 440 145 430 Q 155 440 165 430 Q 172 438 177 430"/>
+  </g>
+  <!-- Translucent organza hip-peplum fins -->
+  <path d="M 108 290 C 86 306 76 332 82 350 C 98 344 114 330 124 314 C 136 328 164 328 176 314 C 186 330 202 344 218 350 C 224 332 214 306 192 290 Z" fill="url(#mFin)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.4"/>
+  <!-- Sculpted ribbed seashell bustier -->
+  <path d="M 108 214 C 108 194 138 194 150 218 C 162 194 192 194 192 214 C 194 244 188 272 186 292 Q 150 302 114 292 C 112 272 106 244 108 214 Z" fill="url(#mSatin)" stroke="{{dark}}" stroke-width="2.2"/>
+  <!-- Shell cup ribs -->
+  <g stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="1.4" fill="none">
+    <path d="M 122 204 Q 128 228 144 244"/><path d="M 134 202 Q 138 224 147 242"/>
+    <path d="M 178 204 Q 172 228 156 244"/><path d="M 166 202 Q 162 224 153 242"/>
+  </g>
+  <!-- Golden pearl waist belt & center brooch -->
+  <path d="M 110 290 Q 150 302 190 290" fill="none" stroke="#F4C747" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="150" cy="238" r="8.5" fill="#F4C747" stroke="#B8860B" stroke-width="1.3"/>
+  <circle cx="150" cy="238" r="5.5" fill="url(#mPearl)"/>
+  <circle cx="150" cy="250" r="3.4" fill="url(#mPearl)"/>
+</svg>
