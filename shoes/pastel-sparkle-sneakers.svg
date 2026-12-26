@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <!-- Chunky pearlescent white soles -->
+  <rect x="96" y="540" width="48" height="12" rx="6" fill="#FFFFFF" stroke="#D8CFE0" stroke-width="1.6"/>
+  <rect x="156" y="540" width="48" height="12" rx="6" fill="#FFFFFF" stroke="#D8CFE0" stroke-width="1.6"/>
+  <!-- High-top glitter uppers -->
+  <path d="M 106 498 L 138 498 L 142 540 L 98 540 Q 98 524 106 518 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.8"/>
+  <path d="M 162 498 L 194 498 L 194 518 Q 202 524 202 540 L 158 540 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="1.8"/>
+  <!-- Satin ribbon laces & gold stars -->
+  <g stroke="#FFF4FA" stroke-width="2.2" stroke-linecap="round">
+    <line x1="112" y1="510" x2="132" y2="510"/><line x1="110" y1="520" x2="132" y2="520"/>
+    <line x1="168" y1="510" x2="188" y2="510"/><line x1="168" y1="520" x2="190" y2="520"/>
+  </g>
+  <circle cx="124" cy="530" r="4" fill="#F4C747"/><circle cx="176" cy="530" r="4" fill="#F4C747"/>
+</svg>

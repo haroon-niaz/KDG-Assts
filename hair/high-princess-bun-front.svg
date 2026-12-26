@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M 96 98 C 108 58 192 58 204 98 C 186 80 166 78 150 88 C 134 78 114 80 96 98 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.8"/>
+  <path d="M 102 98 Q 92 126 100 152 M 198 98 Q 208 126 200 152" fill="none" stroke="{{color}}" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

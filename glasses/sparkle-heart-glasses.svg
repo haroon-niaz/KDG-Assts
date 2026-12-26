@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M 124 132 C 106 120 106 102 118 102 C 124 102 128 108 128 108 C 128 108 132 102 138 102 C 150 102 150 120 124 132 Z" fill="{{light}}" fill-opacity="0.45" stroke="{{color}}" stroke-width="3.2"/>
+  <path d="M 176 132 C 150 120 150 102 162 102 C 168 102 172 108 172 108 C 172 108 176 102 182 102 C 194 102 194 120 176 132 Z" fill="{{light}}" fill-opacity="0.45" stroke="{{color}}" stroke-width="3.2"/>
+  <line x1="145" y1="112" x2="155" y2="112" stroke="#F4C747" stroke-width="3" stroke-linecap="round"/>
+</svg>

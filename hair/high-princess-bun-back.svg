@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <radialGradient id="hbGrad" cx="0.4" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="{{light}}"/>
+      <stop offset="55%" stop-color="{{color}}"/>
+      <stop offset="100%" stop-color="{{dark}}"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="150" cy="46" rx="44" ry="30" fill="url(#hbGrad)" stroke="{{dark}}" stroke-width="2.2"/>
+  <path d="M 114 48 Q 150 32 186 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 96 96 C 96 58 204 58 204 96 C 206 132 194 156 182 162 L 118 162 C 106 156 94 132 96 96 Z" fill="{{color}}" stroke="{{dark}}" stroke-width="2"/>
+</svg>

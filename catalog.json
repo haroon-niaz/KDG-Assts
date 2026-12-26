@@ -1,5 +1,5 @@
 {
-    "version":  45,
+    "version":  46,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -5637,6 +5637,146 @@
                                      "white",
                                      "coral"
                                  ]
+                  },
+                  {
+                      "id":  "ice-crystal-ballgown",
+                      "name":  "Ice crystal ballgown",
+                      "slot":  "dress",
+                      "file":  "dresses/ice-crystal-ballgown.svg",
+                      "bounds":  [
+                                     40,
+                                     184,
+                                     260,
+                                     556
+                                 ],
+                      "colors":  [
+                                     "sky",
+                                     "blue",
+                                     "turquoise",
+                                     "lilac",
+                                     "white",
+                                     "silver"
+                                 ]
+                  },
+                  {
+                      "id":  "candy-tutu-dress",
+                      "name":  "Candy tutu dress",
+                      "slot":  "dress",
+                      "file":  "dresses/candy-tutu-dress.svg",
+                      "bounds":  [
+                                     60,
+                                     176,
+                                     240,
+                                     456
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "peach",
+                                     "lilac",
+                                     "mint",
+                                     "yellow",
+                                     "rose"
+                                 ]
+                  },
+                  {
+                      "id":  "satin-ribbon-heels",
+                      "name":  "Satin ribbon heels",
+                      "slot":  "shoes",
+                      "file":  "shoes/satin-ribbon-heels.svg",
+                      "bounds":  [
+                                     96,
+                                     518,
+                                     204,
+                                     558
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "rose",
+                                     "lilac",
+                                     "sky",
+                                     "gold",
+                                     "white"
+                                 ]
+                  },
+                  {
+                      "id":  "pastel-sparkle-sneakers",
+                      "name":  "Sparkle sneakers",
+                      "slot":  "shoes",
+                      "file":  "shoes/pastel-sparkle-sneakers.svg",
+                      "bounds":  [
+                                     96,
+                                     496,
+                                     204,
+                                     554
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "lilac",
+                                     "mint",
+                                     "sky",
+                                     "yellow",
+                                     "white"
+                                 ]
+                  },
+                  {
+                      "id":  "ice-snowflake-tiara",
+                      "name":  "Ice snowflake tiara",
+                      "slot":  "hat",
+                      "file":  "hats/ice-snowflake-tiara.svg",
+                      "bounds":  [
+                                     104,
+                                     34,
+                                     196,
+                                     74
+                                 ],
+                      "colors":  [
+                                     "sky",
+                                     "silver",
+                                     "blue",
+                                     "white",
+                                     "lilac",
+                                     "turquoise"
+                                 ]
+                  },
+                  {
+                      "id":  "candy-satin-bow-band",
+                      "name":  "Candy satin bow",
+                      "slot":  "hat",
+                      "file":  "hats/candy-satin-bow-band.svg",
+                      "bounds":  [
+                                     100,
+                                     32,
+                                     200,
+                                     90
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "rose",
+                                     "mint",
+                                     "lilac",
+                                     "peach",
+                                     "yellow"
+                                 ]
+                  },
+                  {
+                      "id":  "sparkle-heart-glasses",
+                      "name":  "Sparkle heart glasses",
+                      "slot":  "glasses",
+                      "file":  "glasses/sparkle-heart-glasses.svg",
+                      "bounds":  [
+                                     104,
+                                     100,
+                                     196,
+                                     136
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "rose",
+                                     "purple",
+                                     "sky",
+                                     "gold",
+                                     "mint"
+                                 ]
                   }
               ],
     "hairStyles":  [
@@ -5729,6 +5869,24 @@
                            "name":  "Mermaid waves",
                            "back":  "hair/mermaid-waves-hair.svg",
                            "front":  "hair/mermaid-waves-hair-front.svg"
+                       },
+                       {
+                           "id":  "high-princess-bun",
+                           "name":  "High princess bun",
+                           "back":  "hair/high-princess-bun-back.svg",
+                           "front":  "hair/high-princess-bun-front.svg"
+                       },
+                       {
+                           "id":  "bouncy-twin-pigtails",
+                           "name":  "Twin pigtails",
+                           "back":  "hair/bouncy-twin-pigtails-back.svg",
+                           "front":  "hair/bouncy-twin-pigtails-front.svg"
+                       },
+                       {
+                           "id":  "royal-long-braids",
+                           "name":  "Long braids",
+                           "back":  "hair/royal-long-braids-back.svg",
+                           "front":  "hair/royal-long-braids-front.svg"
                        }
                    ],
     "lipStyles":  [
@@ -7480,6 +7638,12 @@
                             "name":  "Fashion Atelier",
                             "file":  "backgrounds/fashion-atelier-pink.svg",
                             "defaultColor":  "#F4B4D4"
+                        },
+                        {
+                            "id":  "glam-beauty-salon",
+                            "name":  "Beauty Salon",
+                            "file":  "backgrounds/glam-beauty-salon.svg",
+                            "defaultColor":  "#F6D5EC"
                         }
                     ],
     "faceStickers":  [
@@ -8206,19 +8370,37 @@
                             "name":  "Boutique dress rack",
                             "file":  "decorations/boutique-dress-rack.svg",
                             "defaultColor":  "#E3B94F"
+                        },
+                        {
+                            "id":  "velvet-shoe-cushion",
+                            "name":  "Velvet shoe cushion",
+                            "file":  "decorations/velvet-shoe-cushion.svg",
+                            "defaultColor":  "#E88EB4"
+                        },
+                        {
+                            "id":  "hollywood-vanity-mirror",
+                            "name":  "Vanity mirror",
+                            "file":  "decorations/hollywood-vanity-mirror.svg",
+                            "defaultColor":  "#FF8FC7"
+                        },
+                        {
+                            "id":  "glam-lipstick-stand",
+                            "name":  "Makeup stand",
+                            "file":  "decorations/glam-lipstick-stand.svg",
+                            "defaultColor":  "#FF5FA2"
                         }
                     ],
     "whatsNew":  {
-                     "version":  45,
-                     "title":  "Mermaid \u0026 Royal Atelier Pack!",
-                     "summary":  "14 brand-new 2.5D couture Mermaid, Fairy \u0026 Royal Starlight clothes, tiara, wings, pink Fashion Atelier room, and 2 cosplay sets!",
+                     "version":  46,
+                     "title":  "Princess Salon \u0026 Hairstyles Pack!",
+                     "summary":  "3 new royal hairstyles (High Bun, Pigtails, Braids), Ice Crystal Ballgown, Candy Tutu Dress, Ribbon Heels, Sparkle Sneakers, Heart Glasses, Beauty Salon room \u0026 2 Princess sets!",
                      "highlights":  [
-                                        "mermaid-couture-gown",
-                                        "royal-star-gown",
-                                        "pearl-seashell-tiara",
-                                        "iridescent-fairy-wings",
-                                        "seashell-pearl-top",
-                                        "fashion-atelier-pink"
+                                        "ice-crystal-ballgown",
+                                        "candy-tutu-dress",
+                                        "ice-snowflake-tiara",
+                                        "satin-ribbon-heels",
+                                        "pastel-sparkle-sneakers",
+                                        "glam-beauty-salon"
                                     ]
                  },
     "sets":  [
@@ -8340,6 +8522,28 @@
                                    "pearl-drop-earrings"
                                ],
                      "scene":  "fashion-atelier-pink"
+                 },
+                 {
+                     "id":  "ice-princess-set",
+                     "name":  "Ice Princess",
+                     "items":  [
+                                   "ice-crystal-ballgown",
+                                   "ice-snowflake-tiara",
+                                   "fairy-ribbon-sandals",
+                                   "pearl-drop-earrings"
+                               ],
+                     "scene":  "glam-beauty-salon"
+                 },
+                 {
+                     "id":  "candy-pop-set",
+                     "name":  "Candy Pop",
+                     "items":  [
+                                   "candy-tutu-dress",
+                                   "candy-satin-bow-band",
+                                   "pastel-sparkle-sneakers",
+                                   "sparkle-heart-glasses"
+                               ],
+                     "scene":  "glam-beauty-salon"
                  }
              ],
     "worldQuests":  [

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <g stroke="{{dark}}" stroke-width="1.8">
+    <path d="M 102 522 Q 122 536 142 522 L 144 550 Q 122 558 98 548 Z" fill="{{color}}"/>
+    <path d="M 158 522 Q 178 536 198 522 L 202 548 Q 178 558 156 550 Z" fill="{{color}}"/>
+  </g>
+  <!-- Satin bows & heart jewels -->
+  <path d="M 122 530 L 108 520 L 110 536 Z M 122 530 L 136 520 L 134 536 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
+  <path d="M 178 530 L 164 520 L 166 536 Z M 178 530 L 192 520 L 190 536 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.2"/>
+  <circle cx="122" cy="530" r="3.6" fill="#FFF4FA"/><circle cx="178" cy="530" r="3.6" fill="#FFF4FA"/>
+</svg>

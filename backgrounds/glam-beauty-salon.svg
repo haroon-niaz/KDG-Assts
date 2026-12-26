@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000" viewBox="0 0 600 1000">
+  <defs>
+    <linearGradient id="bsWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF0F8"/>
+      <stop offset="100%" stop-color="#F6D5EC"/>
+    </linearGradient>
+    <linearGradient id="bsMirror" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#EAF6FF"/>
+      <stop offset="100%" stop-color="#FFE8F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bsWall)"/>
+  <!-- Giant Hollywood Vanity Mirror -->
+  <rect x="90" y="120" width="420" height="470" rx="34" fill="url(#bsMirror)" stroke="#F4C747" stroke-width="14"/>
+  <!-- Glowing vanity bulbs -->
+  <g fill="#FFF7C4" stroke="#F4C747" stroke-width="2">
+    <circle cx="120" cy="145" r="11"/><circle cx="210" cy="145" r="11"/><circle cx="300" cy="145" r="11"/><circle cx="390" cy="145" r="11"/><circle cx="480" cy="145" r="11"/>
+    <circle cx="112" cy="250" r="11"/><circle cx="112" cy="360" r="11"/><circle cx="112" cy="470" r="11"/>
+    <circle cx="488" cy="250" r="11"/><circle cx="488" cy="360" r="11"/><circle cx="488" cy="470" r="11"/>
+  </g>
+  <!-- Marble vanity counter & floor -->
+  <rect y="700" width="600" height="300" fill="#F4E3EE"/>
+  <rect y="680" width="600" height="34" fill="#FFFFFF" stroke="#E9C7DE" stroke-width="3"/>
+</svg>

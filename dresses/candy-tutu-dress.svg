@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="ctSatin" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{{dark}}"/>
+      <stop offset="35%" stop-color="{{light}}"/>
+      <stop offset="70%" stop-color="{{color}}"/>
+      <stop offset="100%" stop-color="{{dark}}"/>
+    </linearGradient>
+  </defs>
+  <!-- Sheer puff straps -->
+  <ellipse cx="106" cy="192" rx="18" ry="15" fill="{{light}}" fill-opacity="0.7" stroke="{{color}}" stroke-width="1.5"/>
+  <ellipse cx="194" cy="192" rx="18" ry="15" fill="{{light}}" fill-opacity="0.7" stroke="{{color}}" stroke-width="1.5"/>
+  <!-- Multi-tiered ruffled organza tutu skirt -->
+  <path d="M 110 288 C 72 326 56 382 64 434 Q 150 462 236 434 C 244 382 228 326 190 288 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="2"/>
+  <path d="M 110 288 C 82 320 72 362 78 398 Q 150 422 222 398 C 228 362 218 320 190 288 Z" fill="url(#ctSatin)" fill-opacity="0.82" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1.6"/>
+  <!-- Satin bodice -->
+  <path d="M 112 204 Q 132 192 150 208 Q 168 192 188 204 L 186 288 L 114 288 Z" fill="url(#ctSatin)" stroke="{{dark}}" stroke-width="2.2"/>
+  <!-- Sculpted pastel mint satin waist bow + crystal heart -->
+  <path d="M 150 288 L 116 270 Q 108 288 118 304 Z" fill="#9BE3C3" stroke="#5EA88A" stroke-width="1.8"/>
+  <path d="M 150 288 L 184 270 Q 192 288 182 304 Z" fill="#9BE3C3" stroke="#5EA88A" stroke-width="1.8"/>
+  <circle cx="150" cy="288" r="9" fill="#FFF4FA" stroke="#E93E78" stroke-width="2"/>
+</svg>

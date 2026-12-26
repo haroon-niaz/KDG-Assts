@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M 102 88 Q 150 48 198 88" fill="none" stroke="{{color}}" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 150 56 L 116 34 Q 108 56 122 68 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.8"/>
+  <path d="M 150 56 L 184 34 Q 192 56 178 68 Z" fill="{{light}}" stroke="{{dark}}" stroke-width="1.8"/>
+  <circle cx="150" cy="56" r="8" fill="{{color}}" stroke="#FFFFFF" stroke-width="1.6"/>
+</svg>
