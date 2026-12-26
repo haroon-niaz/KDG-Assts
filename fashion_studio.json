@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "themes": [
     {
       "id": "unicorn_dream",
@@ -510,6 +510,72 @@
       "id": "mermaid_waves",
       "label": "Mermaid",
       "file": "3d_studio/hair_mermaid_waves.png"
+    }
+  ],
+  "bags": [
+    {
+      "id": "bridal_potli",
+      "label": "Bridal Potli",
+      "file": "3d_studio/bag_bridal_potli.jpg"
+    },
+    {
+      "id": "crystal_heart",
+      "label": "Heart Clutch",
+      "file": "3d_studio/bag_crystal_heart.jpg"
+    },
+    {
+      "id": "pearl_bow",
+      "label": "Pearl Purse",
+      "file": "3d_studio/bag_pearl_bow.jpg"
+    },
+    {
+      "id": "unicorn_mini",
+      "label": "Unicorn Bag",
+      "file": "3d_studio/bag_unicorn_mini.jpg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "pearl_bow",
+      "label": "Pearl Bow",
+      "file": "3d_studio/sticker_pearl_bow.png"
+    },
+    {
+      "id": "kundan_brooch",
+      "label": "Kundan Gem",
+      "file": "3d_studio/sticker_kundan_brooch.png"
+    },
+    {
+      "id": "crystal_butterfly",
+      "label": "Butterfly",
+      "file": "3d_studio/sticker_crystal_butterfly.png"
+    },
+    {
+      "id": "diamond_rose",
+      "label": "Rose Heart",
+      "file": "3d_studio/sticker_diamond_rose.png"
+    }
+  ],
+  "runways": [
+    {
+      "id": "wedding_stage",
+      "label": "Wedding Stage",
+      "file": "3d_studio/runway_wedding_stage.jpg"
+    },
+    {
+      "id": "paris_pink",
+      "label": "Paris Runway",
+      "file": "3d_studio/runway_paris_pink.jpg"
+    },
+    {
+      "id": "candy_castle",
+      "label": "Candy Castle",
+      "file": "3d_studio/runway_candy_castle.jpg"
+    },
+    {
+      "id": "fairy_garden",
+      "label": "Fairy Garden",
+      "file": "3d_studio/runway_fairy_garden.jpg"
     }
   ],
   "refreshFiles": []
