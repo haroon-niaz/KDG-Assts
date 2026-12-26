@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "themes": [
     {
       "id": "unicorn_dream",
@@ -576,6 +576,28 @@
       "id": "fairy_garden",
       "label": "Fairy Garden",
       "file": "3d_studio/runway_fairy_garden.jpg"
+    }
+  ],
+  "skeletonFaces": [
+    {
+      "id": "porcelain_fairy",
+      "label": "Porcelain",
+      "file": "3d_studio/face_porcelain_fairy.jpg"
+    },
+    {
+      "id": "honey_bridal",
+      "label": "Honey Bride",
+      "file": "3d_studio/face_honey_bridal.jpg"
+    },
+    {
+      "id": "caramel_glam",
+      "label": "Caramel Glam",
+      "file": "3d_studio/face_caramel_glam.jpg"
+    },
+    {
+      "id": "cocoa_queen",
+      "label": "Cocoa Queen",
+      "file": "3d_studio/face_cocoa_queen.jpg"
     }
   ],
   "refreshFiles": []
