@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "themes": [
     {
       "id": "unicorn_dream",
@@ -188,6 +188,30 @@
       "scaleX": 1.08,
       "scaleY": 1.48,
       "offsetY": 0.04
+    },
+    {
+      "id": "sweet_giggle",
+      "label": "3D Giggle",
+      "file": "3d_studio/lips_sweet_giggle.png",
+      "scaleX": 1.22,
+      "scaleY": 1.50,
+      "offsetY": 0.04
+    },
+    {
+      "id": "glitter_ombre",
+      "label": "Glitter Ombre",
+      "file": "3d_studio/lips_glitter_ombre.png",
+      "scaleX": 1.15,
+      "scaleY": 1.46,
+      "offsetY": 0.04
+    },
+    {
+      "id": "nude_gloss",
+      "label": "Peach Gloss",
+      "file": "3d_studio/lips_nude_gloss.png",
+      "scaleX": 1.15,
+      "scaleY": 1.46,
+      "offsetY": 0.04
     }
   ],
   "eyes": [
@@ -218,6 +242,23 @@
       "file": "3d_studio/eyes_rainbow.png",
       "scaleX": 1.0,
       "scaleY": 1.0
+    }
+  ],
+  "skeletonHairs": [
+    {
+      "id": "twin_pigtails",
+      "label": "Pigtails",
+      "file": "3d_studio/hair_pigtails.png"
+    },
+    {
+      "id": "long_braids",
+      "label": "Braids",
+      "file": "3d_studio/hair_braids.png"
+    },
+    {
+      "id": "chic_bob",
+      "label": "Chic Bob",
+      "file": "3d_studio/hair_bob.png"
     }
   ],
   "refreshFiles": []
