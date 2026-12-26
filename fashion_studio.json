@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "themes": [
     {
       "id": "unicorn_dream",
@@ -212,6 +212,14 @@
       "scaleX": 1.15,
       "scaleY": 1.46,
       "offsetY": 0.04
+    },
+    {
+      "id": "ruby_bridal",
+      "label": "Ruby Bridal",
+      "file": "3d_studio/lips_ruby_bridal.png",
+      "scaleX": 1.16,
+      "scaleY": 1.46,
+      "offsetY": 0.04
     }
   ],
   "eyes": [
@@ -242,6 +250,20 @@
       "file": "3d_studio/eyes_rainbow.png",
       "scaleX": 1.0,
       "scaleY": 1.0
+    },
+    {
+      "id": "amber_3d",
+      "label": "Golden Amber",
+      "file": "3d_studio/eyes_amber.png",
+      "scaleX": 1.0,
+      "scaleY": 1.0
+    },
+    {
+      "id": "starry_pink_3d",
+      "label": "Starry Pink",
+      "file": "3d_studio/eyes_starry_pink.png",
+      "scaleX": 1.0,
+      "scaleY": 1.0
     }
   ],
   "skeletonHairs": [
@@ -259,6 +281,21 @@
       "id": "chic_bob",
       "label": "Chic Bob",
       "file": "3d_studio/hair_bob.png"
+    },
+    {
+      "id": "gajra_bun",
+      "label": "Gajra Bun",
+      "file": "3d_studio/hair_gajra_bun.png"
+    },
+    {
+      "id": "rapunzel_braid",
+      "label": "Rapunzel",
+      "file": "3d_studio/hair_rapunzel_braid.png"
+    },
+    {
+      "id": "space_buns",
+      "label": "Space Buns",
+      "file": "3d_studio/hair_space_buns.png"
     }
   ],
   "refreshFiles": []
