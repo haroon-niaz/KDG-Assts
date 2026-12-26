@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "themes": [
     {
       "id": "unicorn_dream",
@@ -164,7 +164,32 @@
       "file": "3d_studio/shoe_pearl_sandals.jpg"
     }
   ],
-  "lips": [],
+  "lips": [
+    {
+      "id": "glossy_plump",
+      "label": "3D Plump",
+      "file": "3d_studio/lips_glossy_plump.png",
+      "scaleX": 1.12,
+      "scaleY": 1.25,
+      "offsetY": 0.0
+    },
+    {
+      "id": "happy_smile",
+      "label": "3D Smile",
+      "file": "3d_studio/lips_happy_smile.png",
+      "scaleX": 1.18,
+      "scaleY": 1.38,
+      "offsetY": 0.02
+    },
+    {
+      "id": "velvet_kiss",
+      "label": "3D Kiss",
+      "file": "3d_studio/lips_velvet_kiss.png",
+      "scaleX": 1.05,
+      "scaleY": 1.32,
+      "offsetY": 0.0
+    }
+  ],
   "eyes": [],
   "refreshFiles": []
 }
