@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "themes": [
     {
       "id": "unicorn_dream",
@@ -464,52 +464,66 @@
     {
       "id": "twin_pigtails",
       "label": "Pigtails",
-      "file": "3d_studio/hair_pigtails.png"
+      "file": "3d_studio/hair_pigtails.png",
+      "scaleX": 1.22,
+      "scaleY": 1.16,
+      "offsetY": -0.048
     },
     {
       "id": "long_braids",
       "label": "Braids",
-      "file": "3d_studio/hair_braids.png"
+      "file": "3d_studio/hair_braids.png",
+      "scaleX": 1.22,
+      "scaleY": 1.14,
+      "offsetY": -0.025
     },
     {
       "id": "chic_bob",
       "label": "Chic Bob",
-      "file": "3d_studio/hair_bob.png"
+      "file": "3d_studio/hair_bob.png",
+      "scaleX": 1.24,
+      "scaleY": 1.18,
+      "offsetY": -0.150
     },
     {
       "id": "gajra_bun",
       "label": "Gajra Bun",
-      "file": "3d_studio/hair_gajra_bun.png"
-    },
-    {
-      "id": "rapunzel_braid",
-      "label": "Rapunzel",
-      "file": "3d_studio/hair_rapunzel_braid.png"
+      "file": "3d_studio/hair_gajra_bun.png",
+      "scaleX": 1.22,
+      "scaleY": 1.14,
+      "offsetY": -0.185
     },
     {
       "id": "space_buns",
       "label": "Space Buns",
-      "file": "3d_studio/hair_space_buns.png"
-    },
-    {
-      "id": "bridal_waves",
-      "label": "Bridal Waves",
-      "file": "3d_studio/hair_bridal_waves.png"
+      "file": "3d_studio/hair_space_buns.png",
+      "scaleX": 1.26,
+      "scaleY": 1.18,
+      "offsetY": -0.165
     },
     {
       "id": "afro_puffs",
       "label": "Afro Puffs",
-      "file": "3d_studio/hair_afro_puffs.png"
+      "file": "3d_studio/hair_afro_puffs.png",
+      "scaleX": 1.32,
+      "scaleY": 1.20,
+      "offsetY": -0.165
     },
     {
       "id": "ice_crown",
       "label": "Ice Crown",
-      "file": "3d_studio/hair_ice_crown.png"
+      "file": "3d_studio/hair_ice_crown.png",
+      "scaleX": 1.24,
+      "scaleY": 1.14,
+      "offsetY": -0.115
     },
     {
       "id": "mermaid_waves",
       "label": "Mermaid",
-      "file": "3d_studio/hair_mermaid_waves.png"
+      "file": "3d_studio/hair_mermaid_waves.png",
+      "scaleX": 1.32,
+      "scaleY": 1.16,
+      "offsetY": -0.075
     }
   ],
   "bags": [
