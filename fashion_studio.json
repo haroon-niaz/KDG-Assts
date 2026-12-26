@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "themes": [
     {
       "id": "unicorn_dream",
@@ -169,27 +169,56 @@
       "id": "glossy_plump",
       "label": "3D Plump",
       "file": "3d_studio/lips_glossy_plump.png",
-      "scaleX": 1.12,
-      "scaleY": 1.25,
-      "offsetY": 0.0
+      "scaleX": 1.15,
+      "scaleY": 1.46,
+      "offsetY": 0.04
     },
     {
       "id": "happy_smile",
       "label": "3D Smile",
       "file": "3d_studio/lips_happy_smile.png",
-      "scaleX": 1.18,
-      "scaleY": 1.38,
-      "offsetY": 0.02
+      "scaleX": 1.22,
+      "scaleY": 1.48,
+      "offsetY": 0.04
     },
     {
       "id": "velvet_kiss",
       "label": "3D Kiss",
       "file": "3d_studio/lips_velvet_kiss.png",
-      "scaleX": 1.05,
-      "scaleY": 1.32,
-      "offsetY": 0.0
+      "scaleX": 1.08,
+      "scaleY": 1.48,
+      "offsetY": 0.04
     }
   ],
-  "eyes": [],
+  "eyes": [
+    {
+      "id": "sapphire_3d",
+      "label": "3D Sapphire",
+      "file": "3d_studio/eyes_sapphire.png",
+      "scaleX": 1.0,
+      "scaleY": 1.0
+    },
+    {
+      "id": "emerald_3d",
+      "label": "3D Emerald",
+      "file": "3d_studio/eyes_emerald.png",
+      "scaleX": 1.0,
+      "scaleY": 1.0
+    },
+    {
+      "id": "galaxy_3d",
+      "label": "3D Galaxy",
+      "file": "3d_studio/eyes_galaxy.png",
+      "scaleX": 1.0,
+      "scaleY": 1.0
+    },
+    {
+      "id": "rainbow_3d",
+      "label": "3D Rainbow",
+      "file": "3d_studio/eyes_rainbow.png",
+      "scaleX": 1.0,
+      "scaleY": 1.0
+    }
+  ],
   "refreshFiles": []
 }
