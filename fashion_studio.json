@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "themes": [
     {
       "id": "unicorn_dream",
@@ -95,6 +95,102 @@
         "cheekY": 0.444,
         "noseY": 0.456,
         "skinColor": "#F5CCB8"
+      }
+    },
+    {
+      "id": "fairy_butterfly",
+      "title": "Fairy Butterfly",
+      "subtitle": "Lavender & mint butterfly wings gown!",
+      "primaryColor": "#A674E8",
+      "secondaryColor": "#7BE8C8",
+      "mannequinFile": "3d_studio/mannequin_fairy_butterfly.jpg",
+      "dollFile": "3d_studio/doll_fairy_butterfly.jpg",
+      "portraitFile": "3d_studio/portrait_fairy_butterfly.jpg",
+      "calibration": {
+        "eyeY": 0.365,
+        "eyeX": 0.114,
+        "eyeW": 0.066,
+        "eyeH": 0.025,
+        "eyeR": 0.031,
+        "browY": 0.298,
+        "lipY": 0.516,
+        "lipW": 0.090,
+        "lipH": 0.020,
+        "cheekY": 0.444,
+        "noseY": 0.456,
+        "skinColor": "#F4CBB8"
+      }
+    },
+    {
+      "id": "princess_ballerina",
+      "title": "Ballerina",
+      "subtitle": "Rose-pink satin & tulle ballet tutu!",
+      "primaryColor": "#FF85B3",
+      "secondaryColor": "#FFD54F",
+      "mannequinFile": "3d_studio/mannequin_ballerina.jpg",
+      "dollFile": "3d_studio/doll_ballerina.jpg",
+      "portraitFile": "3d_studio/portrait_ballerina.jpg",
+      "calibration": {
+        "eyeY": 0.365,
+        "eyeX": 0.114,
+        "eyeW": 0.066,
+        "eyeH": 0.025,
+        "eyeR": 0.031,
+        "browY": 0.298,
+        "lipY": 0.516,
+        "lipW": 0.090,
+        "lipH": 0.020,
+        "cheekY": 0.444,
+        "noseY": 0.456,
+        "skinColor": "#F5CCB8"
+      }
+    },
+    {
+      "id": "emerald_mehndi",
+      "title": "Mehndi Queen",
+      "subtitle": "Emerald green & gold floral lehenga!",
+      "primaryColor": "#1E8E4E",
+      "secondaryColor": "#FFD54F",
+      "mannequinFile": "3d_studio/mannequin_emerald_mehndi.jpg",
+      "dollFile": "3d_studio/doll_emerald_mehndi.jpg",
+      "portraitFile": "3d_studio/portrait_emerald_mehndi.jpg",
+      "calibration": {
+        "eyeY": 0.365,
+        "eyeX": 0.114,
+        "eyeW": 0.066,
+        "eyeH": 0.025,
+        "eyeR": 0.031,
+        "browY": 0.298,
+        "lipY": 0.516,
+        "lipW": 0.090,
+        "lipH": 0.020,
+        "cheekY": 0.444,
+        "noseY": 0.456,
+        "skinColor": "#E5B494"
+      }
+    },
+    {
+      "id": "starlight_midnight",
+      "title": "Starlight Queen",
+      "subtitle": "Sapphire velvet constellation gown!",
+      "primaryColor": "#283B8E",
+      "secondaryColor": "#FFD54F",
+      "mannequinFile": "3d_studio/mannequin_starlight.jpg",
+      "dollFile": "3d_studio/doll_starlight.jpg",
+      "portraitFile": "3d_studio/portrait_starlight.jpg",
+      "calibration": {
+        "eyeY": 0.365,
+        "eyeX": 0.114,
+        "eyeW": 0.066,
+        "eyeH": 0.025,
+        "eyeR": 0.031,
+        "browY": 0.298,
+        "lipY": 0.516,
+        "lipW": 0.090,
+        "lipH": 0.020,
+        "cheekY": 0.444,
+        "noseY": 0.456,
+        "skinColor": "#F2C6B0"
       }
     }
   ],
