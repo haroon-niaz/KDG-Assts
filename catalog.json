@@ -5782,7 +5782,7 @@
                       "id":  "unicorn-dream-ballgown",
                       "name":  "Unicorn gown",
                       "slot":  "dress",
-                      "file":  "items/unicorn-dream-ballgown.svg",
+                      "file":  "dresses/unicorn-dream-ballgown.svg",
                       "bounds":  [
                                      62,
                                      180,
@@ -5801,7 +5801,7 @@
                       "id":  "galaxy-queen-gown",
                       "name":  "Galaxy gown",
                       "slot":  "dress",
-                      "file":  "items/galaxy-queen-gown.svg",
+                      "file":  "dresses/galaxy-queen-gown.svg",
                       "bounds":  [
                                      66,
                                      180,
@@ -5820,7 +5820,7 @@
                       "id":  "unicorn-rainbow-heels",
                       "name":  "Unicorn heels",
                       "slot":  "shoes",
-                      "file":  "items/unicorn-rainbow-heels.svg",
+                      "file":  "shoes/unicorn-rainbow-heels.svg",
                       "bounds":  [
                                      106,
                                      512,
@@ -5839,7 +5839,7 @@
                       "id":  "unicorn-crystal-tiara",
                       "name":  "Unicorn tiara",
                       "slot":  "hat",
-                      "file":  "items/unicorn-crystal-tiara.svg",
+                      "file":  "hats/unicorn-crystal-tiara.svg",
                       "bounds":  [
                                      110,
                                      14,
