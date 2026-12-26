@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="gss_g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{dark}}"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{light}}"/></linearGradient>
+  </defs>
+  <path d="M107,99 Q124,79 147,96 Q128,106 107,99 Z" fill="url(#gss_g)" fill-opacity="0.82"/>
+  <circle cx="114" cy="94" r="1.4" fill="#FFE27A"/><circle cx="127" cy="86" r="1.6" fill="#FFFFFF"/><circle cx="138" cy="91" r="1.2" fill="#FFE27A"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+    <path d="M107,99 Q124,79 147,96 Q128,106 107,99 Z" fill="url(#gss_g)" fill-opacity="0.82"/>
+    <circle cx="114" cy="94" r="1.4" fill="#FFE27A"/><circle cx="127" cy="86" r="1.6" fill="#FFFFFF"/><circle cx="138" cy="91" r="1.2" fill="#FFE27A"/>
+  </g>
+</svg>

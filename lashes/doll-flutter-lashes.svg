@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <path d="M115,99 Q107,97 103,92" fill="none" stroke="{{color}}" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M117,95 Q110,91 107,85" fill="none" stroke="{{color}}" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M121,92 Q116,86 115,80" fill="none" stroke="{{color}}" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M126,90 Q124,84 124,79" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  <g transform="matrix(-1 0 0 1 300 0)">
+    <path d="M115,99 Q107,97 103,92" fill="none" stroke="{{color}}" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M117,95 Q110,91 107,85" fill="none" stroke="{{color}}" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M121,92 Q116,86 115,80" fill="none" stroke="{{color}}" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M126,90 Q124,84 124,79" fill="none" stroke="{{color}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+</svg>

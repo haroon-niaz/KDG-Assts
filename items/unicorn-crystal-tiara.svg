@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="uct_g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF5B8"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M114,58 L126,34 L140,48 L150,18 L160,48 L174,34 L186,58 Q150,66 114,58 Z" fill="url(#uct_g)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="150" cy="44" r="4.5" fill="#FFFFFF"/><circle cx="130" cy="50" r="2.8" fill="#FFE27A"/><circle cx="170" cy="50" r="2.8" fill="#FFE27A"/>
+</svg>

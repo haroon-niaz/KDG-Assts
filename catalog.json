@@ -1,5 +1,5 @@
 {
-    "version":  46,
+    "version":  47,
     "palette":  {
                     "red":  "#EF4B5B",
                     "pink":  "#FF8FC7",
@@ -5777,6 +5777,82 @@
                                      "gold",
                                      "mint"
                                  ]
+                  },
+                  {
+                      "id":  "unicorn-dream-ballgown",
+                      "name":  "Unicorn gown",
+                      "slot":  "dress",
+                      "file":  "items/unicorn-dream-ballgown.svg",
+                      "bounds":  [
+                                     62,
+                                     180,
+                                     238,
+                                     514
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "lavender",
+                                     "sky",
+                                     "mint",
+                                     "gold"
+                                 ]
+                  },
+                  {
+                      "id":  "galaxy-queen-gown",
+                      "name":  "Galaxy gown",
+                      "slot":  "dress",
+                      "file":  "items/galaxy-queen-gown.svg",
+                      "bounds":  [
+                                     66,
+                                     180,
+                                     234,
+                                     516
+                                 ],
+                      "colors":  [
+                                     "purple",
+                                     "navy",
+                                     "magenta",
+                                     "teal",
+                                     "gold"
+                                 ]
+                  },
+                  {
+                      "id":  "unicorn-rainbow-heels",
+                      "name":  "Unicorn heels",
+                      "slot":  "shoes",
+                      "file":  "items/unicorn-rainbow-heels.svg",
+                      "bounds":  [
+                                     106,
+                                     512,
+                                     194,
+                                     556
+                                 ],
+                      "colors":  [
+                                     "pink",
+                                     "lavender",
+                                     "gold",
+                                     "sky",
+                                     "white"
+                                 ]
+                  },
+                  {
+                      "id":  "unicorn-crystal-tiara",
+                      "name":  "Unicorn tiara",
+                      "slot":  "hat",
+                      "file":  "items/unicorn-crystal-tiara.svg",
+                      "bounds":  [
+                                     110,
+                                     14,
+                                     190,
+                                     68
+                                 ],
+                      "colors":  [
+                                     "gold",
+                                     "pink",
+                                     "lavender",
+                                     "sky",
+                                     "white"
+                                 ]
                   }
               ],
     "hairStyles":  [
@@ -5887,6 +5963,12 @@
                            "name":  "Long braids",
                            "back":  "hair/royal-long-braids-back.svg",
                            "front":  "hair/royal-long-braids-front.svg"
+                       },
+                       {
+                           "id":  "unicorn-rainbow-waves",
+                           "name":  "Unicorn waves",
+                           "back":  "hair/unicorn-rainbow-waves-back.svg",
+                           "front":  "hair/unicorn-rainbow-waves-front.svg"
                        }
                    ],
     "lipStyles":  [
@@ -5934,6 +6016,21 @@
                           "id":  "bridal-lips",
                           "name":  "Bridal lips",
                           "file":  "lips/bridal-lips.svg"
+                      },
+                      {
+                          "id":  "crystal-heart-lips",
+                          "name":  "Crystal heart",
+                          "file":  "lips/crystal-heart-lips.svg"
+                      },
+                      {
+                          "id":  "butterfly-gloss-lips",
+                          "name":  "Butterfly gloss",
+                          "file":  "lips/butterfly-gloss-lips.svg"
+                      },
+                      {
+                          "id":  "sweet-berry-smile",
+                          "name":  "Berry smile",
+                          "file":  "lips/sweet-berry-smile.svg"
                       }
                   ],
     "eyeShadowStyles":  [
@@ -5981,6 +6078,21 @@
                                 "id":  "glitter-crease",
                                 "name":  "Glitter line",
                                 "file":  "eyeshadow/glitter-crease.svg"
+                            },
+                            {
+                                "id":  "unicorn-rainbow-shadow",
+                                "name":  "Unicorn glow",
+                                "file":  "eyeshadow/unicorn-rainbow-shadow.svg"
+                            },
+                            {
+                                "id":  "galaxy-starlight-shadow",
+                                "name":  "Galaxy shimmer",
+                                "file":  "eyeshadow/galaxy-starlight-shadow.svg"
+                            },
+                            {
+                                "id":  "rose-gold-cutcrease",
+                                "name":  "Rose gold",
+                                "file":  "eyeshadow/rose-gold-cutcrease.svg"
                             }
                         ],
     "lashStyles":  [
@@ -6013,6 +6125,16 @@
                            "id":  "sparkle-tip-lashes",
                            "name":  "Sparkle tips",
                            "file":  "lashes/sparkle-tip-lashes.svg"
+                       },
+                       {
+                           "id":  "doll-flutter-lashes",
+                           "name":  "Doll flutter",
+                           "file":  "lashes/doll-flutter-lashes.svg"
+                       },
+                       {
+                           "id":  "winged-princess-lashes",
+                           "name":  "Winged glam",
+                           "file":  "lashes/winged-princess-lashes.svg"
                        }
                    ],
     "colors":  {
@@ -8391,17 +8513,23 @@
                         }
                     ],
     "whatsNew":  {
-                     "version":  46,
-                     "title":  "Princess Salon \u0026 Hairstyles Pack!",
-                     "summary":  "3 new royal hairstyles (High Bun, Pigtails, Braids), Ice Crystal Ballgown, Candy Tutu Dress, Ribbon Heels, Sparkle Sneakers, Heart Glasses, Beauty Salon room \u0026 2 Princess sets!",
-                     "highlights":  [
-                                        "ice-crystal-ballgown",
-                                        "candy-tutu-dress",
-                                        "ice-snowflake-tiara",
-                                        "satin-ribbon-heels",
-                                        "pastel-sparkle-sneakers",
-                                        "glam-beauty-salon"
-                                    ]
+                     "title":  "Unicorn \u0026 Galaxy Glam Pack!",
+                     "say":  "Try the brand new Unicorn Dream and Galaxy Queen gowns, sparkling lips, eyeshadows, lashes, and 3D studio looks!",
+                     "items":  [
+                                   "unicorn-dream-ballgown",
+                                   "galaxy-queen-gown",
+                                   "unicorn-rainbow-heels",
+                                   "unicorn-crystal-tiara"
+                               ],
+                     "backgrounds":  [
+                                         "glam-beauty-salon"
+                                     ],
+                     "challenges":  [
+
+                                    ],
+                     "habits":  [
+
+                                ]
                  },
     "sets":  [
                  {
@@ -8544,6 +8672,30 @@
                                    "sparkle-heart-glasses"
                                ],
                      "scene":  "glam-beauty-salon"
+                 },
+                 {
+                     "id":  "unicorn-dream-set",
+                     "name":  "Unicorn Dream",
+                     "items":  [
+                                   "unicorn-dream-ballgown",
+                                   "unicorn-rainbow-heels",
+                                   "unicorn-crystal-tiara"
+                               ],
+                     "hair":  "Unicorn waves",
+                     "hairColor":  "pink",
+                     "background":  "glam-beauty-salon"
+                 },
+                 {
+                     "id":  "galaxy-queen-set",
+                     "name":  "Galaxy Queen",
+                     "items":  [
+                                   "galaxy-queen-gown",
+                                   "unicorn-rainbow-heels",
+                                   "unicorn-crystal-tiara"
+                               ],
+                     "hair":  "Unicorn waves",
+                     "hairColor":  "purple",
+                     "background":  "glam-beauty-salon"
                  }
              ],
     "worldQuests":  [

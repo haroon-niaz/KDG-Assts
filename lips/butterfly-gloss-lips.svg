@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="bgl_g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M137,134 Q143,127 150,131 Q157,127 163,134 Q150,136 137,134 Z" fill="url(#bgl_g)" stroke="{{dark}}" stroke-width="1.2"/>
+  <path d="M137,134 Q144,143 150,142 Q156,143 163,134 Z" fill="url(#bgl_g)" stroke="{{dark}}" stroke-width="1.2"/>
+  <path d="M143,138 Q150,140 157,138" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.85"/>
+</svg>

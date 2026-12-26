@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="chl_g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="50%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M139,134 Q144,126 150,130 Q156,126 161,134 Q150,137 139,134 Z" fill="url(#chl_g)" stroke="{{dark}}" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M139,134 Q150,145 161,134 Q150,136 139,134 Z" fill="url(#chl_g)" stroke="{{dark}}" stroke-width="1.2" stroke-linejoin="round"/>
+  <ellipse cx="146" cy="138" rx="3.2" ry="1.3" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="155" cy="137" r="1.1" fill="#FFFFFF" fill-opacity="0.9"/>
+</svg>

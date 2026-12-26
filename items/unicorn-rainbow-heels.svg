@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="urh_g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M113,516 L138,516 L140,546 Q126,554 108,546 Z" fill="url(#urh_g)" stroke="{{dark}}" stroke-width="2"/>
+  <path d="M162,516 L187,516 L192,546 Q174,554 160,546 Z" fill="url(#urh_g)" stroke="{{dark}}" stroke-width="2"/>
+  <circle cx="125" cy="526" r="3.2" fill="#FFE27A"/><circle cx="175" cy="526" r="3.2" fill="#FFE27A"/>
+</svg>

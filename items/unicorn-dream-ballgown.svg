@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="udb_g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="50%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+    <linearGradient id="udb_s" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFE6F4"/><stop offset="50%" stop-color="{{light}}"/><stop offset="100%" stop-color="#C8E7FF"/></linearGradient>
+  </defs>
+  <path d="M116,184 Q150,196 184,184 L178,266 L122,266 Z" fill="url(#udb_g)" stroke="{{dark}}" stroke-width="2.4"/>
+  <path d="M122,266 C88,338 66,422 64,492 Q150,516 236,492 C234,422 212,338 178,266 Z" fill="url(#udb_s)" stroke="{{dark}}" stroke-width="2.6"/>
+  <path d="M104,352 Q150,374 196,352" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.72"/>
+  <circle cx="150" cy="222" r="5" fill="#FFE27A"/><circle cx="122" cy="420" r="4" fill="#FFFFFF"/><circle cx="178" cy="430" r="4" fill="#FFFFFF"/>
+</svg>

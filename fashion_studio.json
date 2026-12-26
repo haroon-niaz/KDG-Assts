@@ -1,7 +1,130 @@
 {
-  "version": 1,
-  "themes": [],
-  "hairstyles": [],
-  "shoes": [],
+  "version": 2,
+  "themes": [
+    {
+      "id": "unicorn_dream",
+      "title": "Unicorn Dream",
+      "subtitle": "Pastel rainbow pearl gown!",
+      "primaryColor": "#FF8AC2",
+      "secondaryColor": "#A674E8",
+      "mannequinFile": "3d_studio/mannequin_unicorn_dream.jpg",
+      "dollFile": "3d_studio/doll_unicorn_dream.jpg",
+      "portraitFile": "3d_studio/portrait_unicorn_dream.jpg",
+      "calibration": {
+        "eyeY": 0.382,
+        "eyeX": 0.116,
+        "eyeW": 0.068,
+        "eyeH": 0.026,
+        "eyeR": 0.032,
+        "browY": 0.312,
+        "lipY": 0.532,
+        "lipW": 0.092,
+        "lipH": 0.020,
+        "cheekY": 0.456,
+        "noseY": 0.468,
+        "skinColor": "#F0C6B2"
+      }
+    },
+    {
+      "id": "galaxy_queen",
+      "title": "Galaxy Queen",
+      "subtitle": "Starry violet & gold gown!",
+      "primaryColor": "#6B42C8",
+      "secondaryColor": "#FFD54F",
+      "mannequinFile": "3d_studio/mannequin_galaxy_queen.jpg",
+      "dollFile": "3d_studio/doll_galaxy_queen.jpg",
+      "portraitFile": "3d_studio/portrait_galaxy_queen.jpg",
+      "calibration": {
+        "eyeY": 0.368,
+        "eyeX": 0.114,
+        "eyeW": 0.066,
+        "eyeH": 0.025,
+        "eyeR": 0.031,
+        "browY": 0.302,
+        "lipY": 0.520,
+        "lipW": 0.094,
+        "lipH": 0.020,
+        "cheekY": 0.448,
+        "noseY": 0.458,
+        "skinColor": "#EBC1AA"
+      }
+    }
+  ],
+  "hairstyles": [
+    {
+      "id": "pastel_unicorn_waves",
+      "label": "Pastel Waves",
+      "portraitFile": "3d_studio/portrait_unicorn_dream.jpg",
+      "calibration": {
+        "eyeY": 0.382,
+        "eyeX": 0.116,
+        "eyeW": 0.068,
+        "eyeH": 0.026,
+        "eyeR": 0.032,
+        "browY": 0.312,
+        "lipY": 0.532,
+        "lipW": 0.092,
+        "lipH": 0.020,
+        "cheekY": 0.456,
+        "noseY": 0.468,
+        "skinColor": "#F0C6B2"
+      }
+    },
+    {
+      "id": "midnight_galaxy_waves",
+      "label": "Galaxy Waves",
+      "portraitFile": "3d_studio/portrait_galaxy_queen.jpg",
+      "calibration": {
+        "eyeY": 0.368,
+        "eyeX": 0.114,
+        "eyeW": 0.066,
+        "eyeH": 0.025,
+        "eyeR": 0.031,
+        "browY": 0.302,
+        "lipY": 0.520,
+        "lipW": 0.094,
+        "lipH": 0.020,
+        "cheekY": 0.448,
+        "noseY": 0.458,
+        "skinColor": "#EBC1AA"
+      }
+    },
+    {
+      "id": "chic_bob",
+      "label": "Chic Bob",
+      "portraitFile": "3d_studio/portrait_hair_bob.jpg",
+      "calibration": {
+        "eyeY": 0.436,
+        "eyeX": 0.128,
+        "eyeW": 0.070,
+        "eyeH": 0.027,
+        "eyeR": 0.034,
+        "browY": 0.366,
+        "lipY": 0.606,
+        "lipW": 0.098,
+        "lipH": 0.021,
+        "cheekY": 0.528,
+        "noseY": 0.542,
+        "skinColor": "#EECCB6"
+      }
+    }
+  ],
+  "shoes": [
+    {
+      "id": "unicorn_heels",
+      "label": "Unicorn Heels",
+      "file": "3d_studio/shoe_unicorn_heels.jpg"
+    },
+    {
+      "id": "galaxy_boots",
+      "label": "Galaxy Boots",
+      "file": "3d_studio/shoe_galaxy_boots.jpg"
+    },
+    {
+      "id": "pearl_sandals",
+      "label": "Pearl Sandals",
+      "file": "3d_studio/shoe_pearl_sandals.jpg"
+    }
+  ],
   "refreshFiles": []
 }

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="urw_f" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{{light}}"/><stop offset="55%" stop-color="{{color}}"/><stop offset="100%" stop-color="{{dark}}"/></linearGradient>
+  </defs>
+  <path d="M96,95 C100,56 124,40 150,42 C176,40 200,56 204,95 C190,74 170,66 150,74 C130,66 110,74 96,95 Z" fill="url(#urw_f)" stroke="{{dark}}" stroke-width="2.2"/>
+  <path d="M116,58 Q150,48 184,58" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.55"/>
+</svg>
