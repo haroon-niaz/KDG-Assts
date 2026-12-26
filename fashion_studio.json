@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "themes": [
     {
       "id": "unicorn_dream",
@@ -47,6 +47,54 @@
         "cheekY": 0.448,
         "noseY": 0.458,
         "skinColor": "#EBC1AA"
+      }
+    },
+    {
+      "id": "desi_bridal",
+      "title": "Desi Dulhan",
+      "subtitle": "Royal crimson & gold bridal lehenga!",
+      "primaryColor": "#C81D3A",
+      "secondaryColor": "#FFD54F",
+      "mannequinFile": "3d_studio/mannequin_desi_bridal.jpg",
+      "dollFile": "3d_studio/doll_desi_bridal.jpg",
+      "portraitFile": "3d_studio/portrait_desi_bridal.jpg",
+      "calibration": {
+        "eyeY": 0.365,
+        "eyeX": 0.114,
+        "eyeW": 0.066,
+        "eyeH": 0.025,
+        "eyeR": 0.031,
+        "browY": 0.298,
+        "lipY": 0.516,
+        "lipW": 0.090,
+        "lipH": 0.020,
+        "cheekY": 0.444,
+        "noseY": 0.456,
+        "skinColor": "#E5B494"
+      }
+    },
+    {
+      "id": "royal_wedding",
+      "title": "Royal Bride",
+      "subtitle": "Sparkling white pearl wedding gown!",
+      "primaryColor": "#F48FB1",
+      "secondaryColor": "#FFF8E1",
+      "mannequinFile": "3d_studio/mannequin_royal_wedding.jpg",
+      "dollFile": "3d_studio/doll_royal_wedding.jpg",
+      "portraitFile": "3d_studio/portrait_royal_wedding.jpg",
+      "calibration": {
+        "eyeY": 0.365,
+        "eyeX": 0.114,
+        "eyeW": 0.066,
+        "eyeH": 0.025,
+        "eyeR": 0.031,
+        "browY": 0.298,
+        "lipY": 0.516,
+        "lipW": 0.090,
+        "lipH": 0.020,
+        "cheekY": 0.444,
+        "noseY": 0.456,
+        "skinColor": "#F5CCB8"
       }
     }
   ],
@@ -162,6 +210,26 @@
       "id": "pearl_sandals",
       "label": "Pearl Sandals",
       "file": "3d_studio/shoe_pearl_sandals.jpg"
+    },
+    {
+      "id": "bridal_juttis",
+      "label": "Bridal Juttis",
+      "file": "3d_studio/shoe_bridal_juttis.jpg"
+    },
+    {
+      "id": "glass_slippers",
+      "label": "Glass Heels",
+      "file": "3d_studio/shoe_glass_slippers.jpg"
+    },
+    {
+      "id": "fairy_heels",
+      "label": "Fairy Heels",
+      "file": "3d_studio/shoe_fairy_heels.jpg"
+    },
+    {
+      "id": "ruby_maryjanes",
+      "label": "Ruby Shoes",
+      "file": "3d_studio/shoe_ruby_maryjanes.jpg"
     }
   ],
   "lips": [
