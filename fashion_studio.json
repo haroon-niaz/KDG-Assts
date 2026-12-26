@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "themes": [
     {
       "id": "unicorn_dream",
@@ -594,30 +594,45 @@
   ],
   "skeletonFaces": [
     {
-      "id": "porcelain_fairy",
-      "label": "Porcelain",
-      "file": "3d_studio/face_porcelain_fairy.jpg"
+      "id": "pink_waves",
+      "label": "Pink Waves",
+      "file": "3d_studio/model_pink_waves.jpg"
     },
     {
-      "id": "honey_bridal",
-      "label": "Honey Bride",
-      "file": "3d_studio/face_honey_bridal.jpg"
+      "id": "golden_bun",
+      "label": "Royal Bun",
+      "file": "3d_studio/model_golden_bun.jpg"
     },
     {
-      "id": "caramel_glam",
-      "label": "Caramel Glam",
-      "file": "3d_studio/face_caramel_glam.jpg"
+      "id": "gajra_bun",
+      "label": "Gajra Bride",
+      "file": "3d_studio/model_gajra_bun.jpg"
     },
     {
-      "id": "cocoa_queen",
-      "label": "Cocoa Queen",
-      "file": "3d_studio/face_cocoa_queen.jpg"
+      "id": "pigtails",
+      "label": "Pigtails",
+      "file": "3d_studio/model_pigtails.jpg"
+    },
+    {
+      "id": "lavender_braids",
+      "label": "Braids",
+      "file": "3d_studio/model_lavender_braids.jpg"
+    },
+    {
+      "id": "chic_bob",
+      "label": "Chic Bob",
+      "file": "3d_studio/model_chic_bob.jpg"
+    },
+    {
+      "id": "space_buns",
+      "label": "Space Buns",
+      "file": "3d_studio/model_space_buns.jpg"
+    },
+    {
+      "id": "mermaid_waves",
+      "label": "Mermaid",
+      "file": "3d_studio/model_mermaid_waves.jpg"
     }
   ],
-  "refreshFiles": [
-    "3d_studio/face_porcelain_fairy.jpg",
-    "3d_studio/face_honey_bridal.jpg",
-    "3d_studio/face_caramel_glam.jpg",
-    "3d_studio/face_cocoa_queen.jpg"
-  ]
+  "refreshFiles": []
 }
